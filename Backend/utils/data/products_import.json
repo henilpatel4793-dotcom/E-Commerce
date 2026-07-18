@@ -1,0 +1,7541 @@
+[
+{
+"sku": 2467001011,
+"title": "Apple iPhone 11 128GB",
+"price": 45000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001012,
+"title": "Apple iPhone 11 256GB",
+"price": 52000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001013,
+"title": "Apple iPhone 12 256GB",
+"price": 59000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001014,
+"title": "Apple iPhone 13 256GB",
+"price": 66000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001015,
+"title": "Apple iPhone 14 256GB",
+"price": 76000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001016,
+"title": "Apple iPhone 15 256GB",
+"price": 86000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001017,
+"title": "Apple iPhone 16 256GB",
+"price": 96000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001116,
+"title": "Apple iPhone 11 Pro 128GB",
+"price": 55000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001117,
+"title": "Apple iPhone 11 Pro 256GB",
+"price": 62000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001126,
+"title": "Apple iPhone 12 Pro 128GB",
+"price": 65000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001127,
+"title": "Apple iPhone 12 Pro 256GB",
+"price": 72000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001136,
+"title": "Apple iPhone 13 Pro 128GB",
+"price": 74000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001137,
+"title": "Apple iPhone 13 Pro 256GB",
+"price": 81000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001146,
+"title": "Apple iPhone 14 Pro 128GB",
+"price": 84000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001147,
+"title": "Apple iPhone 14 Pro 256GB",
+"price": 91000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001156,
+"title": "Apple iPhone 15 Pro 128GB",
+"price": 94000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001157,
+"title": "Apple iPhone 15 Pro 256GB",
+"price": 101000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001166,
+"title": "Apple iPhone 16 Pro 128GB",
+"price": 109000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001167,
+"title": "Apple iPhone 16 Pro 256GB",
+"price": 116000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001118,
+"title": "Apple iPhone 11 Pro Max 256GB",
+"price": 69000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001128,
+"title": "Apple iPhone 12 Pro Max 256GB",
+"price": 79000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001138,
+"title": "Apple iPhone 13 Pro Max 256GB",
+"price": 91000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001148,
+"title": "Apple iPhone 14 Pro Max 256GB",
+"price": 101000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001158,
+"title": "Apple iPhone 15 Pro Max 256GB",
+"price": 111000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001168,
+"title": "Apple iPhone 16 Pro Max 256GB",
+"price": 131000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001150,
+"title": "Apple iPhone 15 Plus 128GB",
+"price": 85000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001151,
+"title": "Apple iPhone 15 Plus 256GB",
+"price": 92000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001160,
+"title": "Apple iPhone 16 Plus 128GB",
+"price": 99000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467001161,
+"title": "Apple iPhone 16 Plus 256GB",
+"price": 106000.0,
+"category": "Mobiles",
+"brand": "Apple"
+},
+{
+"sku": 2467002001,
+"title": "Apple MacBook Air M1 13-inch 8GB RAM",
+"price": 92000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002011,
+"title": "Apple MacBook Air M1 13-inch 16GB RAM",
+"price": 112000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002002,
+"title": "Apple MacBook Air M2 13-inch 8GB RAM",
+"price": 114000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002012,
+"title": "Apple MacBook Air M2 13-inch 16GB RAM",
+"price": 134000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002003,
+"title": "Apple MacBook Air M3 13-inch 8GB RAM",
+"price": 129000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002013,
+"title": "Apple MacBook Air M3 13-inch 16GB RAM",
+"price": 149000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002004,
+"title": "Apple MacBook Air M3 15-inch 8GB RAM",
+"price": 149000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002014,
+"title": "Apple MacBook Air M3 15-inch 16GB RAM",
+"price": 169000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002005,
+"title": "Apple MacBook Pro 14-inch M3 8GB RAM",
+"price": 169000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002015,
+"title": "Apple MacBook Pro 14-inch M3 16GB RAM",
+"price": 189000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002006,
+"title": "Apple MacBook Pro 14-inch M3 Pro 8GB RAM",
+"price": 199000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002016,
+"title": "Apple MacBook Pro 14-inch M3 Pro 16GB RAM",
+"price": 219000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002007,
+"title": "Apple MacBook Pro 16-inch M3 Pro 8GB RAM",
+"price": 229000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002017,
+"title": "Apple MacBook Pro 16-inch M3 Pro 16GB RAM",
+"price": 249000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002008,
+"title": "Apple MacBook Pro 16-inch M3 Max 8GB RAM",
+"price": 299000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467002018,
+"title": "Apple MacBook Pro 16-inch M3 Max 16GB RAM",
+"price": 319000.0,
+"category": "Laptops",
+"brand": "Apple"
+},
+{
+"sku": 2467003001,
+"title": "Apple iPad 10th Gen Wi-Fi 64GB",
+"price": 34000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003002,
+"title": "Apple iPad 10th Gen Wi-Fi 256GB",
+"price": 46000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003003,
+"title": "Apple iPad Air M2 11-inch Wi-Fi 128GB",
+"price": 59000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003004,
+"title": "Apple iPad Air M2 13-inch Wi-Fi 128GB",
+"price": 72000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003005,
+"title": "Apple iPad Pro M4 11-inch Wi-Fi 256GB",
+"price": 99000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003006,
+"title": "Apple iPad Pro M4 13-inch Wi-Fi 256GB",
+"price": 119000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003007,
+"title": "Apple iPad Mini 7th Gen Wi-Fi 128GB",
+"price": 46000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467004001,
+"title": "Apple Apple Watch SE 2nd Gen 40mm GPS",
+"price": 29000.0,
+"category": "Wearables",
+"brand": "Apple"
+},
+{
+"sku": 2467004002,
+"title": "Apple Apple Watch SE 2nd Gen 44mm GPS",
+"price": 32000.0,
+"category": "Wearables",
+"brand": "Apple"
+},
+{
+"sku": 2467004003,
+"title": "Apple Apple Watch Series 9 41mm GPS",
+"price": 41900.0,
+"category": "Wearables",
+"brand": "Apple"
+},
+{
+"sku": 2467004004,
+"title": "Apple Apple Watch Series 9 45mm GPS",
+"price": 45900.0,
+"category": "Wearables",
+"brand": "Apple"
+},
+{
+"sku": 2467004005,
+"title": "Apple Apple Watch Series 10 42mm GPS",
+"price": 46900.0,
+"category": "Wearables",
+"brand": "Apple"
+},
+{
+"sku": 2467004006,
+"title": "Apple Apple Watch Series 10 46mm GPS",
+"price": 49900.0,
+"category": "Wearables",
+"brand": "Apple"
+},
+{
+"sku": 2467004007,
+"title": "Apple Apple Watch Ultra 2 49mm",
+"price": 89900.0,
+"category": "Wearables",
+"brand": "Apple"
+},
+{
+"sku": 2467005001,
+"title": "Apple AirPods 3rd Gen",
+"price": 19900.0,
+"category": "Audio",
+"brand": "Apple"
+},
+{
+"sku": 2467005002,
+"title": "Apple AirPods 4th Gen",
+"price": 12900.0,
+"category": "Audio",
+"brand": "Apple"
+},
+{
+"sku": 2467005003,
+"title": "Apple AirPods 4th Gen ANC",
+"price": 17900.0,
+"category": "Audio",
+"brand": "Apple"
+},
+{
+"sku": 2467005004,
+"title": "Apple AirPods Pro 2nd Gen",
+"price": 24900.0,
+"category": "Audio",
+"brand": "Apple"
+},
+{
+"sku": 2467005005,
+"title": "Apple AirPods Max USB-C",
+"price": 59900.0,
+"category": "Audio",
+"brand": "Apple"
+},
+{
+"sku": 2472001001,
+"title": "Samsung Galaxy S23 128GB",
+"price": 54999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001002,
+"title": "Samsung Galaxy S23+ 256GB",
+"price": 64999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001003,
+"title": "Samsung Galaxy S23 Ultra 256GB",
+"price": 79999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001004,
+"title": "Samsung Galaxy S24 128GB",
+"price": 59999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001005,
+"title": "Samsung Galaxy S24+ 256GB",
+"price": 74999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001006,
+"title": "Samsung Galaxy S24 Ultra 256GB",
+"price": 89999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001007,
+"title": "Samsung Galaxy S24 FE 128GB",
+"price": 44999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001008,
+"title": "Samsung Galaxy A15 128GB",
+"price": 14999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001009,
+"title": "Samsung Galaxy A25 128GB",
+"price": 19999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001010,
+"title": "Samsung Galaxy A35 5G 128GB",
+"price": 24999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001011,
+"title": "Samsung Galaxy A55 5G 128GB",
+"price": 34999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001012,
+"title": "Samsung Galaxy A54 5G 128GB",
+"price": 28999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001013,
+"title": "Samsung Galaxy M34 5G 128GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001014,
+"title": "Samsung Galaxy M54 5G 128GB",
+"price": 29999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001015,
+"title": "Samsung Galaxy Z Flip5 256GB",
+"price": 89999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001016,
+"title": "Samsung Galaxy Z Fold5 256GB",
+"price": 154999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001017,
+"title": "Samsung Galaxy Z Flip6 256GB",
+"price": 99999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001018,
+"title": "Samsung Galaxy Z Fold6 256GB",
+"price": 164999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001019,
+"title": "Samsung Galaxy F15 5G 128GB",
+"price": 13999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472001020,
+"title": "Samsung Galaxy F55 5G 128GB",
+"price": 26999.0,
+"category": "Mobiles",
+"brand": "Samsung"
+},
+{
+"sku": 2472002001,
+"title": "Samsung Galaxy Tab S9 FE Wi-Fi 128GB",
+"price": 29999.0,
+"category": "Tablets",
+"brand": "Samsung"
+},
+{
+"sku": 2472002002,
+"title": "Samsung Galaxy Tab S9 Wi-Fi 128GB",
+"price": 59999.0,
+"category": "Tablets",
+"brand": "Samsung"
+},
+{
+"sku": 2472002003,
+"title": "Samsung Galaxy Tab S9+ Wi-Fi 256GB",
+"price": 72999.0,
+"category": "Tablets",
+"brand": "Samsung"
+},
+{
+"sku": 2472002004,
+"title": "Samsung Galaxy Tab S9 Ultra Wi-Fi 256GB",
+"price": 99999.0,
+"category": "Tablets",
+"brand": "Samsung"
+},
+{
+"sku": 2472002005,
+"title": "Samsung Galaxy Tab A9 Wi-Fi 64GB",
+"price": 13999.0,
+"category": "Tablets",
+"brand": "Samsung"
+},
+{
+"sku": 2472002006,
+"title": "Samsung Galaxy Tab A9+ Wi-Fi 128GB",
+"price": 22999.0,
+"category": "Tablets",
+"brand": "Samsung"
+},
+{
+"sku": 2472003001,
+"title": "Samsung 43-inch Crystal 4K UHD TV",
+"price": 32000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003002,
+"title": "Samsung 50-inch Crystal 4K UHD TV",
+"price": 42000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003003,
+"title": "Samsung 55-inch Crystal 4K UHD TV",
+"price": 52000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003004,
+"title": "Samsung 65-inch Crystal 4K UHD TV",
+"price": 72000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003005,
+"title": "Samsung 43-inch QLED 4K TV",
+"price": 54000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003006,
+"title": "Samsung 55-inch QLED 4K TV",
+"price": 79000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003007,
+"title": "Samsung 65-inch QLED 4K TV",
+"price": 109000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003008,
+"title": "Samsung 55-inch Neo QLED 4K TV",
+"price": 129000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003009,
+"title": "Samsung 65-inch Neo QLED 4K TV",
+"price": 169000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472003010,
+"title": "Samsung 55-inch OLED 4K TV",
+"price": 149000.0,
+"category": "Televisions",
+"brand": "Samsung"
+},
+{
+"sku": 2472004001,
+"title": "Samsung 6.5kg Front Load Washing Machine",
+"price": 26000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2472004002,
+"title": "Samsung 7kg Front Load Washing Machine",
+"price": 29000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2472004003,
+"title": "Samsung 8kg Front Load Washing Machine",
+"price": 33000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2472004004,
+"title": "Samsung 9kg Front Load Washing Machine",
+"price": 38000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2472004005,
+"title": "Samsung 6.5kg Top Load Washing Machine",
+"price": 18000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2472004006,
+"title": "Samsung 7.5kg Top Load Washing Machine",
+"price": 21000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2472004007,
+"title": "Samsung 8kg Top Load Washing Machine",
+"price": 24000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2472004008,
+"title": "Samsung 11kg Front Load Washing Machine",
+"price": 48000.0,
+"category": "Home Appliances",
+"brand": "Samsung"
+},
+{
+"sku": 2455001010,
+"title": "Nike Air Jordan 1 Retro High OG Size UK-6",
+"price": 12999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001011,
+"title": "Nike Air Jordan 1 Retro High OG Size UK-7",
+"price": 12999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001012,
+"title": "Nike Air Jordan 1 Retro High OG Size UK-8",
+"price": 12999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001013,
+"title": "Nike Air Jordan 1 Retro High OG Size UK-9",
+"price": 12999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001014,
+"title": "Nike Air Jordan 1 Retro High OG Size UK-10",
+"price": 13999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001015,
+"title": "Nike Air Jordan 1 Retro High OG Size UK-11",
+"price": 13999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001020,
+"title": "Nike Air Jordan 4 Retro Size UK-7",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001021,
+"title": "Nike Air Jordan 4 Retro Size UK-8",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001022,
+"title": "Nike Air Jordan 4 Retro Size UK-9",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001023,
+"title": "Nike Air Jordan 4 Retro Size UK-10",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001024,
+"title": "Nike Air Jordan 4 Retro Size UK-11",
+"price": 15999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001025,
+"title": "Nike Air Jordan 4 Retro Size UK-12",
+"price": 15999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001030,
+"title": "Nike Air Max 90 Size UK-6",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001031,
+"title": "Nike Air Max 90 Size UK-7",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001032,
+"title": "Nike Air Max 90 Size UK-8",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001033,
+"title": "Nike Air Max 90 Size UK-9",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001034,
+"title": "Nike Air Max 90 Size UK-10",
+"price": 9499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001035,
+"title": "Nike Air Max 90 Size UK-11",
+"price": 9499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001040,
+"title": "Nike Air Max 270 Size UK-6",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001041,
+"title": "Nike Air Max 270 Size UK-7",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001042,
+"title": "Nike Air Max 270 Size UK-8",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001043,
+"title": "Nike Air Max 270 Size UK-9",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001044,
+"title": "Nike Air Max 270 Size UK-10",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001045,
+"title": "Nike Air Max 270 Size UK-11",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001050,
+"title": "Nike Air Force 1 Low Size UK-6",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001051,
+"title": "Nike Air Force 1 Low Size UK-7",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001052,
+"title": "Nike Air Force 1 Low Size UK-8",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001053,
+"title": "Nike Air Force 1 Low Size UK-9",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001054,
+"title": "Nike Air Force 1 Low Size UK-10",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001055,
+"title": "Nike Air Force 1 Low Size UK-11",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001060,
+"title": "Nike React Infinity Run Flyknit 4 Size UK-6",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001061,
+"title": "Nike React Infinity Run Flyknit 4 Size UK-7",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001062,
+"title": "Nike React Infinity Run Flyknit 4 Size UK-8",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001063,
+"title": "Nike React Infinity Run Flyknit 4 Size UK-9",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001064,
+"title": "Nike React Infinity Run Flyknit 4 Size UK-10",
+"price": 12499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001065,
+"title": "Nike React Infinity Run Flyknit 4 Size UK-11",
+"price": 12499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001070,
+"title": "Nike ZoomX Vaporfly Next% 3 Size UK-6",
+"price": 19999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001071,
+"title": "Nike ZoomX Vaporfly Next% 3 Size UK-7",
+"price": 19999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001072,
+"title": "Nike ZoomX Vaporfly Next% 3 Size UK-8",
+"price": 19999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001073,
+"title": "Nike ZoomX Vaporfly Next% 3 Size UK-9",
+"price": 19999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001074,
+"title": "Nike ZoomX Vaporfly Next% 3 Size UK-10",
+"price": 20999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001075,
+"title": "Nike ZoomX Vaporfly Next% 3 Size UK-11",
+"price": 20999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001080,
+"title": "Nike Pegasus 41 Size UK-6",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001081,
+"title": "Nike Pegasus 41 Size UK-7",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001082,
+"title": "Nike Pegasus 41 Size UK-8",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001083,
+"title": "Nike Pegasus 41 Size UK-9",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001084,
+"title": "Nike Pegasus 41 Size UK-10",
+"price": 11499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001085,
+"title": "Nike Pegasus 41 Size UK-11",
+"price": 11499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001090,
+"title": "Nike Blazer Mid 77 Size UK-6",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001091,
+"title": "Nike Blazer Mid 77 Size UK-7",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001092,
+"title": "Nike Blazer Mid 77 Size UK-8",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001093,
+"title": "Nike Blazer Mid 77 Size UK-9",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001094,
+"title": "Nike Blazer Mid 77 Size UK-10",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001095,
+"title": "Nike Blazer Mid 77 Size UK-11",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001100,
+"title": "Nike Dunk Low Retro Size UK-6",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001101,
+"title": "Nike Dunk Low Retro Size UK-7",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001102,
+"title": "Nike Dunk Low Retro Size UK-8",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001103,
+"title": "Nike Dunk Low Retro Size UK-9",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001104,
+"title": "Nike Dunk Low Retro Size UK-10",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001105,
+"title": "Nike Dunk Low Retro Size UK-11",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001110,
+"title": "Nike Free Run 5.0 Size UK-6",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001111,
+"title": "Nike Free Run 5.0 Size UK-7",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001112,
+"title": "Nike Free Run 5.0 Size UK-8",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001113,
+"title": "Nike Free Run 5.0 Size UK-9",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001114,
+"title": "Nike Free Run 5.0 Size UK-10",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001115,
+"title": "Nike Free Run 5.0 Size UK-11",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001120,
+"title": "Nike Metcon 9 Size UK-6",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001121,
+"title": "Nike Metcon 9 Size UK-7",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001122,
+"title": "Nike Metcon 9 Size UK-8",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001123,
+"title": "Nike Metcon 9 Size UK-9",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001124,
+"title": "Nike Metcon 9 Size UK-10",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455001125,
+"title": "Nike Metcon 9 Size UK-11",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Nike"
+},
+{
+"sku": 2455002000,
+"title": "Nike Dri-FIT Training T-Shirt XS",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002001,
+"title": "Nike Dri-FIT Training T-Shirt S",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002002,
+"title": "Nike Dri-FIT Training T-Shirt M",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002003,
+"title": "Nike Dri-FIT Training T-Shirt L",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002004,
+"title": "Nike Dri-FIT Training T-Shirt XL",
+"price": 2099.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002005,
+"title": "Nike Dri-FIT Training T-Shirt XXL",
+"price": 2199.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002010,
+"title": "Nike Sportswear Club T-Shirt XS",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002011,
+"title": "Nike Sportswear Club T-Shirt S",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002012,
+"title": "Nike Sportswear Club T-Shirt M",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002013,
+"title": "Nike Sportswear Club T-Shirt L",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002014,
+"title": "Nike Sportswear Club T-Shirt XL",
+"price": 2099.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002015,
+"title": "Nike Sportswear Club T-Shirt XXL",
+"price": 2199.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002020,
+"title": "Nike Air Graphic T-Shirt XS",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002021,
+"title": "Nike Air Graphic T-Shirt S",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002022,
+"title": "Nike Air Graphic T-Shirt M",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002023,
+"title": "Nike Air Graphic T-Shirt L",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002024,
+"title": "Nike Air Graphic T-Shirt XL",
+"price": 2099.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002025,
+"title": "Nike Air Graphic T-Shirt XXL",
+"price": 2199.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002030,
+"title": "Nike Legend T-Shirt XS",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002031,
+"title": "Nike Legend T-Shirt S",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002032,
+"title": "Nike Legend T-Shirt M",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002033,
+"title": "Nike Legend T-Shirt L",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002034,
+"title": "Nike Legend T-Shirt XL",
+"price": 2099.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002035,
+"title": "Nike Legend T-Shirt XXL",
+"price": 2199.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002040,
+"title": "Nike Pro Slim Fit T-Shirt XS",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002041,
+"title": "Nike Pro Slim Fit T-Shirt S",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002042,
+"title": "Nike Pro Slim Fit T-Shirt M",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002043,
+"title": "Nike Pro Slim Fit T-Shirt L",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002044,
+"title": "Nike Pro Slim Fit T-Shirt XL",
+"price": 2099.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2455002045,
+"title": "Nike Pro Slim Fit T-Shirt XXL",
+"price": 2199.0,
+"category": "Fashion Apparel",
+"brand": "Nike"
+},
+{
+"sku": 2456001010,
+"title": "Adidas Ultraboost 24 Size UK-6",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001011,
+"title": "Adidas Ultraboost 24 Size UK-7",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001012,
+"title": "Adidas Ultraboost 24 Size UK-8",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001013,
+"title": "Adidas Ultraboost 24 Size UK-9",
+"price": 14999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001014,
+"title": "Adidas Ultraboost 24 Size UK-10",
+"price": 15499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001015,
+"title": "Adidas Ultraboost 24 Size UK-11",
+"price": 15499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001020,
+"title": "Adidas Stan Smith Size UK-6",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001021,
+"title": "Adidas Stan Smith Size UK-7",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001022,
+"title": "Adidas Stan Smith Size UK-8",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001023,
+"title": "Adidas Stan Smith Size UK-9",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001024,
+"title": "Adidas Stan Smith Size UK-10",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001025,
+"title": "Adidas Stan Smith Size UK-11",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001030,
+"title": "Adidas Superstar Size UK-6",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001031,
+"title": "Adidas Superstar Size UK-7",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001032,
+"title": "Adidas Superstar Size UK-8",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001033,
+"title": "Adidas Superstar Size UK-9",
+"price": 8499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001034,
+"title": "Adidas Superstar Size UK-10",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001035,
+"title": "Adidas Superstar Size UK-11",
+"price": 8999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001040,
+"title": "Adidas Samba OG Size UK-6",
+"price": 9499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001041,
+"title": "Adidas Samba OG Size UK-7",
+"price": 9499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001042,
+"title": "Adidas Samba OG Size UK-8",
+"price": 9499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001043,
+"title": "Adidas Samba OG Size UK-9",
+"price": 9499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001044,
+"title": "Adidas Samba OG Size UK-10",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001045,
+"title": "Adidas Samba OG Size UK-11",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001050,
+"title": "Adidas NMD_R1 Size UK-6",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001051,
+"title": "Adidas NMD_R1 Size UK-7",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001052,
+"title": "Adidas NMD_R1 Size UK-8",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001053,
+"title": "Adidas NMD_R1 Size UK-9",
+"price": 10999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001054,
+"title": "Adidas NMD_R1 Size UK-10",
+"price": 11499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001055,
+"title": "Adidas NMD_R1 Size UK-11",
+"price": 11499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001060,
+"title": "Adidas Gazelle Size UK-6",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001061,
+"title": "Adidas Gazelle Size UK-7",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001062,
+"title": "Adidas Gazelle Size UK-8",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001063,
+"title": "Adidas Gazelle Size UK-9",
+"price": 7499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001064,
+"title": "Adidas Gazelle Size UK-10",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001065,
+"title": "Adidas Gazelle Size UK-11",
+"price": 7999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001070,
+"title": "Adidas Predator Accuracy.3 FG Football Shoes Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001071,
+"title": "Adidas Predator Accuracy.3 FG Football Shoes Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001072,
+"title": "Adidas Predator Accuracy.3 FG Football Shoes Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001073,
+"title": "Adidas Predator Accuracy.3 FG Football Shoes Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001074,
+"title": "Adidas Predator Accuracy.3 FG Football Shoes Size UK-10",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001075,
+"title": "Adidas Predator Accuracy.3 FG Football Shoes Size UK-11",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001080,
+"title": "Adidas Copa Pure.3 FG Football Shoes Size UK-6",
+"price": 5499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001081,
+"title": "Adidas Copa Pure.3 FG Football Shoes Size UK-7",
+"price": 5499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001082,
+"title": "Adidas Copa Pure.3 FG Football Shoes Size UK-8",
+"price": 5499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001083,
+"title": "Adidas Copa Pure.3 FG Football Shoes Size UK-9",
+"price": 5499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001084,
+"title": "Adidas Copa Pure.3 FG Football Shoes Size UK-10",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001085,
+"title": "Adidas Copa Pure.3 FG Football Shoes Size UK-11",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001090,
+"title": "Adidas Terrex Swift R3 Hiking Shoes Size UK-6",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001091,
+"title": "Adidas Terrex Swift R3 Hiking Shoes Size UK-7",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001092,
+"title": "Adidas Terrex Swift R3 Hiking Shoes Size UK-8",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001093,
+"title": "Adidas Terrex Swift R3 Hiking Shoes Size UK-9",
+"price": 9999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001094,
+"title": "Adidas Terrex Swift R3 Hiking Shoes Size UK-10",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001095,
+"title": "Adidas Terrex Swift R3 Hiking Shoes Size UK-11",
+"price": 10499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001100,
+"title": "Adidas Adizero Boston 12 Size UK-6",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001101,
+"title": "Adidas Adizero Boston 12 Size UK-7",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001102,
+"title": "Adidas Adizero Boston 12 Size UK-8",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001103,
+"title": "Adidas Adizero Boston 12 Size UK-9",
+"price": 11999.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001104,
+"title": "Adidas Adizero Boston 12 Size UK-10",
+"price": 12499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456001105,
+"title": "Adidas Adizero Boston 12 Size UK-11",
+"price": 12499.0,
+"category": "Footwear",
+"brand": "Adidas"
+},
+{
+"sku": 2456002000,
+"title": "Adidas Essentials Fleece Hoodie XS",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002001,
+"title": "Adidas Essentials Fleece Hoodie S",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002002,
+"title": "Adidas Essentials Fleece Hoodie M",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002003,
+"title": "Adidas Essentials Fleece Hoodie L",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002004,
+"title": "Adidas Essentials Fleece Hoodie XL",
+"price": 2599.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002005,
+"title": "Adidas Essentials Fleece Hoodie XXL",
+"price": 2699.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002010,
+"title": "Adidas Tiro 23 League Hoodie XS",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002011,
+"title": "Adidas Tiro 23 League Hoodie S",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002012,
+"title": "Adidas Tiro 23 League Hoodie M",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002013,
+"title": "Adidas Tiro 23 League Hoodie L",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002014,
+"title": "Adidas Tiro 23 League Hoodie XL",
+"price": 2599.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002015,
+"title": "Adidas Tiro 23 League Hoodie XXL",
+"price": 2699.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002020,
+"title": "Adidas Originals Trefoil Hoodie XS",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002021,
+"title": "Adidas Originals Trefoil Hoodie S",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002022,
+"title": "Adidas Originals Trefoil Hoodie M",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002023,
+"title": "Adidas Originals Trefoil Hoodie L",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002024,
+"title": "Adidas Originals Trefoil Hoodie XL",
+"price": 2599.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002025,
+"title": "Adidas Originals Trefoil Hoodie XXL",
+"price": 2699.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002030,
+"title": "Adidas Future Icons Hoodie XS",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002031,
+"title": "Adidas Future Icons Hoodie S",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002032,
+"title": "Adidas Future Icons Hoodie M",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002033,
+"title": "Adidas Future Icons Hoodie L",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002034,
+"title": "Adidas Future Icons Hoodie XL",
+"price": 2599.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2456002035,
+"title": "Adidas Future Icons Hoodie XXL",
+"price": 2699.0,
+"category": "Fashion Apparel",
+"brand": "Adidas"
+},
+{
+"sku": 2461001001,
+"title": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+"price": 26990.0,
+"category": "Audio",
+"brand": "Sony"
+},
+{
+"sku": 2461001002,
+"title": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+"price": 19990.0,
+"category": "Audio",
+"brand": "Sony"
+},
+{
+"sku": 2461001003,
+"title": "Sony WF-1000XM5 True Wireless Earbuds",
+"price": 19990.0,
+"category": "Audio",
+"brand": "Sony"
+},
+{
+"sku": 2461001004,
+"title": "Sony WF-1000XM4 True Wireless Earbuds",
+"price": 14990.0,
+"category": "Audio",
+"brand": "Sony"
+},
+{
+"sku": 2461001005,
+"title": "Sony LinkBuds S True Wireless Earbuds",
+"price": 9990.0,
+"category": "Audio",
+"brand": "Sony"
+},
+{
+"sku": 2461001006,
+"title": "Sony WH-CH720N Wireless Headphones",
+"price": 7990.0,
+"category": "Audio",
+"brand": "Sony"
+},
+{
+"sku": 2461001007,
+"title": "Sony WH-CH520 Wireless Headphones",
+"price": 3990.0,
+"category": "Audio",
+"brand": "Sony"
+},
+{
+"sku": 2461002001,
+"title": "Sony Alpha A6700 Mirrorless Camera Body",
+"price": 109990.0,
+"category": "Cameras & Accessories",
+"brand": "Sony"
+},
+{
+"sku": 2461002002,
+"title": "Sony Alpha A7 IV Mirrorless Camera Body",
+"price": 229990.0,
+"category": "Cameras & Accessories",
+"brand": "Sony"
+},
+{
+"sku": 2461002003,
+"title": "Sony Alpha ZV-E10 Mirrorless Camera",
+"price": 54990.0,
+"category": "Cameras & Accessories",
+"brand": "Sony"
+},
+{
+"sku": 2461002004,
+"title": "Sony Alpha ZV-1F Compact Camera",
+"price": 39990.0,
+"category": "Cameras & Accessories",
+"brand": "Sony"
+},
+{
+"sku": 2461003001,
+"title": "Sony PlayStation 5 Console Disc Edition",
+"price": 54990.0,
+"category": "Gaming",
+"brand": "Sony"
+},
+{
+"sku": 2461003002,
+"title": "Sony PlayStation 5 Console Digital Edition",
+"price": 44990.0,
+"category": "Gaming",
+"brand": "Sony"
+},
+{
+"sku": 2461003003,
+"title": "Sony PS5 DualSense Controller",
+"price": 5990.0,
+"category": "Gaming",
+"brand": "Sony"
+},
+{
+"sku": 2461003004,
+"title": "Sony PlayStation 4 Slim 1TB",
+"price": 29990.0,
+"category": "Gaming",
+"brand": "Sony"
+},
+{
+"sku": 2461003005,
+"title": "Sony PlayStation VR2",
+"price": 49990.0,
+"category": "Gaming",
+"brand": "Sony"
+},
+{
+"sku": 2461004001,
+"title": "Sony Bravia 43-inch 4K LED TV",
+"price": 54990.0,
+"category": "Televisions",
+"brand": "Sony"
+},
+{
+"sku": 2461004002,
+"title": "Sony Bravia 55-inch 4K OLED TV",
+"price": 149990.0,
+"category": "Televisions",
+"brand": "Sony"
+},
+{
+"sku": 2461004003,
+"title": "Sony Bravia 65-inch 4K OLED TV",
+"price": 199990.0,
+"category": "Televisions",
+"brand": "Sony"
+},
+{
+"sku": 2461004004,
+"title": "Sony Bravia 55-inch 4K LED TV",
+"price": 79990.0,
+"category": "Televisions",
+"brand": "Sony"
+},
+{
+"sku": 2461004005,
+"title": "Sony Bravia 75-inch 4K Mini LED TV",
+"price": 199990.0,
+"category": "Televisions",
+"brand": "Sony"
+},
+{
+"sku": 2463001001,
+"title": "LG OLED evo C4 55-inch 4K Smart TV",
+"price": 149999.0,
+"category": "Televisions",
+"brand": "LG"
+},
+{
+"sku": 2463001002,
+"title": "LG OLED evo C4 65-inch 4K Smart TV",
+"price": 199999.0,
+"category": "Televisions",
+"brand": "LG"
+},
+{
+"sku": 2463001003,
+"title": "LG OLED evo C4 77-inch 4K Smart TV",
+"price": 299999.0,
+"category": "Televisions",
+"brand": "LG"
+},
+{
+"sku": 2463001004,
+"title": "LG NanoCell 43-inch 4K Smart TV",
+"price": 34999.0,
+"category": "Televisions",
+"brand": "LG"
+},
+{
+"sku": 2463001005,
+"title": "LG NanoCell 55-inch 4K Smart TV",
+"price": 54999.0,
+"category": "Televisions",
+"brand": "LG"
+},
+{
+"sku": 2463002001,
+"title": "LG 8kg Front Load Washing Machine",
+"price": 34999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463002002,
+"title": "LG 9kg Front Load Washing Machine",
+"price": 39999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463002003,
+"title": "LG 10.5kg Front Load Washing Machine",
+"price": 47999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463002004,
+"title": "LG 7kg Top Load Washing Machine",
+"price": 22999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463003001,
+"title": "LG 260L Double Door Refrigerator",
+"price": 29999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463003002,
+"title": "LG 360L Double Door Refrigerator",
+"price": 39999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463003003,
+"title": "LG 516L French Door Refrigerator",
+"price": 89999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463003004,
+"title": "LG 185L Single Door Refrigerator",
+"price": 17999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463004001,
+"title": "LG 1.5 Ton 5 Star Dual Inverter AC",
+"price": 42999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463004002,
+"title": "LG 2 Ton 5 Star Dual Inverter AC",
+"price": 52999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463004003,
+"title": "LG 1 Ton 5 Star Dual Inverter AC",
+"price": 34999.0,
+"category": "Home Appliances",
+"brand": "LG"
+},
+{
+"sku": 2463005001,
+"title": "LG gram 14-inch Laptop i5 16GB",
+"price": 89990.0,
+"category": "Laptops",
+"brand": "LG"
+},
+{
+"sku": 2463005002,
+"title": "LG gram 16-inch Laptop i7 16GB",
+"price": 119990.0,
+"category": "Laptops",
+"brand": "LG"
+},
+{
+"sku": 2463005003,
+"title": "LG gram 17-inch Laptop i7 16GB",
+"price": 139990.0,
+"category": "Laptops",
+"brand": "LG"
+},
+{
+"sku": 2474001001,
+"title": "OnePlus Nord CE4 Lite 5G 128GB",
+"price": 19999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001002,
+"title": "OnePlus Nord CE4 5G 128GB",
+"price": 24999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001003,
+"title": "OnePlus Nord 4 5G 128GB",
+"price": 29999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001004,
+"title": "OnePlus 12R 128GB",
+"price": 39999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001005,
+"title": "OnePlus 12 256GB",
+"price": 64999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001006,
+"title": "OnePlus 13 256GB",
+"price": 69999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001007,
+"title": "OnePlus Open 512GB",
+"price": 139999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001008,
+"title": "OnePlus Nord CE3 Lite 128GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001009,
+"title": "OnePlus Nord 3 5G 128GB",
+"price": 33999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474001010,
+"title": "OnePlus 11 256GB",
+"price": 56999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474002001,
+"title": "OnePlus TV 43 Y1S Pro 43-inch",
+"price": 25999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474002002,
+"title": "OnePlus TV 55 Q2 Pro 55-inch QLED",
+"price": 54999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2474002003,
+"title": "OnePlus TV 65 Q2 Pro 65-inch QLED",
+"price": 74999.0,
+"category": "Mobiles",
+"brand": "OnePlus"
+},
+{
+"sku": 2481001001,
+"title": "boAt Airdopes 141 True Wireless Earbuds",
+"price": 1299.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481001002,
+"title": "boAt Airdopes 131 True Wireless Earbuds",
+"price": 999.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481001003,
+"title": "boAt Airdopes 441 True Wireless Earbuds",
+"price": 1799.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481001004,
+"title": "boAt Rockerz 255 Pro+ Bluetooth Earphones",
+"price": 1499.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481001005,
+"title": "boAt Rockerz 450 Bluetooth Headphones",
+"price": 1299.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481001006,
+"title": "boAt Rockerz 550 Bluetooth Headphones",
+"price": 1799.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481001007,
+"title": "boAt Stone 650 Bluetooth Speaker",
+"price": 2499.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481001008,
+"title": "boAt Stone 1200 Bluetooth Speaker",
+"price": 4999.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481002001,
+"title": "boAt Wave Neo 2 Smartwatch",
+"price": 1499.0,
+"category": "Wearables",
+"brand": "boAt"
+},
+{
+"sku": 2481002002,
+"title": "boAt Storm Call 2 Smartwatch",
+"price": 1999.0,
+"category": "Wearables",
+"brand": "boAt"
+},
+{
+"sku": 2481002003,
+"title": "boAt Matrix Smartwatch",
+"price": 2499.0,
+"category": "Wearables",
+"brand": "boAt"
+},
+{
+"sku": 2481002004,
+"title": "boAt Lunar Pro Smartwatch",
+"price": 2999.0,
+"category": "Wearables",
+"brand": "boAt"
+},
+{
+"sku": 2481002005,
+"title": "boAt Wave Flex Connect Smartwatch",
+"price": 1799.0,
+"category": "Wearables",
+"brand": "boAt"
+},
+{
+"sku": 2411001001,
+"title": "Atomic Habits by James Clear - Paperback",
+"price": 399.0,
+"category": "Books",
+"brand": "Atomic"
+},
+{
+"sku": 2411001002,
+"title": "The Psychology of Money by Morgan Housel - Paperback",
+"price": 349.0,
+"category": "Books",
+"brand": "The"
+},
+{
+"sku": 2411001003,
+"title": "Rich Dad Poor Dad by Robert Kiyosaki - Paperback",
+"price": 299.0,
+"category": "Books",
+"brand": "Rich"
+},
+{
+"sku": 2411001004,
+"title": "Think and Grow Rich by Napoleon Hill - Paperback",
+"price": 199.0,
+"category": "Books",
+"brand": "Think"
+},
+{
+"sku": 2411001005,
+"title": "The Alchemist by Paulo Coelho - Paperback",
+"price": 249.0,
+"category": "Books",
+"brand": "The"
+},
+{
+"sku": 2411001006,
+"title": "Zero to One by Peter Thiel - Paperback",
+"price": 399.0,
+"category": "Books",
+"brand": "Zero"
+},
+{
+"sku": 2411001007,
+"title": "Sapiens by Yuval Noah Harari - Paperback",
+"price": 499.0,
+"category": "Books",
+"brand": "Sapiens"
+},
+{
+"sku": 2411001008,
+"title": "Deep Work by Cal Newport - Paperback",
+"price": 399.0,
+"category": "Books",
+"brand": "Deep"
+},
+{
+"sku": 2411001009,
+"title": "The 4-Hour Workweek by Tim Ferriss - Paperback",
+"price": 449.0,
+"category": "Books",
+"brand": "The"
+},
+{
+"sku": 2411001010,
+"title": "Harry Potter and the Philosopher's Stone - Paperback",
+"price": 299.0,
+"category": "Books",
+"brand": "Harry"
+},
+{
+"sku": 2411001011,
+"title": "Harry Potter and the Chamber of Secrets - Paperback",
+"price": 299.0,
+"category": "Books",
+"brand": "Harry"
+},
+{
+"sku": 2411001012,
+"title": "Harry Potter and the Prisoner of Azkaban - Paperback",
+"price": 349.0,
+"category": "Books",
+"brand": "Harry"
+},
+{
+"sku": 2411001013,
+"title": "Harry Potter and the Goblet of Fire - Paperback",
+"price": 399.0,
+"category": "Books",
+"brand": "Harry"
+},
+{
+"sku": 2411001014,
+"title": "Harry Potter and the Order of the Phoenix - Paperback",
+"price": 449.0,
+"category": "Books",
+"brand": "Harry"
+},
+{
+"sku": 2411001015,
+"title": "Thinking Fast and Slow by Daniel Kahneman - Paperback",
+"price": 549.0,
+"category": "Books",
+"brand": "Thinking"
+},
+{
+"sku": 2411001016,
+"title": "The 48 Laws of Power by Robert Greene - Paperback",
+"price": 599.0,
+"category": "Books",
+"brand": "The"
+},
+{
+"sku": 2411001017,
+"title": "Start With Why by Simon Sinek - Paperback",
+"price": 349.0,
+"category": "Books",
+"brand": "Start"
+},
+{
+"sku": 2411001018,
+"title": "Ikigai: The Japanese Secret to a Long Life - Paperback",
+"price": 299.0,
+"category": "Books",
+"brand": "Ikigai:"
+},
+{
+"sku": 2411001019,
+"title": "Can't Hurt Me by David Goggins - Paperback",
+"price": 499.0,
+"category": "Books",
+"brand": "Can't"
+},
+{
+"sku": 2411001020,
+"title": "The Lean Startup by Eric Ries - Paperback",
+"price": 449.0,
+"category": "Books",
+"brand": "The"
+},
+{
+"sku": 2444001000,
+"title": "Levi's 501 Original Fit Jeans Waist-28x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001001,
+"title": "Levi's 501 Original Fit Jeans Waist-30x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001002,
+"title": "Levi's 501 Original Fit Jeans Waist-30x32",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001003,
+"title": "Levi's 501 Original Fit Jeans Waist-32x30",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001004,
+"title": "Levi's 501 Original Fit Jeans Waist-32x32",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001005,
+"title": "Levi's 501 Original Fit Jeans Waist-34x30",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001006,
+"title": "Levi's 501 Original Fit Jeans Waist-34x32",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001007,
+"title": "Levi's 501 Original Fit Jeans Waist-36x32",
+"price": 3299.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001010,
+"title": "Levi's 511 Slim Fit Jeans Waist-28x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001011,
+"title": "Levi's 511 Slim Fit Jeans Waist-30x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001012,
+"title": "Levi's 511 Slim Fit Jeans Waist-30x32",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001013,
+"title": "Levi's 511 Slim Fit Jeans Waist-32x30",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001014,
+"title": "Levi's 511 Slim Fit Jeans Waist-32x32",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001015,
+"title": "Levi's 511 Slim Fit Jeans Waist-34x30",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001016,
+"title": "Levi's 511 Slim Fit Jeans Waist-34x32",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001017,
+"title": "Levi's 511 Slim Fit Jeans Waist-36x32",
+"price": 3299.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001020,
+"title": "Levi's 512 Slim Taper Jeans Waist-28x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001021,
+"title": "Levi's 512 Slim Taper Jeans Waist-30x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001022,
+"title": "Levi's 512 Slim Taper Jeans Waist-30x32",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001023,
+"title": "Levi's 512 Slim Taper Jeans Waist-32x30",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001024,
+"title": "Levi's 512 Slim Taper Jeans Waist-32x32",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001025,
+"title": "Levi's 512 Slim Taper Jeans Waist-34x30",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001026,
+"title": "Levi's 512 Slim Taper Jeans Waist-34x32",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001027,
+"title": "Levi's 512 Slim Taper Jeans Waist-36x32",
+"price": 3299.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001030,
+"title": "Levi's 514 Straight Fit Jeans Waist-28x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001031,
+"title": "Levi's 514 Straight Fit Jeans Waist-30x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001032,
+"title": "Levi's 514 Straight Fit Jeans Waist-30x32",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001033,
+"title": "Levi's 514 Straight Fit Jeans Waist-32x30",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001034,
+"title": "Levi's 514 Straight Fit Jeans Waist-32x32",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001035,
+"title": "Levi's 514 Straight Fit Jeans Waist-34x30",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001036,
+"title": "Levi's 514 Straight Fit Jeans Waist-34x32",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001037,
+"title": "Levi's 514 Straight Fit Jeans Waist-36x32",
+"price": 3299.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001040,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-28x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001041,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-30x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001042,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-30x32",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001043,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-32x30",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001044,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-32x32",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001045,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-34x30",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001046,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-34x32",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001047,
+"title": "Levi's 519 Extreme Skinny Fit Jeans Waist-36x32",
+"price": 3299.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001050,
+"title": "Levi's 502 Taper Fit Jeans Waist-28x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001051,
+"title": "Levi's 502 Taper Fit Jeans Waist-30x30",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001052,
+"title": "Levi's 502 Taper Fit Jeans Waist-30x32",
+"price": 2999.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001053,
+"title": "Levi's 502 Taper Fit Jeans Waist-32x30",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001054,
+"title": "Levi's 502 Taper Fit Jeans Waist-32x32",
+"price": 3099.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001055,
+"title": "Levi's 502 Taper Fit Jeans Waist-34x30",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001056,
+"title": "Levi's 502 Taper Fit Jeans Waist-34x32",
+"price": 3199.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2444001057,
+"title": "Levi's 502 Taper Fit Jeans Waist-36x32",
+"price": 3299.0,
+"category": "Fashion Apparel",
+"brand": "Levi's"
+},
+{
+"sku": 2422001001,
+"title": "Prestige Aluminium Pressure Cooker 2L",
+"price": 799.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422001002,
+"title": "Prestige Aluminium Pressure Cooker 3L",
+"price": 999.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422001003,
+"title": "Prestige Aluminium Pressure Cooker 5L",
+"price": 1299.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422001004,
+"title": "Prestige Aluminium Pressure Cooker 7.5L",
+"price": 1799.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422002001,
+"title": "Prestige Non-Stick Tawa 28cm",
+"price": 799.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422002002,
+"title": "Prestige Non-Stick Tawa 30cm",
+"price": 899.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422002003,
+"title": "Prestige Non-Stick Kadai 24cm",
+"price": 999.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422002004,
+"title": "Prestige Non-Stick Kadai 26cm",
+"price": 1199.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422003001,
+"title": "Prestige Induction Cooktop 1600W",
+"price": 1999.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422003002,
+"title": "Prestige Induction Cooktop 2000W",
+"price": 2499.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422004001,
+"title": "Prestige Electric Rice Cooker 1L",
+"price": 799.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422004002,
+"title": "Prestige Electric Rice Cooker 1.8L",
+"price": 999.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422005001,
+"title": "Prestige Hand Blender 200W",
+"price": 899.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422005002,
+"title": "Prestige Mixer Grinder 750W 3 Jars",
+"price": 2499.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2422005003,
+"title": "Prestige Mixer Grinder 1000W 4 Jars",
+"price": 3499.0,
+"category": "Kitchen Appliances",
+"brand": "Prestige"
+},
+{
+"sku": 2465001001,
+"title": "Dell Inspiron 15 3520 i3 8GB 512GB SSD",
+"price": 39990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001002,
+"title": "Dell Inspiron 15 3520 i5 16GB 512GB SSD",
+"price": 54990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001003,
+"title": "Dell Inspiron 16 Plus i7 16GB 512GB SSD",
+"price": 84990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001004,
+"title": "Dell Vostro 3520 i5 8GB 512GB SSD",
+"price": 49990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001005,
+"title": "Dell XPS 15 i7 16GB 512GB OLED",
+"price": 179990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001006,
+"title": "Dell XPS 13 i7 16GB 512GB",
+"price": 139990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001007,
+"title": "Dell G15 Gaming Laptop i5 16GB 512GB RTX 3050",
+"price": 74990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001008,
+"title": "Dell G16 Gaming Laptop i7 16GB 1TB RTX 4060",
+"price": 109990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001009,
+"title": "Dell Latitude 5540 i5 16GB 512GB Business Laptop",
+"price": 89990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465001010,
+"title": "Dell Precision 3590 i7 32GB 1TB Workstation",
+"price": 149990.0,
+"category": "Laptops",
+"brand": "Dell"
+},
+{
+"sku": 2465002001,
+"title": "Dell 24-inch FHD IPS Monitor S2421H",
+"price": 14990.0,
+"category": "Computer Accessories",
+"brand": "Dell"
+},
+{
+"sku": 2465002002,
+"title": "Dell 27-inch QHD IPS Monitor S2722D",
+"price": 22990.0,
+"category": "Computer Accessories",
+"brand": "Dell"
+},
+{
+"sku": 2465002003,
+"title": "Dell 27-inch 4K IPS Monitor U2723QE",
+"price": 49990.0,
+"category": "Computer Accessories",
+"brand": "Dell"
+},
+{
+"sku": 2465002004,
+"title": "Dell 32-inch 4K UHD Monitor U3223QE",
+"price": 74990.0,
+"category": "Computer Accessories",
+"brand": "Dell"
+},
+{
+"sku": 2465002005,
+"title": "Dell 24-inch 165Hz Gaming Monitor G2422HS",
+"price": 17990.0,
+"category": "Gaming",
+"brand": "Dell"
+},
+{
+"sku": 2465002006,
+"title": "Dell 27-inch 165Hz Gaming Monitor G2724D",
+"price": 29990.0,
+"category": "Gaming",
+"brand": "Dell"
+},
+{
+"sku": 2466001001,
+"title": "HP Pavilion 15 i5 16GB 512GB SSD",
+"price": 54999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001002,
+"title": "HP Pavilion 15 i7 16GB 512GB SSD",
+"price": 69999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001003,
+"title": "HP Envy 13 i5 16GB 512GB SSD",
+"price": 79999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001004,
+"title": "HP Envy x360 i7 16GB 512GB SSD 2-in-1",
+"price": 99999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001005,
+"title": "HP Spectre x360 i7 32GB 1TB SSD 2-in-1",
+"price": 149999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001006,
+"title": "HP Victus 15 Gaming i5 16GB 512GB RTX 3050",
+"price": 69999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001007,
+"title": "HP Victus 16 Gaming i7 16GB 1TB RTX 4060",
+"price": 99999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001008,
+"title": "HP 15s i3 8GB 512GB SSD",
+"price": 39999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466001009,
+"title": "HP EliteBook 840 G10 i7 16GB 512GB Business",
+"price": 119999.0,
+"category": "Laptops",
+"brand": "HP"
+},
+{
+"sku": 2466002001,
+"title": "HP DeskJet 2331 All-in-One Printer",
+"price": 2999.0,
+"category": "Computer Accessories",
+"brand": "HP"
+},
+{
+"sku": 2466002002,
+"title": "HP DeskJet Ink Advantage 2776 All-in-One",
+"price": 3499.0,
+"category": "Computer Accessories",
+"brand": "HP"
+},
+{
+"sku": 2466002003,
+"title": "HP LaserJet MFP M140we",
+"price": 9999.0,
+"category": "Computer Accessories",
+"brand": "HP"
+},
+{
+"sku": 2466002004,
+"title": "HP Smart Tank 529 All-in-One Printer",
+"price": 7999.0,
+"category": "Computer Accessories",
+"brand": "HP"
+},
+{
+"sku": 2466002005,
+"title": "HP OfficeJet Pro 9010e All-in-One Printer",
+"price": 14999.0,
+"category": "Computer Accessories",
+"brand": "HP"
+},
+{
+"sku": 2478001001,
+"title": "Redmi 13C 128GB",
+"price": 8999.0,
+"category": "Mobiles",
+"brand": "Redmi"
+},
+{
+"sku": 2478001002,
+"title": "Redmi 13 5G 128GB",
+"price": 13999.0,
+"category": "Mobiles",
+"brand": "Redmi"
+},
+{
+"sku": 2478001003,
+"title": "Redmi Note 13 5G 128GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "Redmi"
+},
+{
+"sku": 2478001004,
+"title": "Redmi Note 13 Pro 5G 128GB",
+"price": 23999.0,
+"category": "Mobiles",
+"brand": "Redmi"
+},
+{
+"sku": 2478001005,
+"title": "Redmi Note 13 Pro+ 5G 256GB",
+"price": 29999.0,
+"category": "Mobiles",
+"brand": "Redmi"
+},
+{
+"sku": 2478001006,
+"title": "Xiaomi 14 256GB",
+"price": 59999.0,
+"category": "Mobiles",
+"brand": "Xiaomi"
+},
+{
+"sku": 2478001007,
+"title": "Xiaomi 14 Ultra 512GB",
+"price": 99999.0,
+"category": "Mobiles",
+"brand": "Xiaomi"
+},
+{
+"sku": 2478001008,
+"title": "Xiaomi POCO X6 Pro 5G 256GB",
+"price": 26999.0,
+"category": "Mobiles",
+"brand": "Xiaomi"
+},
+{
+"sku": 2478001009,
+"title": "Xiaomi POCO F6 5G 256GB",
+"price": 29999.0,
+"category": "Mobiles",
+"brand": "Xiaomi"
+},
+{
+"sku": 2478001010,
+"title": "Xiaomi POCO F6 Pro 5G 256GB",
+"price": 42999.0,
+"category": "Mobiles",
+"brand": "Xiaomi"
+},
+{
+"sku": 2478001011,
+"title": "Xiaomi POCO M6 Pro 128GB",
+"price": 14999.0,
+"category": "Mobiles",
+"brand": "Xiaomi"
+},
+{
+"sku": 2478001012,
+"title": "Xiaomi 13 Pro 256GB",
+"price": 74999.0,
+"category": "Mobiles",
+"brand": "Xiaomi"
+},
+{
+"sku": 2478001013,
+"title": "Redmi A3 64GB",
+"price": 6999.0,
+"category": "Mobiles",
+"brand": "Redmi"
+},
+{
+"sku": 2478001014,
+"title": "Redmi 12 5G 128GB",
+"price": 11999.0,
+"category": "Mobiles",
+"brand": "Redmi"
+},
+{
+"sku": 2433001001,
+"title": "LEGO Technic Bugatti Chiron 42083",
+"price": 34999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001002,
+"title": "LEGO Star Wars Millennium Falcon 75257",
+"price": 14999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001003,
+"title": "LEGO Creator Expert Eiffel Tower 10307",
+"price": 27999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001004,
+"title": "LEGO Ideas NASA Apollo Saturn V 92176",
+"price": 12999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001005,
+"title": "LEGO City Police Station 60316",
+"price": 7999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001006,
+"title": "LEGO Duplo My First Train Set 10955",
+"price": 3999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001007,
+"title": "LEGO Harry Potter Hogwarts Castle 71043",
+"price": 24999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001008,
+"title": "LEGO Marvel Avengers Tower 76166",
+"price": 9999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001009,
+"title": "LEGO Classic Creative Brick Box 11016",
+"price": 2499.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001010,
+"title": "LEGO Friends Heartlake City Hospital 41394",
+"price": 5499.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001011,
+"title": "LEGO Technic Land Rover Defender 42110",
+"price": 17999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001012,
+"title": "LEGO Architecture Statue of Liberty 21042",
+"price": 11999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001013,
+"title": "LEGO Speed Champions Ferrari 488 GT3 75886",
+"price": 2999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001014,
+"title": "LEGO Jurassic World T. Rex Breakout 76140",
+"price": 4999.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2433001015,
+"title": "LEGO Minecraft The Creeper Mine 21155",
+"price": 3499.0,
+"category": "Toys & Games",
+"brand": "LEGO"
+},
+{
+"sku": 2491001001,
+"title": "Lakme Absolute Matte Melt Liquid Lip Color - Red",
+"price": 549.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491001002,
+"title": "Lakme Absolute Matte Melt Liquid Lip Color - Pink",
+"price": 549.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491001003,
+"title": "Lakme Absolute Matte Melt Liquid Lip Color - Nude",
+"price": 549.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491001004,
+"title": "Lakme Absolute Matte Melt Liquid Lip Color - Berry",
+"price": 549.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491002001,
+"title": "Lakme Eyeconic Kajal - Black",
+"price": 199.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491002002,
+"title": "Lakme Eyeconic Kajal - Brown",
+"price": 199.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491003001,
+"title": "Lakme 9 to 5 Weightless Mousse Foundation - Ivory",
+"price": 649.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491003002,
+"title": "Lakme 9 to 5 Weightless Mousse Foundation - Beige",
+"price": 649.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491003003,
+"title": "Lakme 9 to 5 Weightless Mousse Foundation - Natural",
+"price": 649.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491004001,
+"title": "Lakme Sun Expert SPF 50 PA+++ Sunscreen 100ml",
+"price": 399.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491004002,
+"title": "Lakme Peach Milk Moisturizer 120ml",
+"price": 299.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491005001,
+"title": "Lakme Absolute Blur Perfect Makeup Primer 30ml",
+"price": 699.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2491005002,
+"title": "Lakme 9 to 5 Primer + Matte Powder Foundation - Rose",
+"price": 499.0,
+"category": "Beauty & Personal Care",
+"brand": "Lakme"
+},
+{
+"sku": 2488001001,
+"title": "MuscleBlaze Whey Protein 1kg - Chocolate",
+"price": 1799.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001002,
+"title": "MuscleBlaze Whey Protein 2kg - Chocolate",
+"price": 2999.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001003,
+"title": "MuscleBlaze Whey Protein 4kg - Chocolate",
+"price": 5499.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001004,
+"title": "MuscleBlaze Whey Protein 1kg - Vanilla",
+"price": 1799.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001005,
+"title": "MuscleBlaze Whey Protein 2kg - Vanilla",
+"price": 2999.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001006,
+"title": "MuscleBlaze Raw Whey Protein 1kg Unflavored",
+"price": 1499.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001007,
+"title": "MuscleBlaze Raw Whey Protein 2kg Unflavored",
+"price": 2499.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001008,
+"title": "MuscleBlaze Creatine Monohydrate 100g",
+"price": 499.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001009,
+"title": "MuscleBlaze Creatine Monohydrate 250g",
+"price": 999.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001010,
+"title": "MuscleBlaze BCAA Pro 450g - Green Apple",
+"price": 1299.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001011,
+"title": "MuscleBlaze Pre-Workout 300g - Orange",
+"price": 899.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001012,
+"title": "MuscleBlaze Mass Gainer 3kg - Chocolate",
+"price": 1999.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001013,
+"title": "MuscleBlaze Mass Gainer 6kg - Chocolate",
+"price": 3499.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001014,
+"title": "MuscleBlaze Omega-3 60 Softgels",
+"price": 699.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2488001015,
+"title": "MuscleBlaze Multivitamin 60 Tablets",
+"price": 549.0,
+"category": "Health & Wellness",
+"brand": "MuscleBlaze"
+},
+{
+"sku": 2479001001,
+"title": "Realme C65 5G 128GB",
+"price": 9999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001002,
+"title": "Realme Narzo 70 Pro 5G 128GB",
+"price": 18999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001003,
+"title": "Realme 13 5G 128GB",
+"price": 15999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001004,
+"title": "Realme 13 Pro 5G 256GB",
+"price": 27999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001005,
+"title": "Realme 13 Pro+ 5G 256GB",
+"price": 32999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001006,
+"title": "Realme 12 Pro+ 5G 128GB",
+"price": 29999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001007,
+"title": "Realme GT 6T 256GB",
+"price": 35999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001008,
+"title": "Realme GT 6 256GB",
+"price": 43999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001009,
+"title": "Realme 12x 5G 128GB",
+"price": 12999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2479001010,
+"title": "Realme P1 Pro 5G 128GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "Realme"
+},
+{
+"sku": 2458001001,
+"title": "Whirlpool 215L Single Door Refrigerator",
+"price": 16999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458001002,
+"title": "Whirlpool 265L Double Door Refrigerator",
+"price": 24999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458001003,
+"title": "Whirlpool 340L Double Door Refrigerator",
+"price": 34999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458001004,
+"title": "Whirlpool 480L French Door Refrigerator",
+"price": 64999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458002001,
+"title": "Whirlpool 6.5kg Fully Automatic Top Load Washing Machine",
+"price": 18999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458002002,
+"title": "Whirlpool 7kg Fully Automatic Top Load Washing Machine",
+"price": 21999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458002003,
+"title": "Whirlpool 8kg Front Load Washing Machine",
+"price": 32999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458003001,
+"title": "Whirlpool 1.5 Ton 5 Star Inverter Split AC",
+"price": 40999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458003002,
+"title": "Whirlpool 2 Ton 5 Star Inverter Split AC",
+"price": 50999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458004001,
+"title": "Whirlpool 20L Solo Microwave Oven",
+"price": 5499.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2458004002,
+"title": "Whirlpool 30L Convection Microwave Oven",
+"price": 9999.0,
+"category": "Home Appliances",
+"brand": "Whirlpool"
+},
+{
+"sku": 2457001000,
+"title": "Puma Suede Classic XXI Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001001,
+"title": "Puma Suede Classic XXI Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001002,
+"title": "Puma Suede Classic XXI Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001003,
+"title": "Puma Suede Classic XXI Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001004,
+"title": "Puma Suede Classic XXI Size UK-10",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001005,
+"title": "Puma Suede Classic XXI Size UK-11",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001010,
+"title": "Puma RS-X3 Puzzle Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001011,
+"title": "Puma RS-X3 Puzzle Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001012,
+"title": "Puma RS-X3 Puzzle Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001013,
+"title": "Puma RS-X3 Puzzle Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001014,
+"title": "Puma RS-X3 Puzzle Size UK-10",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001015,
+"title": "Puma RS-X3 Puzzle Size UK-11",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001020,
+"title": "Puma Cali Sport Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001021,
+"title": "Puma Cali Sport Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001022,
+"title": "Puma Cali Sport Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001023,
+"title": "Puma Cali Sport Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001024,
+"title": "Puma Cali Sport Size UK-10",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001025,
+"title": "Puma Cali Sport Size UK-11",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001030,
+"title": "Puma Softride Premier Running Shoes Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001031,
+"title": "Puma Softride Premier Running Shoes Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001032,
+"title": "Puma Softride Premier Running Shoes Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001033,
+"title": "Puma Softride Premier Running Shoes Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001034,
+"title": "Puma Softride Premier Running Shoes Size UK-10",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001035,
+"title": "Puma Softride Premier Running Shoes Size UK-11",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001040,
+"title": "Puma Velocity Nitro 3 Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001041,
+"title": "Puma Velocity Nitro 3 Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001042,
+"title": "Puma Velocity Nitro 3 Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001043,
+"title": "Puma Velocity Nitro 3 Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001044,
+"title": "Puma Velocity Nitro 3 Size UK-10",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001045,
+"title": "Puma Velocity Nitro 3 Size UK-11",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001050,
+"title": "Puma Fast-R Nitro Elite Running Shoes Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001051,
+"title": "Puma Fast-R Nitro Elite Running Shoes Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001052,
+"title": "Puma Fast-R Nitro Elite Running Shoes Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001053,
+"title": "Puma Fast-R Nitro Elite Running Shoes Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001054,
+"title": "Puma Fast-R Nitro Elite Running Shoes Size UK-10",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2457001055,
+"title": "Puma Fast-R Nitro Elite Running Shoes Size UK-11",
+"price": 6499.0,
+"category": "Footwear",
+"brand": "Puma"
+},
+{
+"sku": 2464001001,
+"title": "ASUS VivoBook 15 i5 16GB 512GB SSD",
+"price": 54999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464001002,
+"title": "ASUS VivoBook 15 i7 16GB 512GB SSD",
+"price": 69999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464001003,
+"title": "ASUS ZenBook 14 i5 16GB 512GB OLED",
+"price": 79999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464001004,
+"title": "ASUS ZenBook 14 i7 16GB 1TB OLED",
+"price": 99999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464001005,
+"title": "ASUS ROG Strix G15 i7 16GB 512GB RTX 4060",
+"price": 119999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464001006,
+"title": "ASUS ROG Strix Scar 16 i9 32GB 1TB RTX 4080",
+"price": 249999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464001007,
+"title": "ASUS TUF Gaming A15 Ryzen 7 16GB 512GB RTX 4060",
+"price": 89999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464001008,
+"title": "ASUS ProArt Studiobook 16 i9 32GB 1TB RTX 4070",
+"price": 199999.0,
+"category": "Laptops",
+"brand": "ASUS"
+},
+{
+"sku": 2464002001,
+"title": "ASUS ROG Strix Scope RX Gaming Keyboard",
+"price": 8999.0,
+"category": "Gaming",
+"brand": "ASUS"
+},
+{
+"sku": 2464002002,
+"title": "ASUS ROG Gladius III Gaming Mouse",
+"price": 5999.0,
+"category": "Gaming",
+"brand": "ASUS"
+},
+{
+"sku": 2464002003,
+"title": "ASUS ROG Swift 27-inch 165Hz Gaming Monitor",
+"price": 29999.0,
+"category": "Gaming",
+"brand": "ASUS"
+},
+{
+"sku": 2464002004,
+"title": "ASUS ROG Fusion II 500 Gaming Headset",
+"price": 9999.0,
+"category": "Audio",
+"brand": "ASUS"
+},
+{
+"sku": 2459001001,
+"title": "Philips LED Trimmer BT3221 Cordless",
+"price": 999.0,
+"category": "Beauty & Personal Care",
+"brand": "Philips"
+},
+{
+"sku": 2459001002,
+"title": "Philips Series 5000 Beard Trimmer BT5515",
+"price": 1999.0,
+"category": "Beauty & Personal Care",
+"brand": "Philips"
+},
+{
+"sku": 2459001003,
+"title": "Philips Series 7000 Beard Trimmer BT7220",
+"price": 2999.0,
+"category": "Beauty & Personal Care",
+"brand": "Philips"
+},
+{
+"sku": 2459001004,
+"title": "Philips Multigroom Series 7000 MG7715",
+"price": 2499.0,
+"category": "Beauty & Personal Care",
+"brand": "Philips"
+},
+{
+"sku": 2459002001,
+"title": "Philips HP8100 Hair Dryer 1000W",
+"price": 799.0,
+"category": "Beauty & Personal Care",
+"brand": "Philips"
+},
+{
+"sku": 2459002002,
+"title": "Philips BHD341 Hair Dryer 1800W",
+"price": 1499.0,
+"category": "Beauty & Personal Care",
+"brand": "Philips"
+},
+{
+"sku": 2459002003,
+"title": "Philips BHS386 Hair Straightener",
+"price": 1299.0,
+"category": "Beauty & Personal Care",
+"brand": "Philips"
+},
+{
+"sku": 2459003001,
+"title": "Philips Daily Collection Juicer HR1832",
+"price": 1799.0,
+"category": "Kitchen Appliances",
+"brand": "Philips"
+},
+{
+"sku": 2459003002,
+"title": "Philips HL7576 Mixer Grinder 750W",
+"price": 2499.0,
+"category": "Kitchen Appliances",
+"brand": "Philips"
+},
+{
+"sku": 2459003003,
+"title": "Philips HD9200 Air Fryer 1400W 4.1L",
+"price": 6999.0,
+"category": "Home Appliances",
+"brand": "Philips"
+},
+{
+"sku": 2459003004,
+"title": "Philips HD9252 Air Fryer XXL 2225W 6.2L",
+"price": 12999.0,
+"category": "Home Appliances",
+"brand": "Philips"
+},
+{
+"sku": 2459004001,
+"title": "Philips TAT1235 True Wireless Earbuds",
+"price": 1499.0,
+"category": "Audio",
+"brand": "Philips"
+},
+{
+"sku": 2459004002,
+"title": "Philips TAH5205 Over-Ear Headphones",
+"price": 2999.0,
+"category": "Audio",
+"brand": "Philips"
+},
+{
+"sku": 2459004003,
+"title": "Philips TAX5206 Bluetooth Speaker",
+"price": 3999.0,
+"category": "Audio",
+"brand": "Philips"
+},
+{
+"sku": 2483001001,
+"title": "Logitech G502 X PLUS Wireless Gaming Mouse",
+"price": 11999.0,
+"category": "Gaming",
+"brand": "Logitech"
+},
+{
+"sku": 2483001002,
+"title": "Logitech G Pro X Superlight 2 Gaming Mouse",
+"price": 13999.0,
+"category": "Gaming",
+"brand": "Logitech"
+},
+{
+"sku": 2483001003,
+"title": "Logitech G102 Prodigy Wired Gaming Mouse",
+"price": 1499.0,
+"category": "Gaming",
+"brand": "Logitech"
+},
+{
+"sku": 2483001004,
+"title": "Logitech G304 Wireless Gaming Mouse",
+"price": 2999.0,
+"category": "Gaming",
+"brand": "Logitech"
+},
+{
+"sku": 2483002001,
+"title": "Logitech G213 Prodigy Gaming Keyboard",
+"price": 3499.0,
+"category": "Gaming",
+"brand": "Logitech"
+},
+{
+"sku": 2483002002,
+"title": "Logitech G815 Mechanical Gaming Keyboard",
+"price": 11999.0,
+"category": "Gaming",
+"brand": "Logitech"
+},
+{
+"sku": 2483002003,
+"title": "Logitech G Pro X TKL Gaming Keyboard",
+"price": 13999.0,
+"category": "Gaming",
+"brand": "Logitech"
+},
+{
+"sku": 2483003001,
+"title": "Logitech G733 Wireless Gaming Headset",
+"price": 11999.0,
+"category": "Audio",
+"brand": "Logitech"
+},
+{
+"sku": 2483003002,
+"title": "Logitech G435 Wireless Gaming Headset",
+"price": 7999.0,
+"category": "Audio",
+"brand": "Logitech"
+},
+{
+"sku": 2483003003,
+"title": "Logitech G Pro X 2 Lightspeed Headset",
+"price": 17999.0,
+"category": "Audio",
+"brand": "Logitech"
+},
+{
+"sku": 2483004001,
+"title": "Logitech C920 HD Pro Webcam",
+"price": 7499.0,
+"category": "Cameras & Accessories",
+"brand": "Logitech"
+},
+{
+"sku": 2483004002,
+"title": "Logitech C270 HD Webcam",
+"price": 2299.0,
+"category": "Cameras & Accessories",
+"brand": "Logitech"
+},
+{
+"sku": 2483004003,
+"title": "Logitech StreamCam",
+"price": 9499.0,
+"category": "Cameras & Accessories",
+"brand": "Logitech"
+},
+{
+"sku": 2493001001,
+"title": "Fastrack Stunners Analog Watch - Black Dial",
+"price": 1295.0,
+"category": "Wearables",
+"brand": "Fastrack"
+},
+{
+"sku": 2493001002,
+"title": "Fastrack Ruffles Analog Watch - Blue Dial",
+"price": 1495.0,
+"category": "Wearables",
+"brand": "Fastrack"
+},
+{
+"sku": 2493001003,
+"title": "Fastrack Tees Analog Watch - White Dial",
+"price": 1095.0,
+"category": "Wearables",
+"brand": "Fastrack"
+},
+{
+"sku": 2493001004,
+"title": "Fastrack Race Analog Watch - Grey Dial",
+"price": 1595.0,
+"category": "Wearables",
+"brand": "Fastrack"
+},
+{
+"sku": 2493001005,
+"title": "Titan Neo Analog Watch - Silver Dial",
+"price": 2595.0,
+"category": "Wearables",
+"brand": "Titan"
+},
+{
+"sku": 2493001006,
+"title": "Titan Karishma Analog Watch - Gold Dial",
+"price": 3295.0,
+"category": "Wearables",
+"brand": "Titan"
+},
+{
+"sku": 2493001007,
+"title": "Titan Regalia Analog Watch - Rose Gold Dial",
+"price": 4995.0,
+"category": "Wearables",
+"brand": "Titan"
+},
+{
+"sku": 2493001008,
+"title": "Titan Smart 2 Smartwatch",
+"price": 4999.0,
+"category": "Wearables",
+"brand": "Titan"
+},
+{
+"sku": 2493001009,
+"title": "Fastrack Reflex Beat Smartwatch",
+"price": 2995.0,
+"category": "Wearables",
+"brand": "Fastrack"
+},
+{
+"sku": 2493001010,
+"title": "Fastrack Limitless FS1 Pro Smartwatch",
+"price": 3995.0,
+"category": "Wearables",
+"brand": "Fastrack"
+},
+{
+"sku": 2493001011,
+"title": "Titan Connected X Smartwatch",
+"price": 8999.0,
+"category": "Wearables",
+"brand": "Titan"
+},
+{
+"sku": 2493001012,
+"title": "Titan Juxt Pro Metal Smartwatch",
+"price": 9995.0,
+"category": "Wearables",
+"brand": "Titan"
+},
+{
+"sku": 2415001001,
+"title": "Tata Salt 1kg",
+"price": 28.0,
+"category": "Grocery & Gourmet",
+"brand": "Tata"
+},
+{
+"sku": 2415001002,
+"title": "Tata Salt 2kg",
+"price": 54.0,
+"category": "Grocery & Gourmet",
+"brand": "Tata"
+},
+{
+"sku": 2415002001,
+"title": "Tata Tea Premium 250g",
+"price": 119.0,
+"category": "Grocery & Gourmet",
+"brand": "Tata"
+},
+{
+"sku": 2415002002,
+"title": "Tata Tea Premium 500g",
+"price": 229.0,
+"category": "Grocery & Gourmet",
+"brand": "Tata"
+},
+{
+"sku": 2415002003,
+"title": "Tata Tea Gold 500g",
+"price": 279.0,
+"category": "Grocery & Gourmet",
+"brand": "Tata"
+},
+{
+"sku": 2415003001,
+"title": "Aashirvaad Atta Whole Wheat 5kg",
+"price": 249.0,
+"category": "Grocery & Gourmet",
+"brand": "Aashirvaad"
+},
+{
+"sku": 2415003002,
+"title": "Aashirvaad Atta Whole Wheat 10kg",
+"price": 479.0,
+"category": "Grocery & Gourmet",
+"brand": "Aashirvaad"
+},
+{
+"sku": 2415004001,
+"title": "Surf Excel Matic Liquid Detergent 1L",
+"price": 199.0,
+"category": "Grocery & Gourmet",
+"brand": "Surf Excel"
+},
+{
+"sku": 2415004002,
+"title": "Surf Excel Matic Liquid Detergent 2L",
+"price": 369.0,
+"category": "Grocery & Gourmet",
+"brand": "Surf Excel"
+},
+{
+"sku": 2415005001,
+"title": "Ariel Matic Front Load Powder 4kg",
+"price": 649.0,
+"category": "Grocery & Gourmet",
+"brand": "Ariel"
+},
+{
+"sku": 2415005002,
+"title": "Ariel Matic Front Load Powder 8kg",
+"price": 1099.0,
+"category": "Grocery & Gourmet",
+"brand": "Ariel"
+},
+{
+"sku": 2415006001,
+"title": "Kissan Mixed Fruit Jam 500g",
+"price": 139.0,
+"category": "Grocery & Gourmet",
+"brand": "Kissan"
+},
+{
+"sku": 2415006002,
+"title": "Kissan Mixed Fruit Jam 1kg",
+"price": 249.0,
+"category": "Grocery & Gourmet",
+"brand": "Kissan"
+},
+{
+"sku": 2415007001,
+"title": "Maggi 2-Minute Noodles 70g",
+"price": 14.0,
+"category": "Grocery & Gourmet",
+"brand": "Maggi"
+},
+{
+"sku": 2415007002,
+"title": "Maggi 2-Minute Noodles Pack of 12",
+"price": 159.0,
+"category": "Grocery & Gourmet",
+"brand": "Maggi"
+},
+{
+"sku": 2415008001,
+"title": "Horlicks Original 500g",
+"price": 235.0,
+"category": "Grocery & Gourmet",
+"brand": "Horlicks"
+},
+{
+"sku": 2415008002,
+"title": "Horlicks Original 1kg",
+"price": 429.0,
+"category": "Grocery & Gourmet",
+"brand": "Horlicks"
+},
+{
+"sku": 2415009001,
+"title": "Bournvita 500g",
+"price": 229.0,
+"category": "Grocery & Gourmet",
+"brand": "Bournvita"
+},
+{
+"sku": 2415009002,
+"title": "Bournvita 1kg",
+"price": 419.0,
+"category": "Grocery & Gourmet",
+"brand": "Bournvita"
+},
+{
+"sku": 2415010001,
+"title": "Amul Butter 500g",
+"price": 265.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2415011001,
+"title": "Amul Cheese Slices 750g",
+"price": 299.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2415012001,
+"title": "Britannia Good Day Cashew Cookies 600g",
+"price": 65.0,
+"category": "Grocery & Gourmet",
+"brand": "Britannia"
+},
+{
+"sku": 2415013001,
+"title": "Parle-G Original Glucose Biscuits 800g",
+"price": 50.0,
+"category": "Grocery & Gourmet",
+"brand": "Parle-G"
+},
+{
+"sku": 2415014001,
+"title": "Lay's American Style Cream & Onion Chips 48g",
+"price": 20.0,
+"category": "Grocery & Gourmet",
+"brand": "Lay's"
+},
+{
+"sku": 2415014002,
+"title": "Lay's American Style Cream & Onion Chips 109g",
+"price": 40.0,
+"category": "Grocery & Gourmet",
+"brand": "Lay's"
+},
+{
+"sku": 2415015001,
+"title": "Dettol Original Soap 125g Pack of 4",
+"price": 120.0,
+"category": "Grocery & Gourmet",
+"brand": "Dettol"
+},
+{
+"sku": 2415016001,
+"title": "Dove Beauty Cream Bar 100g Pack of 3",
+"price": 195.0,
+"category": "Beauty & Personal Care",
+"brand": "Dove"
+},
+{
+"sku": 2415017001,
+"title": "Colgate Strong Teeth Toothpaste 300g",
+"price": 109.0,
+"category": "Grocery & Gourmet",
+"brand": "Colgate"
+},
+{
+"sku": 2415017002,
+"title": "Colgate Total Advanced Health 240g",
+"price": 229.0,
+"category": "Grocery & Gourmet",
+"brand": "Colgate"
+},
+{
+"sku": 2415018001,
+"title": "Pantene Pro-V Shampoo 380ml",
+"price": 349.0,
+"category": "Beauty & Personal Care",
+"brand": "Pantene"
+},
+{
+"sku": 2415019001,
+"title": "Head & Shoulders Anti-Dandruff Shampoo 400ml",
+"price": 379.0,
+"category": "Beauty & Personal Care",
+"brand": "Head & Shoulders"
+},
+{
+"sku": 2415020001,
+"title": "Clinic Plus Shampoo 175ml",
+"price": 85.0,
+"category": "Beauty & Personal Care",
+"brand": "Clinic Plus"
+},
+{
+"sku": 2431001001,
+"title": "Godrej Interio Slimline Steel Almirah 2 Doors - Grey",
+"price": 8999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431001002,
+"title": "Godrej Interio Slimline Steel Almirah 3 Doors - Brown",
+"price": 11999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431002001,
+"title": "Godrej Interio Study Table 3.5 Ft - Walnut Brown",
+"price": 4999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431002002,
+"title": "Godrej Interio Study Table 4 Ft - Natural Wenge",
+"price": 5999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431003001,
+"title": "Godrej Interio Hillock Bed Frame Queen Size - Walnut",
+"price": 22999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431003002,
+"title": "Godrej Interio Hillock Bed Frame King Size - Walnut",
+"price": 27999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431004001,
+"title": "Godrej Interio Optima 3-Seater Sofa - Grey",
+"price": 34999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431004002,
+"title": "Godrej Interio Optima L-Shape Sofa - Beige",
+"price": 59999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431005001,
+"title": "Godrej Interio Zest Dining Table 4-Seater",
+"price": 19999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2431005002,
+"title": "Godrej Interio Zest Dining Table 6-Seater",
+"price": 28999.0,
+"category": "Furniture",
+"brand": "Godrej"
+},
+{
+"sku": 2477001001,
+"title": "Vivo Y28 5G 128GB",
+"price": 12999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001002,
+"title": "Vivo Y36 5G 128GB",
+"price": 16999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001003,
+"title": "Vivo V29 5G 128GB",
+"price": 28999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001004,
+"title": "Vivo V29 Pro 5G 256GB",
+"price": 34999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001005,
+"title": "Vivo V30 5G 256GB",
+"price": 33999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001006,
+"title": "Vivo V30 Pro 5G 256GB",
+"price": 43999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001007,
+"title": "Vivo X100 256GB",
+"price": 63999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001008,
+"title": "Vivo X100 Pro 256GB",
+"price": 89999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001009,
+"title": "Vivo T3 5G 128GB",
+"price": 15999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2477001010,
+"title": "Vivo T3x 5G 128GB",
+"price": 11999.0,
+"category": "Mobiles",
+"brand": "Vivo"
+},
+{
+"sku": 2476001001,
+"title": "OPPO A3 Pro 5G 128GB",
+"price": 14999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001002,
+"title": "OPPO A60 5G 128GB",
+"price": 13999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001003,
+"title": "OPPO Reno 11 5G 256GB",
+"price": 29999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001004,
+"title": "OPPO Reno 11 Pro 5G 256GB",
+"price": 36999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001005,
+"title": "OPPO Reno 12 5G 256GB",
+"price": 32999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001006,
+"title": "OPPO Reno 12 Pro 5G 256GB",
+"price": 42999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001007,
+"title": "OPPO Find X7 Ultra 512GB",
+"price": 89999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001008,
+"title": "OPPO Find N3 512GB Foldable",
+"price": 139999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001009,
+"title": "OPPO K12x 5G 128GB",
+"price": 12999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2476001010,
+"title": "OPPO A78 5G 128GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "OPPO"
+},
+{
+"sku": 2468001001,
+"title": "Lenovo IdeaPad Slim 3 i3 8GB 512GB SSD",
+"price": 34999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468001002,
+"title": "Lenovo IdeaPad Slim 3 i5 16GB 512GB SSD",
+"price": 49999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468001003,
+"title": "Lenovo IdeaPad Slim 5 i7 16GB 512GB SSD",
+"price": 74999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468001004,
+"title": "Lenovo ThinkPad E14 i5 16GB 512GB SSD",
+"price": 74999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468001005,
+"title": "Lenovo ThinkPad X1 Carbon i7 32GB 1TB SSD",
+"price": 179999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468001006,
+"title": "Lenovo Legion 5 Ryzen 7 16GB 512GB RTX 4060",
+"price": 99999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468001007,
+"title": "Lenovo Legion 7 i9 32GB 1TB RTX 4080",
+"price": 199999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468001008,
+"title": "Lenovo Yoga Book 9i i7 16GB 1TB 2-in-1",
+"price": 169999.0,
+"category": "Laptops",
+"brand": "Lenovo"
+},
+{
+"sku": 2468002001,
+"title": "Lenovo Tab M10 FHD Plus 4GB 128GB Wi-Fi",
+"price": 14999.0,
+"category": "Tablets",
+"brand": "Lenovo"
+},
+{
+"sku": 2468002002,
+"title": "Lenovo Tab P12 Pro 8GB 256GB Wi-Fi",
+"price": 49999.0,
+"category": "Tablets",
+"brand": "Lenovo"
+},
+{
+"sku": 2468002003,
+"title": "Lenovo Tab Extreme 12GB 256GB Wi-Fi",
+"price": 69999.0,
+"category": "Tablets",
+"brand": "Lenovo"
+},
+{
+"sku": 2435001001,
+"title": "Bosch Car Jump Starter 12000mAh",
+"price": 3499.0,
+"category": "Automotive",
+"brand": "Bosch"
+},
+{
+"sku": 2435001002,
+"title": "Portronics Car Vacuum Cleaner 12V",
+"price": 999.0,
+"category": "Home Appliances",
+"brand": "Portronics"
+},
+{
+"sku": 2435001003,
+"title": "Michelin Tire Inflator Pump",
+"price": 2499.0,
+"category": "Automotive",
+"brand": "Michelin"
+},
+{
+"sku": 2435001004,
+"title": "Qubo Smart Dashcam Pro 4K",
+"price": 5999.0,
+"category": "Automotive",
+"brand": "Qubo"
+},
+{
+"sku": 2435001005,
+"title": "AutoSun Car Seat Cover Set - Black",
+"price": 1299.0,
+"category": "Automotive",
+"brand": "AutoSun"
+},
+{
+"sku": 2435001006,
+"title": "HALO Smart Car Charger Dual USB-C 65W",
+"price": 1499.0,
+"category": "Automotive",
+"brand": "HALO"
+},
+{
+"sku": 2435001007,
+"title": "Perfume Car Air Freshener Leather Scent",
+"price": 199.0,
+"category": "Beauty & Personal Care",
+"brand": "Perfume"
+},
+{
+"sku": 2435001008,
+"title": "Bosch Car Battery 35Ah",
+"price": 3299.0,
+"category": "Automotive",
+"brand": "Bosch"
+},
+{
+"sku": 2435002001,
+"title": "Hero Lectro E5 Electric Cycle",
+"price": 29999.0,
+"category": "Automotive",
+"brand": "Hero"
+},
+{
+"sku": 2435002002,
+"title": "Firefox Road Runner Pro 21S 700C Cycle",
+"price": 16999.0,
+"category": "Automotive",
+"brand": "Firefox"
+},
+{
+"sku": 2435002003,
+"title": "Hercules Roadeo Strider Mountain Cycle",
+"price": 8999.0,
+"category": "Automotive",
+"brand": "Hercules"
+},
+{
+"sku": 2435002004,
+"title": "Mach City iBike Single Speed City Cycle",
+"price": 7999.0,
+"category": "Automotive",
+"brand": "Mach City"
+},
+{
+"sku": 2469001001,
+"title": "Microsoft Surface Pro 10 i5 16GB 256GB",
+"price": 109999.0,
+"category": "Laptops",
+"brand": "Microsoft"
+},
+{
+"sku": 2469001002,
+"title": "Microsoft Surface Pro 10 i7 32GB 512GB",
+"price": 159999.0,
+"category": "Laptops",
+"brand": "Microsoft"
+},
+{
+"sku": 2469001003,
+"title": "Microsoft Surface Laptop 6 i5 16GB 512GB",
+"price": 119999.0,
+"category": "Laptops",
+"brand": "Microsoft"
+},
+{
+"sku": 2469001004,
+"title": "Microsoft Surface Laptop 6 i7 32GB 512GB",
+"price": 149999.0,
+"category": "Laptops",
+"brand": "Microsoft"
+},
+{
+"sku": 2469001005,
+"title": "Microsoft Surface Laptop Go 3 i5 8GB 256GB",
+"price": 79999.0,
+"category": "Laptops",
+"brand": "Microsoft"
+},
+{
+"sku": 2469002001,
+"title": "Xbox Series X 1TB Console",
+"price": 54990.0,
+"category": "Gaming",
+"brand": "Xbox"
+},
+{
+"sku": 2469002002,
+"title": "Xbox Series S 512GB Console",
+"price": 34990.0,
+"category": "Gaming",
+"brand": "Xbox"
+},
+{
+"sku": 2469002003,
+"title": "Xbox Wireless Controller Carbon Black",
+"price": 5990.0,
+"category": "Gaming",
+"brand": "Xbox"
+},
+{
+"sku": 2469002004,
+"title": "Xbox Game Pass Ultimate 3 Month",
+"price": 1450.0,
+"category": "Gaming",
+"brand": "Xbox"
+},
+{
+"sku": 2469003001,
+"title": "Microsoft Arc Mouse Bluetooth",
+"price": 4499.0,
+"category": "Computer Accessories",
+"brand": "Microsoft"
+},
+{
+"sku": 2469003002,
+"title": "Microsoft Ergonomic Keyboard",
+"price": 5999.0,
+"category": "Computer Accessories",
+"brand": "Microsoft"
+},
+{
+"sku": 2469003003,
+"title": "Microsoft Comfort Mouse 3000",
+"price": 999.0,
+"category": "Computer Accessories",
+"brand": "Microsoft"
+},
+{
+"sku": 2481003001,
+"title": "boAt Aavante Bar 1600D 160W Soundbar",
+"price": 6999.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481003002,
+"title": "boAt Aavante Bar 2000D 200W Soundbar",
+"price": 8999.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481003003,
+"title": "boAt Partypal 100 Party Speaker",
+"price": 4999.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481003004,
+"title": "boAt Stone 1500 Wireless Speaker",
+"price": 3999.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481003005,
+"title": "boAt Stone 352 Wireless Speaker",
+"price": 1799.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2481003006,
+"title": "boAt Stone 650 Pro Wireless Speaker",
+"price": 2999.0,
+"category": "Audio",
+"brand": "boAt"
+},
+{
+"sku": 2453001001,
+"title": "Yonex Astrox 99 Pro Badminton Racket",
+"price": 12999.0,
+"category": "Sports & Fitness",
+"brand": "Yonex"
+},
+{
+"sku": 2453001002,
+"title": "Yonex Nanoflare 1000Z Badminton Racket",
+"price": 14999.0,
+"category": "Sports & Fitness",
+"brand": "Yonex"
+},
+{
+"sku": 2453001003,
+"title": "Yonex Arcsaber 11 Pro Badminton Racket",
+"price": 9999.0,
+"category": "Sports & Fitness",
+"brand": "Yonex"
+},
+{
+"sku": 2453001004,
+"title": "Yonex Voltric 80 E-Tune Badminton Racket",
+"price": 6999.0,
+"category": "Sports & Fitness",
+"brand": "Yonex"
+},
+{
+"sku": 2453001005,
+"title": "Yonex Duora 10 Badminton Racket",
+"price": 5499.0,
+"category": "Sports & Fitness",
+"brand": "Yonex"
+},
+{
+"sku": 2453002001,
+"title": "Yonex Mavis 350 Nylon Shuttlecock Yellow Pack of 6",
+"price": 799.0,
+"category": "Sports & Fitness",
+"brand": "Yonex"
+},
+{
+"sku": 2453002002,
+"title": "Yonex AS-9 Feather Shuttlecock Pack of 12",
+"price": 1299.0,
+"category": "Sports & Fitness",
+"brand": "Yonex"
+},
+{
+"sku": 2453003001,
+"title": "Yonex SHB 65 Z3 Badminton Shoes Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Yonex"
+},
+{
+"sku": 2453003002,
+"title": "Yonex SHB 65 Z3 Badminton Shoes Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Yonex"
+},
+{
+"sku": 2453003003,
+"title": "Yonex SHB 65 Z3 Badminton Shoes Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Yonex"
+},
+{
+"sku": 2453003004,
+"title": "Yonex SHB 65 Z3 Badminton Shoes Size UK-10",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Yonex"
+},
+{
+"sku": 2453003005,
+"title": "Yonex Power Cushion 65 X3 Shoes Size UK-8",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Yonex"
+},
+{
+"sku": 2453003006,
+"title": "Yonex Power Cushion 65 X3 Shoes Size UK-9",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Yonex"
+},
+{
+"sku": 2447001001,
+"title": "SS Ton Elite Cricket Bat - Short Handle",
+"price": 6499.0,
+"category": "Sports & Fitness",
+"brand": "SS"
+},
+{
+"sku": 2447001002,
+"title": "SS Ton Professional Cricket Bat - Long Handle",
+"price": 4999.0,
+"category": "Sports & Fitness",
+"brand": "SS"
+},
+{
+"sku": 2447001003,
+"title": "SG Kits Boss Cricket Bat - Short Handle",
+"price": 7999.0,
+"category": "Sports & Fitness",
+"brand": "SG"
+},
+{
+"sku": 2447001004,
+"title": "SG RP Icon Cricket Bat - Short Handle",
+"price": 9999.0,
+"category": "Sports & Fitness",
+"brand": "SG"
+},
+{
+"sku": 2447002001,
+"title": "SS Cricket Helmet Steel Grille - L",
+"price": 2499.0,
+"category": "Sports & Fitness",
+"brand": "SS"
+},
+{
+"sku": 2447002002,
+"title": "SS Cricket Helmet Steel Grille - XL",
+"price": 2499.0,
+"category": "Sports & Fitness",
+"brand": "SS"
+},
+{
+"sku": 2447002003,
+"title": "SG Cricket Helmet Club - M",
+"price": 1999.0,
+"category": "Sports & Fitness",
+"brand": "SG"
+},
+{
+"sku": 2447003001,
+"title": "SS Cricket Pad Men - Right Hand",
+"price": 1999.0,
+"category": "Sports & Fitness",
+"brand": "SS"
+},
+{
+"sku": 2447003002,
+"title": "SG Club Cricket Batting Pad - Men",
+"price": 1499.0,
+"category": "Sports & Fitness",
+"brand": "SG"
+},
+{
+"sku": 2447004001,
+"title": "SG RP Icon Cricket Batting Gloves - Right",
+"price": 1299.0,
+"category": "Sports & Fitness",
+"brand": "SG"
+},
+{
+"sku": 2447004002,
+"title": "SS Leather Wicket Keeping Gloves - Men",
+"price": 1799.0,
+"category": "Sports & Fitness",
+"brand": "SS"
+},
+{
+"sku": 2447005001,
+"title": "Dukes County Cricket Ball - Red",
+"price": 999.0,
+"category": "Sports & Fitness",
+"brand": "Dukes"
+},
+{
+"sku": 2447005002,
+"title": "SG Test Cricket Ball - Red",
+"price": 799.0,
+"category": "Sports & Fitness",
+"brand": "SG"
+},
+{
+"sku": 2447005003,
+"title": "Cosco Cricket Ball - White Pack of 3",
+"price": 599.0,
+"category": "Sports & Fitness",
+"brand": "Cosco"
+},
+{
+"sku": 2494001001,
+"title": "Tanishq 22KT Gold Stud Earrings Floral Design",
+"price": 8999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001002,
+"title": "Tanishq 22KT Gold Chain 18-inch 5g",
+"price": 28999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001003,
+"title": "Tanishq 18KT Gold Diamond Ring 0.10ct",
+"price": 15999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001004,
+"title": "Tanishq 18KT Gold Diamond Earrings 0.12ct",
+"price": 17999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001005,
+"title": "Tanishq 925 Silver Pendant with Chain",
+"price": 2499.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001006,
+"title": "Tanishq 925 Silver Bangle Set of 2",
+"price": 1999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001007,
+"title": "Tanishq Pearl Necklace 925 Silver",
+"price": 4999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001008,
+"title": "Tanishq Iva 18KT Gold Bracelet",
+"price": 9999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001009,
+"title": "Tanishq Mia 14KT Gold Nose Pin Diamond",
+"price": 4999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2494001010,
+"title": "Tanishq Mia 14KT White Gold Diamond Pendant",
+"price": 8999.0,
+"category": "Jewellery",
+"brand": "Tanishq"
+},
+{
+"sku": 2418001001,
+"title": "Reynolds 045 Fine Carbure Ball Pen Blue Pack of 20",
+"price": 99.0,
+"category": "Stationery",
+"brand": "Reynolds"
+},
+{
+"sku": 2418001002,
+"title": "Reynolds Jiffy Gel Blue Ink Pen Pack of 10",
+"price": 99.0,
+"category": "Stationery",
+"brand": "Reynolds"
+},
+{
+"sku": 2418001003,
+"title": "Faber-Castell Grip 2020 Ballpen Blue Pack of 10",
+"price": 179.0,
+"category": "Stationery",
+"brand": "Faber-Castell"
+},
+{
+"sku": 2418001004,
+"title": "Pilot G2 Retractable Gel Pen Black Pack of 5",
+"price": 299.0,
+"category": "Stationery",
+"brand": "Pilot"
+},
+{
+"sku": 2418002001,
+"title": "Classmate Premium 6 Subject Spiral Notebook 300 Pages",
+"price": 199.0,
+"category": "Laptops",
+"brand": "Classmate"
+},
+{
+"sku": 2418002002,
+"title": "Classmate Single Line Notebook A4 Pack of 6",
+"price": 149.0,
+"category": "Laptops",
+"brand": "Classmate"
+},
+{
+"sku": 2418003001,
+"title": "Natraj Pencil HB Pack of 20",
+"price": 59.0,
+"category": "Stationery",
+"brand": "Natraj"
+},
+{
+"sku": 2418003002,
+"title": "Apsara Platinum Extra Dark Pencil Pack of 10",
+"price": 49.0,
+"category": "Stationery",
+"brand": "Apsara"
+},
+{
+"sku": 2418004001,
+"title": "Camlin Kokuyo Colour Pencils 24 Shades",
+"price": 149.0,
+"category": "Stationery",
+"brand": "Camlin"
+},
+{
+"sku": 2418004002,
+"title": "Faber-Castell Wax Crayons 24 Shades",
+"price": 109.0,
+"category": "Stationery",
+"brand": "Faber-Castell"
+},
+{
+"sku": 2418005001,
+"title": "Stapler Kangaro DS-45 Stapler with 1000 Pins",
+"price": 149.0,
+"category": "Stationery",
+"brand": "Stapler"
+},
+{
+"sku": 2418005002,
+"title": "Scotch Tape 3M 24mm x 66m Pack of 4",
+"price": 199.0,
+"category": "Stationery",
+"brand": "Scotch"
+},
+{
+"sku": 2418006001,
+"title": "Classmate 1 Subject Soft Bound Notebook 140 Pages",
+"price": 39.0,
+"category": "Laptops",
+"brand": "Classmate"
+},
+{
+"sku": 2418006002,
+"title": "Classmate 5 Subject Hard Bound Notebook 250 Pages",
+"price": 159.0,
+"category": "Laptops",
+"brand": "Classmate"
+},
+{
+"sku": 2416001001,
+"title": "Amul Taaza Full Cream Milk 1L Tetrapack",
+"price": 69.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416001002,
+"title": "Amul Gold Full Cream Milk 1L Tetrapack",
+"price": 75.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416002001,
+"title": "Amul Masti Dahi 400g Cup",
+"price": 45.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416002002,
+"title": "Amul Masti Dahi 1kg Cup",
+"price": 99.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416003001,
+"title": "Amul Fresh Cream 200ml",
+"price": 65.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416004001,
+"title": "Amul Processed Cheese Block 400g",
+"price": 199.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416005001,
+"title": "Amul Ghee 500ml Tin",
+"price": 325.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416005002,
+"title": "Amul Ghee 1L Tin",
+"price": 599.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416006001,
+"title": "Amul Ice Cream Vanilla 500ml",
+"price": 149.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416006002,
+"title": "Amul Ice Cream Chocolate 500ml",
+"price": 149.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416007001,
+"title": "Amul Kool Rose Flavoured Milk 200ml Pack of 6",
+"price": 139.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416008001,
+"title": "Amul Lassi Mango 200ml Pack of 6",
+"price": 139.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416009001,
+"title": "Amul Paneer 200g Pack",
+"price": 89.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2416009002,
+"title": "Amul Paneer 500g Pack",
+"price": 199.0,
+"category": "Grocery & Gourmet",
+"brand": "Amul"
+},
+{
+"sku": 2441001000,
+"title": "Bata North Star Canvas Sneakers Size UK-6",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001001,
+"title": "Bata North Star Canvas Sneakers Size UK-7",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001002,
+"title": "Bata North Star Canvas Sneakers Size UK-8",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001003,
+"title": "Bata North Star Canvas Sneakers Size UK-9",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001004,
+"title": "Bata North Star Canvas Sneakers Size UK-10",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001005,
+"title": "Bata North Star Canvas Sneakers Size UK-11",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001010,
+"title": "Bata Comfit Leather Formal Shoes Size UK-6",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001011,
+"title": "Bata Comfit Leather Formal Shoes Size UK-7",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001012,
+"title": "Bata Comfit Leather Formal Shoes Size UK-8",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001013,
+"title": "Bata Comfit Leather Formal Shoes Size UK-9",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001014,
+"title": "Bata Comfit Leather Formal Shoes Size UK-10",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001015,
+"title": "Bata Comfit Leather Formal Shoes Size UK-11",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001020,
+"title": "Bata Power Training Shoes Size UK-6",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001021,
+"title": "Bata Power Training Shoes Size UK-7",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001022,
+"title": "Bata Power Training Shoes Size UK-8",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001023,
+"title": "Bata Power Training Shoes Size UK-9",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001024,
+"title": "Bata Power Training Shoes Size UK-10",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001025,
+"title": "Bata Power Training Shoes Size UK-11",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001030,
+"title": "Bata Marie Claire Women Sandals Size UK-6",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001031,
+"title": "Bata Marie Claire Women Sandals Size UK-7",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001032,
+"title": "Bata Marie Claire Women Sandals Size UK-8",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001033,
+"title": "Bata Marie Claire Women Sandals Size UK-9",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001034,
+"title": "Bata Marie Claire Women Sandals Size UK-10",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001035,
+"title": "Bata Marie Claire Women Sandals Size UK-11",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001040,
+"title": "Bata Dr. Scholl's Comfort Sandals Size UK-6",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001041,
+"title": "Bata Dr. Scholl's Comfort Sandals Size UK-7",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001042,
+"title": "Bata Dr. Scholl's Comfort Sandals Size UK-8",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001043,
+"title": "Bata Dr. Scholl's Comfort Sandals Size UK-9",
+"price": 1299.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001044,
+"title": "Bata Dr. Scholl's Comfort Sandals Size UK-10",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2441001045,
+"title": "Bata Dr. Scholl's Comfort Sandals Size UK-11",
+"price": 1499.0,
+"category": "Footwear",
+"brand": "Bata"
+},
+{
+"sku": 2485001001,
+"title": "Fogg Fresh Woody EDP 100ml",
+"price": 399.0,
+"category": "Beauty & Personal Care",
+"brand": "Fogg"
+},
+{
+"sku": 2485001002,
+"title": "Fogg Scent Xpressio EDP 100ml",
+"price": 349.0,
+"category": "Beauty & Personal Care",
+"brand": "Fogg"
+},
+{
+"sku": 2485001003,
+"title": "Fogg Scent Bloom EDP 100ml",
+"price": 349.0,
+"category": "Beauty & Personal Care",
+"brand": "Fogg"
+},
+{
+"sku": 2485001004,
+"title": "Fogg Scent Marco EDP 100ml",
+"price": 399.0,
+"category": "Beauty & Personal Care",
+"brand": "Fogg"
+},
+{
+"sku": 2485001005,
+"title": "Fogg Masterpiece Scent Impression 100ml",
+"price": 449.0,
+"category": "Beauty & Personal Care",
+"brand": "Fogg"
+},
+{
+"sku": 2485001006,
+"title": "Fogg Body Spray Fresh Aqua 150ml",
+"price": 199.0,
+"category": "Beauty & Personal Care",
+"brand": "Fogg"
+},
+{
+"sku": 2485001007,
+"title": "Fogg Body Spray Spring Fresh 150ml for Women",
+"price": 199.0,
+"category": "Beauty & Personal Care",
+"brand": "Fogg"
+},
+{
+"sku": 2485001008,
+"title": "Wild Stone Edge Deodorant 150ml",
+"price": 229.0,
+"category": "Beauty & Personal Care",
+"brand": "Wild Stone"
+},
+{
+"sku": 2485001009,
+"title": "Axe Gold Temptation Deodorant 150ml",
+"price": 249.0,
+"category": "Beauty & Personal Care",
+"brand": "Axe"
+},
+{
+"sku": 2485001010,
+"title": "Engage On Deodorant Spray For Men 165ml",
+"price": 179.0,
+"category": "Beauty & Personal Care",
+"brand": "Engage"
+},
+{
+"sku": 2485001011,
+"title": "Nike Ultra Blue Deodorant 150ml",
+"price": 199.0,
+"category": "Beauty & Personal Care",
+"brand": "Nike"
+},
+{
+"sku": 2485001012,
+"title": "Park Avenue Good Morning Deodorant 220ml",
+"price": 219.0,
+"category": "Beauty & Personal Care",
+"brand": "Park Avenue"
+},
+{
+"sku": 2486001001,
+"title": "Noise ColorFit Ultra 3 Bluetooth Calling Smartwatch",
+"price": 2999.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2486001002,
+"title": "Noise ColorFit Pro 5 Smartwatch",
+"price": 2499.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2486001003,
+"title": "Noise ColorFit Caliber 2 Smartwatch",
+"price": 1999.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2486001004,
+"title": "Noise Twist Go Round Dial Smartwatch",
+"price": 1499.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2486001005,
+"title": "Noise ColorFit Pulse Grand Smartwatch",
+"price": 1799.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2486001006,
+"title": "Noise Evolve 5 Pro AMOLED Smartwatch",
+"price": 3999.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2486001007,
+"title": "Noise Twist Smartwatch with AMOLED Display",
+"price": 2499.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2486001008,
+"title": "Noise ColorFit Pro 6 Smartwatch",
+"price": 3499.0,
+"category": "Wearables",
+"brand": "Noise"
+},
+{
+"sku": 2471001001,
+"title": "Google Pixel 8a 128GB",
+"price": 52999.0,
+"category": "Mobiles",
+"brand": "Google"
+},
+{
+"sku": 2471001002,
+"title": "Google Pixel 8a 256GB",
+"price": 59999.0,
+"category": "Mobiles",
+"brand": "Google"
+},
+{
+"sku": 2471001003,
+"title": "Google Pixel 8 128GB",
+"price": 62999.0,
+"category": "Mobiles",
+"brand": "Google"
+},
+{
+"sku": 2471001004,
+"title": "Google Pixel 8 Pro 128GB",
+"price": 82999.0,
+"category": "Mobiles",
+"brand": "Google"
+},
+{
+"sku": 2471001005,
+"title": "Google Pixel 9 256GB",
+"price": 79999.0,
+"category": "Mobiles",
+"brand": "Google"
+},
+{
+"sku": 2471001006,
+"title": "Google Pixel 9 Pro 256GB",
+"price": 109999.0,
+"category": "Mobiles",
+"brand": "Google"
+},
+{
+"sku": 2471001007,
+"title": "Google Pixel 9 Pro XL 512GB",
+"price": 129999.0,
+"category": "Mobiles",
+"brand": "Google"
+},
+{
+"sku": 2471002001,
+"title": "Google Pixel Buds Pro 2 True Wireless",
+"price": 21999.0,
+"category": "Audio",
+"brand": "Google"
+},
+{
+"sku": 2471002002,
+"title": "Google Pixel Buds A-Series Wireless",
+"price": 9999.0,
+"category": "Audio",
+"brand": "Google"
+},
+{
+"sku": 2471003001,
+"title": "Google Nest Hub Max Smart Display",
+"price": 15999.0,
+"category": "Electronics Accessories",
+"brand": "Google"
+},
+{
+"sku": 2471003002,
+"title": "Google Nest Mini Smart Speaker",
+"price": 4499.0,
+"category": "Audio",
+"brand": "Google"
+},
+{
+"sku": 2471003003,
+"title": "Google Nest WiFi Pro Router",
+"price": 14999.0,
+"category": "Electronics Accessories",
+"brand": "Google"
+},
+{
+"sku": 2437001001,
+"title": "Skybags Nimbus Polycarbonate Cabin Luggage 55cm Silver",
+"price": 3499.0,
+"category": "Luggage & Bags",
+"brand": "Skybags"
+},
+{
+"sku": 2437001002,
+"title": "Skybags Nimbus Polycarbonate Check-in Luggage 68cm",
+"price": 4999.0,
+"category": "Luggage & Bags",
+"brand": "Skybags"
+},
+{
+"sku": 2437001003,
+"title": "Skybags Nimbus Large Check-in Luggage 78cm Silver",
+"price": 5999.0,
+"category": "Luggage & Bags",
+"brand": "Skybags"
+},
+{
+"sku": 2437001004,
+"title": "American Tourister Linex Spinner 68cm Check-in Black",
+"price": 3999.0,
+"category": "Luggage & Bags",
+"brand": "American Tourister"
+},
+{
+"sku": 2437001005,
+"title": "American Tourister Linex Spinner 55cm Cabin Red",
+"price": 2999.0,
+"category": "Luggage & Bags",
+"brand": "American Tourister"
+},
+{
+"sku": 2437001006,
+"title": "VIP Aristocrat Nexus Cabin Trolley Bag 55cm",
+"price": 2799.0,
+"category": "Luggage & Bags",
+"brand": "VIP"
+},
+{
+"sku": 2437001007,
+"title": "VIP Aristocrat Nexus Check-in Trolley 68cm",
+"price": 3999.0,
+"category": "Luggage & Bags",
+"brand": "VIP"
+},
+{
+"sku": 2437001008,
+"title": "Wildcraft Backpack 30L Olive",
+"price": 1799.0,
+"category": "Luggage & Bags",
+"brand": "Wildcraft"
+},
+{
+"sku": 2437001009,
+"title": "Skybags Campus 36L Backpack Navy Blue",
+"price": 1299.0,
+"category": "Luggage & Bags",
+"brand": "Skybags"
+},
+{
+"sku": 2437001010,
+"title": "Safari Polycarbonate Hardsided Cabin Luggage 55cm",
+"price": 2999.0,
+"category": "Luggage & Bags",
+"brand": "Safari"
+},
+{
+"sku": 2437001011,
+"title": "Samsonite Magnitude Small Cabin Luggage 55cm",
+"price": 5999.0,
+"category": "Luggage & Bags",
+"brand": "Samsonite"
+},
+{
+"sku": 2437001012,
+"title": "Tommy Hilfiger Classic Backpack 25L Black",
+"price": 3999.0,
+"category": "Grocery & Gourmet",
+"brand": "Tommy Hilfiger"
+},
+{
+"sku": 2484001001,
+"title": "Redgear MS-150 Wired USB Gamepad",
+"price": 999.0,
+"category": "Gaming",
+"brand": "Redgear"
+},
+{
+"sku": 2484001002,
+"title": "Redgear Pro Series Wireless Gamepad",
+"price": 2499.0,
+"category": "Gaming",
+"brand": "Redgear"
+},
+{
+"sku": 2484001003,
+"title": "Zebronics Zeb-MAX Stereo Wired Gaming Headset",
+"price": 799.0,
+"category": "Audio",
+"brand": "Zebronics"
+},
+{
+"sku": 2484001004,
+"title": "Zebronics Zeb-Pulse Wireless Gaming Headset",
+"price": 1999.0,
+"category": "Audio",
+"brand": "Zebronics"
+},
+{
+"sku": 2484001005,
+"title": "Zebronics Zeb-Crystal Pro Gaming Mouse",
+"price": 499.0,
+"category": "Gaming",
+"brand": "Zebronics"
+},
+{
+"sku": 2484001006,
+"title": "Redgear G12 Wireless Gaming Mouse",
+"price": 1299.0,
+"category": "Gaming",
+"brand": "Redgear"
+},
+{
+"sku": 2484001007,
+"title": "Redgear Shadow Sword Mechanical Gaming Keyboard",
+"price": 2999.0,
+"category": "Gaming",
+"brand": "Redgear"
+},
+{
+"sku": 2484001008,
+"title": "Zebronics Zeb-MAX Pro Gaming Keyboard RGB",
+"price": 1499.0,
+"category": "Gaming",
+"brand": "Zebronics"
+},
+{
+"sku": 2484002001,
+"title": "Sony PS5 God of War Ragnarok Game CD",
+"price": 3999.0,
+"category": "Gaming",
+"brand": "Sony"
+},
+{
+"sku": 2484002002,
+"title": "Sony PS5 Spider-Man 2 Game CD",
+"price": 3999.0,
+"category": "Gaming",
+"brand": "Sony"
+},
+{
+"sku": 2484002003,
+"title": "Nintendo Switch Mario Kart 8 Deluxe Game",
+"price": 4999.0,
+"category": "Gaming",
+"brand": "Nintendo"
+},
+{
+"sku": 2484002004,
+"title": "Xbox EA Sports FC 24 Game CD",
+"price": 2999.0,
+"category": "Gaming",
+"brand": "Xbox"
+},
+{
+"sku": 2484002005,
+"title": "PC GTA V Premium Edition DVD",
+"price": 999.0,
+"category": "Gaming",
+"brand": "PC"
+},
+{
+"sku": 2484002006,
+"title": "PC Elden Ring Game CD",
+"price": 2999.0,
+"category": "Gaming",
+"brand": "PC"
+},
+{
+"sku": 2448001001,
+"title": "Omron HEM-7120 Blood Pressure Monitor Upper Arm",
+"price": 1599.0,
+"category": "Health & Wellness",
+"brand": "Omron"
+},
+{
+"sku": 2448001002,
+"title": "Omron HEM-7156 Bluetooth Blood Pressure Monitor",
+"price": 2999.0,
+"category": "Health & Wellness",
+"brand": "Omron"
+},
+{
+"sku": 2448001003,
+"title": "Omron HEM-7361T Advanced Upper Arm BP Monitor",
+"price": 3999.0,
+"category": "Computer Accessories",
+"brand": "Omron"
+},
+{
+"sku": 2448002001,
+"title": "Omron MC-720 Digital Thermometer",
+"price": 399.0,
+"category": "Health & Wellness",
+"brand": "Omron"
+},
+{
+"sku": 2448002002,
+"title": "Omron Non-Contact Forehead Thermometer MC-720",
+"price": 1299.0,
+"category": "Health & Wellness",
+"brand": "Omron"
+},
+{
+"sku": 2448003001,
+"title": "Dr. Trust USA Pulse Oximeter",
+"price": 799.0,
+"category": "Health & Wellness",
+"brand": "Dr. Trust USA"
+},
+{
+"sku": 2448003002,
+"title": "Niscomed Pulse Oximeter Bluetooth",
+"price": 999.0,
+"category": "Health & Wellness",
+"brand": "Niscomed"
+},
+{
+"sku": 2448004001,
+"title": "Omron Body Composition Monitor HBF-222T",
+"price": 2799.0,
+"category": "Health & Wellness",
+"brand": "Omron"
+},
+{
+"sku": 2448004002,
+"title": "Omron Weight Scale HN-289",
+"price": 999.0,
+"category": "Health & Wellness",
+"brand": "Omron"
+},
+{
+"sku": 2448005001,
+"title": "Beurer Nebulizer IH21",
+"price": 1299.0,
+"category": "Health & Wellness",
+"brand": "Beurer"
+},
+{
+"sku": 2448005002,
+"title": "Omron NE-C28 Plus Compressor Nebulizer",
+"price": 1499.0,
+"category": "Health & Wellness",
+"brand": "Omron"
+},
+{
+"sku": 2425001001,
+"title": "MamyPoko Pants Extra Absorb Diapers Size S 82 Count",
+"price": 699.0,
+"category": "Baby Care",
+"brand": "MamyPoko"
+},
+{
+"sku": 2425001002,
+"title": "MamyPoko Pants Extra Absorb Diapers Size M 76 Count",
+"price": 749.0,
+"category": "Baby Care",
+"brand": "MamyPoko"
+},
+{
+"sku": 2425001003,
+"title": "MamyPoko Pants Extra Absorb Diapers Size L 70 Count",
+"price": 799.0,
+"category": "Baby Care",
+"brand": "MamyPoko"
+},
+{
+"sku": 2425001004,
+"title": "MamyPoko Pants Extra Absorb Diapers Size XL 56 Count",
+"price": 749.0,
+"category": "Baby Care",
+"brand": "MamyPoko"
+},
+{
+"sku": 2425001005,
+"title": "Pampers Active Baby Pants Size M 80 Count",
+"price": 849.0,
+"category": "Baby Care",
+"brand": "Pampers"
+},
+{
+"sku": 2425001006,
+"title": "Pampers Active Baby Pants Size L 66 Count",
+"price": 849.0,
+"category": "Baby Care",
+"brand": "Pampers"
+},
+{
+"sku": 2425002001,
+"title": "Johnson's Baby Powder 200g",
+"price": 149.0,
+"category": "Baby Care",
+"brand": "Johnson's"
+},
+{
+"sku": 2425002002,
+"title": "Johnson's Baby Lotion 200ml",
+"price": 169.0,
+"category": "Baby Care",
+"brand": "Johnson's"
+},
+{
+"sku": 2425002003,
+"title": "Johnson's Baby Shampoo No More Tears 200ml",
+"price": 149.0,
+"category": "Beauty & Personal Care",
+"brand": "Johnson's"
+},
+{
+"sku": 2425003001,
+"title": "Himalaya Gentle Baby Wash 200ml",
+"price": 129.0,
+"category": "Baby Care",
+"brand": "Himalaya"
+},
+{
+"sku": 2425003002,
+"title": "Himalaya Soothing Baby Lotion 200ml",
+"price": 149.0,
+"category": "Baby Care",
+"brand": "Himalaya"
+},
+{
+"sku": 2425004001,
+"title": "Pigeon Anti-Colic Baby Feeding Bottle 240ml",
+"price": 449.0,
+"category": "Baby Care",
+"brand": "Pigeon"
+},
+{
+"sku": 2425004002,
+"title": "Dr. Brown's Baby Feeding Bottle 250ml",
+"price": 899.0,
+"category": "Baby Care",
+"brand": "Dr. Brown's"
+},
+{
+"sku": 2429001001,
+"title": "Pedigree Adult Dry Dog Food Chicken 3kg",
+"price": 699.0,
+"category": "Pet Supplies",
+"brand": "Pedigree"
+},
+{
+"sku": 2429001002,
+"title": "Pedigree Adult Dry Dog Food Chicken 10kg",
+"price": 1999.0,
+"category": "Pet Supplies",
+"brand": "Pedigree"
+},
+{
+"sku": 2429001003,
+"title": "Royal Canin Maxi Adult Dry Dog Food 4kg",
+"price": 2499.0,
+"category": "Pet Supplies",
+"brand": "Royal Canin"
+},
+{
+"sku": 2429001004,
+"title": "Purina Supercoat Adult Dog Food Chicken 3kg",
+"price": 749.0,
+"category": "Pet Supplies",
+"brand": "Purina"
+},
+{
+"sku": 2429002001,
+"title": "Whiskas Adult Cat Food Ocean Fish 1.2kg",
+"price": 549.0,
+"category": "Pet Supplies",
+"brand": "Whiskas"
+},
+{
+"sku": 2429002002,
+"title": "Royal Canin Indoor Cat Dry Food 2kg",
+"price": 1799.0,
+"category": "Pet Supplies",
+"brand": "Royal Canin"
+},
+{
+"sku": 2429002003,
+"title": "Me-O Tuna & Shrimp Cat Wet Food 80g Pack of 6",
+"price": 299.0,
+"category": "Pet Supplies",
+"brand": "Me-O"
+},
+{
+"sku": 2429003001,
+"title": "Trixie Cat Scratching Post 45cm",
+"price": 799.0,
+"category": "Pet Supplies",
+"brand": "Trixie"
+},
+{
+"sku": 2429003002,
+"title": "Petkin Dog Squeaky Toy Ball Pack of 3",
+"price": 399.0,
+"category": "Pet Supplies",
+"brand": "Petkin"
+},
+{
+"sku": 2429004001,
+"title": "Rolf Club 3D Flea Drop Dog - Medium",
+"price": 699.0,
+"category": "Pet Supplies",
+"brand": "Rolf Club"
+},
+{
+"sku": 2429004002,
+"title": "Beaphar FIPROtec Spot-On Cat Flea Treatment",
+"price": 599.0,
+"category": "Pet Supplies",
+"brand": "Beaphar"
+},
+{
+"sku": 2472005001,
+"title": "Samsung Galaxy Book3 i5 8GB 512GB 13-inch",
+"price": 74999.0,
+"category": "Laptops",
+"brand": "Samsung"
+},
+{
+"sku": 2472005002,
+"title": "Samsung Galaxy Book3 Ultra i7 16GB 512GB 16-inch",
+"price": 149999.0,
+"category": "Laptops",
+"brand": "Samsung"
+},
+{
+"sku": 2427001001,
+"title": "Ugaoo Indoor Plant Combo Pack of 3 Small",
+"price": 699.0,
+"category": "Home Decor",
+"brand": "Ugaoo"
+},
+{
+"sku": 2427001002,
+"title": "Ugaoo Money Plant Live in Pot",
+"price": 299.0,
+"category": "Home Decor",
+"brand": "Ugaoo"
+},
+{
+"sku": 2427001003,
+"title": "Classic Homeware Ceramic Pot Set of 3 - White",
+"price": 499.0,
+"category": "Grocery & Gourmet",
+"brand": "Classic Homeware"
+},
+{
+"sku": 2427001004,
+"title": "Craftsman India Macrame Wall Hanging - Boho",
+"price": 799.0,
+"category": "Home Decor",
+"brand": "Craftsman India"
+},
+{
+"sku": 2427001005,
+"title": "Asian Paints Royale Atmos Interior Emulsion 1L",
+"price": 899.0,
+"category": "Home Decor",
+"brand": "Asian Paints"
+},
+{
+"sku": 2427001006,
+"title": "Fevicryl Hobby Ideas Acrylic Colour 12 Shades 10ml",
+"price": 299.0,
+"category": "Home Decor",
+"brand": "Fevicryl"
+},
+{
+"sku": 2427001007,
+"title": "Philips LED Bulb 9W Warm White Pack of 4",
+"price": 399.0,
+"category": "Home Decor",
+"brand": "Philips"
+},
+{
+"sku": 2427001008,
+"title": "Syska LED Bulb 12W Cool White Pack of 6",
+"price": 499.0,
+"category": "Home Decor",
+"brand": "Syska"
+},
+{
+"sku": 2427001009,
+"title": "Havells Fluorescent CFL 15W Pack of 5",
+"price": 349.0,
+"category": "Home Decor",
+"brand": "Havells"
+},
+{
+"sku": 2427001010,
+"title": "IKEA KALLAX Shelf Unit 77x147cm White",
+"price": 7999.0,
+"category": "Furniture",
+"brand": "IKEA"
+},
+{
+"sku": 2427001011,
+"title": "IKEA LACK Side Table 55x55cm Black",
+"price": 1999.0,
+"category": "Furniture",
+"brand": "IKEA"
+},
+{
+"sku": 2427001012,
+"title": "IKEA ALEX Drawer Unit 36x70cm White",
+"price": 8999.0,
+"category": "Furniture",
+"brand": "IKEA"
+},
+{
+"sku": 2427001013,
+"title": "Amazon Basics Foldable Metal Platform Bed Frame Queen",
+"price": 8999.0,
+"category": "Furniture",
+"brand": "Amazon Basics"
+},
+{
+"sku": 2427001014,
+"title": "Pepperfry Luminar Table Lamp - Gold",
+"price": 2499.0,
+"category": "Home Decor",
+"brand": "Pepperfry"
+},
+{
+"sku": 2427001015,
+"title": "Pepperfry Alto Floor Lamp - White",
+"price": 3999.0,
+"category": "Home Decor",
+"brand": "Pepperfry"
+},
+{
+"sku": 2473001001,
+"title": "Motorola Edge 50 Pro 5G 256GB",
+"price": 31999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001002,
+"title": "Motorola Edge 50 Fusion 5G 256GB",
+"price": 21999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001003,
+"title": "Motorola Edge 50 Ultra 5G 512GB",
+"price": 59999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001004,
+"title": "Motorola Moto G85 5G 128GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001005,
+"title": "Motorola Moto G64 5G 128GB",
+"price": 14999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001006,
+"title": "Motorola Moto G54 5G 128GB",
+"price": 12999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001007,
+"title": "Motorola Moto G34 5G 128GB",
+"price": 10999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001008,
+"title": "Motorola Razr 40 Ultra 5G 256GB Foldable",
+"price": 84999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001009,
+"title": "Motorola Razr 50 Ultra 5G 512GB Foldable",
+"price": 99999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2473001010,
+"title": "Motorola Moto E13 64GB",
+"price": 6999.0,
+"category": "Mobiles",
+"brand": "Motorola"
+},
+{
+"sku": 2475001001,
+"title": "Nothing Phone 2a Plus 256GB",
+"price": 24999.0,
+"category": "Mobiles",
+"brand": "Nothing"
+},
+{
+"sku": 2475001002,
+"title": "Nothing Phone 2a 128GB",
+"price": 19999.0,
+"category": "Mobiles",
+"brand": "Nothing"
+},
+{
+"sku": 2475001003,
+"title": "Nothing Phone 2 256GB",
+"price": 39999.0,
+"category": "Mobiles",
+"brand": "Nothing"
+},
+{
+"sku": 2475001004,
+"title": "Nothing Phone 1 256GB",
+"price": 31999.0,
+"category": "Mobiles",
+"brand": "Nothing"
+},
+{
+"sku": 2475001005,
+"title": "Nothing Ear 2 True Wireless Earbuds",
+"price": 8999.0,
+"category": "Audio",
+"brand": "Nothing"
+},
+{
+"sku": 2475001006,
+"title": "Nothing Ear A True Wireless Earbuds",
+"price": 7999.0,
+"category": "Audio",
+"brand": "Nothing"
+},
+{
+"sku": 2475001007,
+"title": "Nothing CMF Watch Pro 2 Smartwatch",
+"price": 4499.0,
+"category": "Wearables",
+"brand": "Nothing"
+},
+{
+"sku": 2475001008,
+"title": "Nothing CMF Buds Pro 2 Earbuds",
+"price": 3499.0,
+"category": "Audio",
+"brand": "Nothing"
+},
+{
+"sku": 2475001009,
+"title": "Nothing Ear (stick) Earbuds",
+"price": 6999.0,
+"category": "Audio",
+"brand": "Nothing"
+},
+{
+"sku": 2480001001,
+"title": "iQOO Z9 5G 128GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "iQOO"
+},
+{
+"sku": 2480001002,
+"title": "iQOO Z9x 5G 128GB",
+"price": 14999.0,
+"category": "Mobiles",
+"brand": "iQOO"
+},
+{
+"sku": 2480001003,
+"title": "iQOO Z9 Lite 5G 128GB",
+"price": 12999.0,
+"category": "Mobiles",
+"brand": "iQOO"
+},
+{
+"sku": 2480001004,
+"title": "iQOO Neo 9 Pro 5G 256GB",
+"price": 34999.0,
+"category": "Mobiles",
+"brand": "iQOO"
+},
+{
+"sku": 2480001005,
+"title": "iQOO 12 5G 256GB",
+"price": 52999.0,
+"category": "Mobiles",
+"brand": "iQOO"
+},
+{
+"sku": 2480001006,
+"title": "iQOO 12 Pro 5G 256GB",
+"price": 64999.0,
+"category": "Mobiles",
+"brand": "iQOO"
+},
+{
+"sku": 2480001007,
+"title": "iQOO 13 5G 512GB",
+"price": 59999.0,
+"category": "Mobiles",
+"brand": "iQOO"
+},
+{
+"sku": 2482001001,
+"title": "HONOR X9b 5G 256GB",
+"price": 23999.0,
+"category": "Mobiles",
+"brand": "HONOR"
+},
+{
+"sku": 2482001002,
+"title": "HONOR X8b 5G 256GB",
+"price": 17999.0,
+"category": "Mobiles",
+"brand": "HONOR"
+},
+{
+"sku": 2482001003,
+"title": "HONOR 90 5G 256GB",
+"price": 27999.0,
+"category": "Mobiles",
+"brand": "HONOR"
+},
+{
+"sku": 2482001004,
+"title": "HONOR Magic6 Pro 5G 512GB",
+"price": 69999.0,
+"category": "Mobiles",
+"brand": "HONOR"
+},
+{
+"sku": 2482001005,
+"title": "HONOR Pad X9 LTE 128GB",
+"price": 16999.0,
+"category": "Tablets",
+"brand": "HONOR"
+},
+{
+"sku": 2445001000,
+"title": "H&M Slim Fit Oxford Shirt XS",
+"price": 1499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001001,
+"title": "H&M Slim Fit Oxford Shirt S",
+"price": 1499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001002,
+"title": "H&M Slim Fit Oxford Shirt M",
+"price": 1499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001003,
+"title": "H&M Slim Fit Oxford Shirt L",
+"price": 1499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001004,
+"title": "H&M Slim Fit Oxford Shirt XL",
+"price": 1499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001010,
+"title": "H&M Regular Fit Round-Neck T-Shirt XS",
+"price": 999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001011,
+"title": "H&M Regular Fit Round-Neck T-Shirt S",
+"price": 999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001012,
+"title": "H&M Regular Fit Round-Neck T-Shirt M",
+"price": 999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001013,
+"title": "H&M Regular Fit Round-Neck T-Shirt L",
+"price": 999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001014,
+"title": "H&M Regular Fit Round-Neck T-Shirt XL",
+"price": 999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001020,
+"title": "H&M Slim Fit Joggers XS",
+"price": 1699.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001021,
+"title": "H&M Slim Fit Joggers S",
+"price": 1699.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001022,
+"title": "H&M Slim Fit Joggers M",
+"price": 1699.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001023,
+"title": "H&M Slim Fit Joggers L",
+"price": 1699.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001024,
+"title": "H&M Slim Fit Joggers XL",
+"price": 1699.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001030,
+"title": "H&M Regular Fit Chinos XS",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001031,
+"title": "H&M Regular Fit Chinos S",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001032,
+"title": "H&M Regular Fit Chinos M",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001033,
+"title": "H&M Regular Fit Chinos L",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001034,
+"title": "H&M Regular Fit Chinos XL",
+"price": 1999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001040,
+"title": "H&M Slim Fit Blazer XS",
+"price": 3999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001041,
+"title": "H&M Slim Fit Blazer S",
+"price": 3999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001042,
+"title": "H&M Slim Fit Blazer M",
+"price": 3999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001043,
+"title": "H&M Slim Fit Blazer L",
+"price": 3999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001044,
+"title": "H&M Slim Fit Blazer XL",
+"price": 3999.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001050,
+"title": "H&M Regular Fit Jeans XS",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001051,
+"title": "H&M Regular Fit Jeans S",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001052,
+"title": "H&M Regular Fit Jeans M",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001053,
+"title": "H&M Regular Fit Jeans L",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001054,
+"title": "H&M Regular Fit Jeans XL",
+"price": 2499.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001060,
+"title": "H&M Basic Tank Top XS",
+"price": 799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001061,
+"title": "H&M Basic Tank Top S",
+"price": 799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001062,
+"title": "H&M Basic Tank Top M",
+"price": 799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001063,
+"title": "H&M Basic Tank Top L",
+"price": 799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001064,
+"title": "H&M Basic Tank Top XL",
+"price": 799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001070,
+"title": "H&M Slim Fit Polo Shirt XS",
+"price": 1799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001071,
+"title": "H&M Slim Fit Polo Shirt S",
+"price": 1799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001072,
+"title": "H&M Slim Fit Polo Shirt M",
+"price": 1799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001073,
+"title": "H&M Slim Fit Polo Shirt L",
+"price": 1799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2445001074,
+"title": "H&M Slim Fit Polo Shirt XL",
+"price": 1799.0,
+"category": "Fashion Apparel",
+"brand": "H&M"
+},
+{
+"sku": 2487001001,
+"title": "Zebronics Zeb-Max Multimedia Speaker 2.0 16W",
+"price": 999.0,
+"category": "Audio",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001002,
+"title": "Zebronics Zeb-Yoga USB-C Laptop Stand",
+"price": 699.0,
+"category": "Laptops",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001003,
+"title": "Zebronics Zeb-Shield Plus Gaming Mousepad XL",
+"price": 499.0,
+"category": "Gaming",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001004,
+"title": "Zebronics Zeb-Power Pro UPS 600VA",
+"price": 1999.0,
+"category": "Computer Accessories",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001005,
+"title": "Zebronics 4-Port USB 3.0 Hub",
+"price": 399.0,
+"category": "Computer Accessories",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001006,
+"title": "Zebronics HDMI Cable 1.8m",
+"price": 199.0,
+"category": "Computer Accessories",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001007,
+"title": "Zebronics USB-C to HDMI Cable 1.8m",
+"price": 299.0,
+"category": "Computer Accessories",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001008,
+"title": "Zebronics 75W USB-C Fast Charger",
+"price": 999.0,
+"category": "Computer Accessories",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001009,
+"title": "Zebronics Wireless Keyboard and Mouse Combo",
+"price": 999.0,
+"category": "Computer Accessories",
+"brand": "Zebronics"
+},
+{
+"sku": 2487001010,
+"title": "Zebronics 24-inch FHD IPS Monitor ZEB-A24FHD LED",
+"price": 8999.0,
+"category": "Computer Accessories",
+"brand": "Zebronics"
+},
+{
+"sku": 2442001000,
+"title": "Woodland Waterproof Hiking Boots Size UK-6",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001001,
+"title": "Woodland Waterproof Hiking Boots Size UK-7",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001002,
+"title": "Woodland Waterproof Hiking Boots Size UK-8",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001003,
+"title": "Woodland Waterproof Hiking Boots Size UK-9",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001004,
+"title": "Woodland Waterproof Hiking Boots Size UK-10",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001005,
+"title": "Woodland Waterproof Hiking Boots Size UK-11",
+"price": 6999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001010,
+"title": "Woodland Leather Derby Shoes Size UK-6",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001011,
+"title": "Woodland Leather Derby Shoes Size UK-7",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001012,
+"title": "Woodland Leather Derby Shoes Size UK-8",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001013,
+"title": "Woodland Leather Derby Shoes Size UK-9",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001014,
+"title": "Woodland Leather Derby Shoes Size UK-10",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001015,
+"title": "Woodland Leather Derby Shoes Size UK-11",
+"price": 5999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001020,
+"title": "Woodland Casual Sneakers Size UK-6",
+"price": 4999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001021,
+"title": "Woodland Casual Sneakers Size UK-7",
+"price": 4999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001022,
+"title": "Woodland Casual Sneakers Size UK-8",
+"price": 4999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001023,
+"title": "Woodland Casual Sneakers Size UK-9",
+"price": 4999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001024,
+"title": "Woodland Casual Sneakers Size UK-10",
+"price": 4999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2442001025,
+"title": "Woodland Casual Sneakers Size UK-11",
+"price": 4999.0,
+"category": "Footwear",
+"brand": "Woodland"
+},
+{
+"sku": 2449001001,
+"title": "Himalaya Liv 52 DS 60 Tablets",
+"price": 155.0,
+"category": "Health & Wellness",
+"brand": "Himalaya"
+},
+{
+"sku": 2449001002,
+"title": "Himalaya Ashwagandha 60 Tablets",
+"price": 175.0,
+"category": "Health & Wellness",
+"brand": "Himalaya"
+},
+{
+"sku": 2449001003,
+"title": "Himalaya Triphala 60 Tablets",
+"price": 135.0,
+"category": "Health & Wellness",
+"brand": "Himalaya"
+},
+{
+"sku": 2449001004,
+"title": "Patanjali Ashwagandha Churna 100g",
+"price": 110.0,
+"category": "Health & Wellness",
+"brand": "Patanjali"
+},
+{
+"sku": 2449001005,
+"title": "Dabur Chyawanprash 1kg",
+"price": 359.0,
+"category": "Health & Wellness",
+"brand": "Dabur"
+},
+{
+"sku": 2449001006,
+"title": "Dabur Honey 1kg",
+"price": 399.0,
+"category": "Health & Wellness",
+"brand": "Dabur"
+},
+{
+"sku": 2449001007,
+"title": "Zandu Balm 25ml",
+"price": 79.0,
+"category": "Health & Wellness",
+"brand": "Zandu"
+},
+{
+"sku": 2449001008,
+"title": "Vicks VapoRub 50g",
+"price": 139.0,
+"category": "Health & Wellness",
+"brand": "Vicks"
+},
+{
+"sku": 2449001009,
+"title": "Dettol Antiseptic Liquid 250ml",
+"price": 165.0,
+"category": "Health & Wellness",
+"brand": "Dettol"
+},
+{
+"sku": 2449001010,
+"title": "Betadine Antiseptic Solution 100ml",
+"price": 199.0,
+"category": "Health & Wellness",
+"brand": "Betadine"
+},
+{
+"sku": 2449001011,
+"title": "Band-Aid Flexible Fabric Strips Pack of 40",
+"price": 149.0,
+"category": "Health & Wellness",
+"brand": "Band-Aid"
+},
+{
+"sku": 2449001012,
+"title": "Himalaya Neem Face Wash 100ml",
+"price": 119.0,
+"category": "Beauty & Personal Care",
+"brand": "Himalaya"
+},
+{
+"sku": 2449001013,
+"title": "Garnier Vitamin C Face Wash 100ml",
+"price": 149.0,
+"category": "Beauty & Personal Care",
+"brand": "Garnier"
+},
+{
+"sku": 2449001014,
+"title": "Cetaphil Moisturizing Cream 250g",
+"price": 649.0,
+"category": "Beauty & Personal Care",
+"brand": "Cetaphil"
+},
+{
+"sku": 2449001015,
+"title": "Neutrogena Deep Moisture Body Lotion 400ml",
+"price": 699.0,
+"category": "Beauty & Personal Care",
+"brand": "Neutrogena"
+},
+{
+"sku": 2462001001,
+"title": "SanDisk Ultra 64GB SDXC UHS-I Card",
+"price": 999.0,
+"category": "Cameras & Accessories",
+"brand": "SanDisk"
+},
+{
+"sku": 2462001002,
+"title": "SanDisk Ultra 128GB SDXC UHS-I Card",
+"price": 1299.0,
+"category": "Cameras & Accessories",
+"brand": "SanDisk"
+},
+{
+"sku": 2462001003,
+"title": "SanDisk Extreme 256GB SDXC UHS-I Card",
+"price": 2499.0,
+"category": "Cameras & Accessories",
+"brand": "SanDisk"
+},
+{
+"sku": 2462001004,
+"title": "Lexar 64GB SDXC Professional 1000x",
+"price": 1499.0,
+"category": "Cameras & Accessories",
+"brand": "Lexar"
+},
+{
+"sku": 2462001005,
+"title": "Sony 128GB SDXC SF-G Tough UHS-II Card",
+"price": 5999.0,
+"category": "Cameras & Accessories",
+"brand": "Sony"
+},
+{
+"sku": 2462001006,
+"title": "Ulanzi GoPro Hero 12 Chest Mount",
+"price": 799.0,
+"category": "Cameras & Accessories",
+"brand": "Ulanzi"
+},
+{
+"sku": 2462001007,
+"title": "GoPro Hero 12 Black Action Camera",
+"price": 34999.0,
+"category": "Cameras & Accessories",
+"brand": "GoPro"
+},
+{
+"sku": 2462001008,
+"title": "DJI Osmo Pocket 3 Creator Combo",
+"price": 36900.0,
+"category": "Cameras & Accessories",
+"brand": "DJI"
+},
+{
+"sku": 2462001009,
+"title": "DJI Action 4 Adventure Combo",
+"price": 46900.0,
+"category": "Cameras & Accessories",
+"brand": "DJI"
+},
+{
+"sku": 2462001010,
+"title": "Joby GorillaPod 3K Kit Flexible Tripod",
+"price": 4499.0,
+"category": "Cameras & Accessories",
+"brand": "Joby"
+},
+{
+"sku": 2462001011,
+"title": "Amazon Basics 60-inch Lightweight Tripod",
+"price": 1499.0,
+"category": "Cameras & Accessories",
+"brand": "Amazon Basics"
+},
+{
+"sku": 2462001012,
+"title": "Manfrotto Element Traveller Tripod Small",
+"price": 7999.0,
+"category": "Cameras & Accessories",
+"brand": "Manfrotto"
+},
+{
+"sku": 2462001013,
+"title": "Peak Design Capture Camera Clip V3",
+"price": 9999.0,
+"category": "Cameras & Accessories",
+"brand": "Peak Design"
+},
+{
+"sku": 2467003020,
+"title": "Apple iPad 10th Gen Wi-Fi 64GB - Blue",
+"price": 34000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003021,
+"title": "Apple iPad 10th Gen Wi-Fi 64GB - Silver",
+"price": 34000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003022,
+"title": "Apple iPad Air M2 11-inch Wi-Fi 256GB - Space Gray",
+"price": 69000.0,
+"category": "Tablets",
+"brand": "Apple"
+},
+{
+"sku": 2467003023,
+"title": "Apple iPad Air M2 11-inch Wi-Fi 256GB - Starlight",
+"price": 69000.0,
+"category": "Tablets",
+"brand": "Apple"
+}
+]

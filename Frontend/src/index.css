@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* ===== Design System — "Lunora" Editorial Theme ===== */
+/* Names kept identical to the previous "Nebula" token set so every screen
+   in the app (cart, checkout, seller portal, etc.) inherits the new palette
+   automatically without needing per-component edits. */
+@theme {
+  --color-brand: #1c1712;        /* Warm ink black — primary / buttons / dark text */
+  --color-brand-dark: #0c0a08;   /* Deepest black — footer */
+  --color-accent: #a9825a;       /* Muted camel/bronze — stars, badges, highlights */
+  --color-cream: #efe7da;        /* Sand/cream — secondary surfaces, chips */
+  --color-peach: #e4d8c6;        /* Warm beige — decorative section backgrounds */
+  --color-slate-deep: #241f1a;   /* Warm near-black body text */
+  --color-bg-soft: #f7f3ec;      /* Warm off-white page background */
+
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    background-color: var(--color-bg-soft);
+    color: var(--color-slate-deep);
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+  button,
+  [role="button"],
+  a,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  .clickable,
+  [data-clickable="true"] {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Hide scrollbar for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
