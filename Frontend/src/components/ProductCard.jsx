@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
-import { FaCartPlus, FaHeart, FaRegHeart } from "react-icons/fa";
+import { FaHeart, FaRegHeart, FaCheck } from "react-icons/fa";
 import toast from "react-hot-toast";
 import Rating from "./Rating";
+import ProductImage from "./ProductImage";
 import { useCart } from "../store/cartStore";
 import { useAuth } from "../store/authStore";
 import { useWishlist } from "../store/wishlistStore";
@@ -16,23 +16,27 @@ export default function ProductCard({ product, onWishlistChange }) {
   const wishlisted = has(product._id);
 
   const discount =
-    product.mrp && product.mrp > product.price
+    product.discountPct ||
+    (product.mrp && product.mrp > product.price
       ? Math.round(((product.mrp - product.price) / product.mrp) * 100)
-      : 0;
+      : 0);
+
+  const inStock = product.stockQuantity > 0;
+  const lowStock = inStock && product.stockQuantity <= 8;
 
   const handleAdd = (e) => {
     e.preventDefault();
-    if (product.stockQuantity <= 0) return toast.error("Out of stock");
-    addToCart(product);
-    toast.success("Added to cart");
+    if (!inStock) return toast.error("Currently unavailable");
+    addToCart(product, 1);
+    toast.success("Added to Cart");
   };
 
   const handleWishlist = async (e) => {
     e.preventDefault();
-    if (!user) return toast.error("Please log in to save items");
+    if (!user) return toast.error("Please sign in to save items");
     try {
       await toggle(product._id);
-      toast.success(wishlisted ? "Removed from wishlist" : "Added to wishlist");
+      toast.success(wishlisted ? "Removed from Wish List" : "Added to Wish List");
       onWishlistChange?.(product._id);
     } catch (err) {
       toast.error(err.message);
@@ -40,56 +44,99 @@ export default function ProductCard({ product, onWishlistChange }) {
   };
 
   return (
-    <motion.div
-      whileHover={{ y: -4 }}
-      transition={{ type: "spring", stiffness: 300, damping: 20 }}
-      className="group relative flex flex-col"
-    >
+    <div className="group flex flex-col rounded-md border border-slate-200 bg-white p-3.5 transition hover:shadow-md">
       <Link to={`/product/${product._id}`} className="flex flex-1 flex-col">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-cream/60">
-          <img
+        {/* Square image container */}
+        <div className="relative aspect-square overflow-hidden rounded bg-slate-50">
+          <ProductImage
             src={product.images?.[0]}
             alt={product.title}
-            loading="lazy"
-            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            category={product.category}
+            className="h-full w-full object-cover transition duration-300 group-hover:scale-103"
           />
-          {discount > 0 && (
-            <span className="absolute left-3 top-3 rounded-full bg-brand px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-cream">
-              {discount}% Off
+
+          <button
+            type="button"
+            onClick={handleWishlist}
+            aria-label="Toggle wishlist"
+            className="absolute right-2 top-2 grid h-8 w-8 place-items-center rounded-full bg-white/95 text-slate-600 shadow-xs transition hover:text-red-500"
+          >
+            {wishlisted ? <FaHeart className="text-red-500" /> : <FaRegHeart />}
+          </button>
+
+          {product.ratingsAvg >= 4.6 && product.ratingsCount >= 50 && (
+            <span className="absolute left-0 top-2 rounded-r bg-subnav px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
+              Best Seller
             </span>
           )}
-          <button
-            onClick={handleWishlist}
-            className="absolute right-3 top-3 grid h-8 w-8 place-items-center rounded-full bg-white/90 text-brand shadow-sm transition hover:bg-white"
-            aria-label="wishlist"
-          >
-            {wishlisted ? <FaHeart className="text-accent" /> : <FaRegHeart />}
-          </button>
-
-          {/* Hover add-to-cart bar */}
-          <button
-            onClick={handleAdd}
-            disabled={product.stockQuantity <= 0}
-            className="absolute inset-x-3 bottom-3 flex translate-y-3 items-center justify-center gap-2 rounded-full bg-brand/95 py-2.5 text-xs font-semibold uppercase tracking-wide text-cream opacity-0 shadow-md transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100 disabled:cursor-not-allowed disabled:bg-slate-400"
-          >
-            <FaCartPlus size={12} />
-            {product.stockQuantity <= 0 ? "Out of Stock" : "Add to Cart"}
-          </button>
         </div>
 
-        <div className="mt-3.5 flex flex-1 flex-col">
-          <h3 className="line-clamp-1 text-sm font-medium text-brand">{product.title}</h3>
+        {/* Product details */}
+        <div className="mt-3 flex flex-1 flex-col">
+          {product.brand && (
+            <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+              {product.brand}
+            </span>
+          )}
+          <h3 className="mt-0.5 line-clamp-2 text-sm font-medium leading-snug text-slate-900 group-hover:text-link">
+            {product.title}
+          </h3>
+
+          {/* Ratings */}
           <div className="mt-1.5">
-            <Rating value={product.ratingsAvg} count={product.ratingsCount} />
+            <Rating value={product.ratingsAvg || 0} count={product.ratingsCount || 0} size="text-xs" />
           </div>
-          <div className="mt-1.5 flex items-center gap-2">
-            <span className="text-sm font-semibold text-brand">{inr(product.price)}</span>
-            {discount > 0 && (
-              <span className="text-xs text-brand/35 line-through">{inr(product.mrp)}</span>
+
+          {/* Deal badge */}
+          {discount >= 20 && (
+            <div className="mt-1.5 flex items-center gap-1.5">
+              <span className="rounded-xs bg-deal px-1.5 py-0.5 text-[11px] font-bold text-white">
+                {discount}% off
+              </span>
+              <span className="text-[11px] font-bold text-deal">Limited time deal</span>
+            </div>
+          )}
+
+          {/* Price row */}
+          <div className="mt-1.5 flex items-baseline gap-1.5">
+            <span className="text-lg font-bold text-slate-900">{inr(product.price)}</span>
+            {product.mrp > product.price && (
+              <span className="text-xs text-slate-500">
+                M.R.P: <span className="line-through">{inr(product.mrp)}</span>
+              </span>
             )}
           </div>
+
+          {/* Delivery & stock info */}
+          {product.price >= 499 ? (
+            <p className="mt-1 flex items-center gap-1 text-xs text-slate-600">
+              <FaCheck className="text-accent" size={10} />
+              <span className="font-semibold text-slate-800">FREE Delivery</span> by ShopZone
+            </p>
+          ) : (
+            <p className="mt-1 text-xs text-slate-500">FREE Delivery over ₹499</p>
+          )}
+
+          {lowStock && (
+            <p className="mt-0.5 text-xs font-medium text-red-700">
+              Only {product.stockQuantity} left in stock
+            </p>
+          )}
+          {!inStock && (
+            <p className="mt-0.5 text-xs font-semibold text-red-600">Currently unavailable</p>
+          )}
         </div>
       </Link>
-    </motion.div>
+
+      {/* Add to Cart CTA */}
+      <button
+        type="button"
+        onClick={handleAdd}
+        disabled={!inStock}
+        className="mt-3 w-full rounded-full bg-cta-yellow py-1.5 text-xs font-semibold text-slate-900 shadow-2xs transition hover:bg-cta-yellow-hover disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-500"
+      >
+        {inStock ? "Add to Cart" : "Out of Stock"}
+      </button>
+    </div>
   );
 }

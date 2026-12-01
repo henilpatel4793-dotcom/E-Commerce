@@ -1,78 +1,76 @@
-import { FaInstagram, FaFacebookF, FaPinterestP, FaTiktok, FaArrowRight } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 export default function Footer() {
-  return (
-    <footer className="mt-16 bg-brand-dark text-cream/70">
-      {/* Link columns */}
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:grid-cols-2 sm:px-6 md:grid-cols-5">
-        <div className="md:col-span-2">
-          <div className="flex flex-col leading-none">
-            <span className="font-display text-2xl font-medium text-cream">
-              Style<span className="italic text-accent">Nest</span>
-            </span>
-            <span className="mt-1 text-[10px] font-medium uppercase tracking-[0.3em] text-cream/40">
-              Fashion
-            </span>
-          </div>
-          <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream/50">
-            Timeless fashion for every moment. Designed with you in mind — AI-powered
-            recommendations, smart search, and picks that fit your life.
-          </p>
-          <div className="mt-5 flex items-center gap-3">
-            {[FaInstagram, FaFacebookF, FaPinterestP, FaTiktok].map((Icon, i) => (
-              <span
-                key={i}
-                className="grid h-9 w-9 place-items-center rounded-full border border-cream/15 text-cream/60 transition hover:border-accent hover:text-accent"
-              >
-                <Icon size={13} />
-              </span>
-            ))}
-          </div>
-        </div>
+  const scrollTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
-        {[
-          { h: "Shop", items: ["All Products", "New Arrivals", "Best Sellers", "Sale"] },
-          { h: "Customer Care", items: ["Contact Us", "Shipping & Delivery", "Returns & Exchanges", "Track Order"] },
-          { h: "About Us", items: ["Our Story", "Careers", "Press", "Store Locator"] },
-        ].map((col) => (
-          <div key={col.h}>
-            <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-cream">{col.h}</h4>
-            <ul className="mt-4 space-y-2.5 text-sm text-cream/50">
-              {col.items.map((i) => (
-                <li key={i} className="cursor-pointer transition hover:text-accent">
-                  {i}
-                </li>
-              ))}
+  return (
+    <footer className="mt-10 text-slate-300">
+      {/* Classic "Back to top" bar */}
+      <button
+        type="button"
+        onClick={scrollTop}
+        className="w-full bg-[#37475a] py-3.5 text-center text-xs font-semibold text-white transition hover:bg-[#485769]"
+      >
+        Back to top
+      </button>
+
+      {/* Main links */}
+      <div className="bg-subnav">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 md:grid-cols-4">
+          <div>
+            <h4 className="text-sm font-bold text-white">Shop by Department</h4>
+            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+              <li><Link to="/category/Mobiles" className="hover:underline">Mobiles &amp; Smartphones</Link></li>
+              <li><Link to="/category/Laptops" className="hover:underline">Laptops &amp; Computers</Link></li>
+              <li><Link to="/category/Audio" className="hover:underline">Headphones &amp; Audio</Link></li>
+              <li><Link to="/category/Home%20Appliances" className="hover:underline">Home &amp; Kitchen</Link></li>
+              <li><Link to="/category/Fashion%20Apparel" className="hover:underline">Fashion &amp; Footwear</Link></li>
             </ul>
           </div>
-        ))}
-      </div>
 
-      {/* Newsletter strip */}
-      <div className="border-t border-cream/10">
-        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <div>
-            <h5 className="text-xs font-semibold uppercase tracking-[0.2em] text-cream">Stay Connected</h5>
-            <p className="mt-1 text-sm text-cream/50">
-              Sign up for updates and get 10% off your first order.
-            </p>
+            <h4 className="text-sm font-bold text-white">Deals &amp; Highlights</h4>
+            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+              <li><Link to="/products?sort=discount&minDiscount=20" className="hover:underline">Today&apos;s Deals</Link></li>
+              <li><Link to="/products?sort=rating" className="hover:underline">Best Sellers</Link></li>
+              <li><Link to="/products?sort=newest" className="hover:underline">New Releases</Link></li>
+              <li><Link to="/products?maxPrice=999" className="hover:underline">Under ₹999 Store</Link></li>
+              <li><Link to="/products" className="hover:underline">Browse Full Catalog</Link></li>
+            </ul>
           </div>
-          <form onSubmit={(e) => e.preventDefault()} className="flex w-full max-w-sm">
-            <input
-              type="email"
-              required
-              placeholder="Enter your email"
-              className="w-full rounded-l-full border border-cream/15 bg-transparent px-5 py-2.5 text-sm text-cream outline-none placeholder:text-cream/40 focus:border-accent"
-            />
-            <button className="grid shrink-0 place-items-center rounded-r-full bg-accent px-4 text-brand">
-              <FaArrowRight size={13} />
-            </button>
-          </form>
+
+          <div>
+            <h4 className="text-sm font-bold text-white">Make Money with Us</h4>
+            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+              <li><Link to="/register" className="hover:underline">Sell on ShopZone</Link></li>
+              <li><Link to="/seller" className="hover:underline">Seller Central Dashboard</Link></li>
+              <li><Link to="/login" className="hover:underline">Merchant Sign In</Link></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-sm font-bold text-white">Let Us Help You</h4>
+            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+              <li><Link to="/account" className="hover:underline">Your Account</Link></li>
+              <li><Link to="/orders" className="hover:underline">Returns Centre &amp; Orders</Link></li>
+              <li><Link to="/wishlist" className="hover:underline">Your Wish List</Link></li>
+              <li><Link to="/cart" className="hover:underline">Shopping Cart</Link></li>
+            </ul>
+          </div>
         </div>
       </div>
 
-      <div className="border-t border-cream/10 py-4 text-center text-xs text-cream/40">
-        © {new Date().getFullYear()} StyleNest. Built with the MERN stack + Groq AI.
+      {/* Bottom brand strip */}
+      <div className="border-t border-white/10 bg-brand py-6 text-center">
+        <Link to="/" className="inline-flex items-baseline">
+          <span className="text-lg font-extrabold text-white">
+            Shop<span className="text-accent">Zone</span>
+          </span>
+          <span className="ml-0.5 text-xs text-slate-400">.in</span>
+        </Link>
+        <p className="mt-2 text-xs text-slate-400">
+          © {new Date().getFullYear()} ShopZone Marketplace · Free Delivery above ₹499 · Easy 7-Day Returns
+        </p>
       </div>
     </footer>
   );

@@ -1,13 +1,26 @@
 import axios from "axios";
 
-// All requests go through the Vite proxy to the Express backend.
-// withCredentials lets the HttpOnly auth cookie travel with requests.
+export const AUTH_TOKEN_KEY = "shopzone-auth-token";
+
 const client = axios.create({
   baseURL: "/api",
   withCredentials: true,
 });
 
-// Normalize error messages so UI can show them directly
+// Attach Bearer token fallback alongside HttpOnly cookie so sessions also work
+// seamlessly inside third-party preview iframes where cookies may be restricted.
+client.interceptors.request.use((config) => {
+  try {
+    const token = localStorage.getItem(AUTH_TOKEN_KEY);
+    if (token && !config.headers.Authorization) {
+      config.headers.Authorization = `Bearer ${token}`;
+    }
+  } catch {
+    // Ignore storage errors
+  }
+  return config;
+});
+
 client.interceptors.response.use(
   (res) => res,
   (err) => {

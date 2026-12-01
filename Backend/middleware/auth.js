@@ -1,45 +1,47 @@
-import jwt from "jsonwebtoken";
 import User from "../models/User.js";
+import { verifyJwt } from "../utils/token.js";
 
-// Verify JWT from HttpOnly cookie and attach req.user
+const extractToken = (req) => {
+  if (req.cookies?.token) return req.cookies.token;
+  const authHeader = req.headers?.authorization || "";
+  if (authHeader.startsWith("Bearer ")) {
+    return authHeader.slice(7).trim();
+  }
+  return null;
+};
+
 export const protect = async (req, res, next) => {
   try {
-    const token = req.cookies?.token;
+    const token = extractToken(req);
     if (!token) {
-      return res.status(401).json({ message: "Not authenticated. Please log in." });
+      return res.status(401).json({ message: "Not authenticated. Please sign in." });
     }
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    const decoded = verifyJwt(token);
     const user = await User.findById(decoded.id);
     if (!user) {
-      return res.status(401).json({ message: "User no longer exists." });
+      return res.status(401).json({ message: "Account no longer exists." });
     }
     req.user = user;
     next();
-  } catch (err) {
-    return res.status(401).json({ message: "Invalid or expired session." });
+  } catch {
+    return res.status(401).json({ message: "Invalid or expired session. Please sign in again." });
   }
 };
 
-// Like `protect`, but never blocks the request — attaches req.user if a valid
-// session cookie exists, otherwise just continues (req.user stays undefined).
-// Used by routes that serve both guests and logged-in users differently
-// (e.g. the AI chat assistant, which can look up "my order status" when
-// logged in but still lets guests search/browse).
 export const optionalAuth = async (req, res, next) => {
   try {
-    const token = req.cookies?.token;
+    const token = extractToken(req);
     if (token) {
-      const decoded = jwt.verify(token, process.env.JWT_SECRET);
+      const decoded = verifyJwt(token);
       const user = await User.findById(decoded.id);
       if (user) req.user = user;
     }
   } catch {
-    // Invalid/expired token — treat as guest rather than failing the request.
+    // Proceed as guest
   }
   next();
 };
 
-// Restrict route to specific roles
 export const authorize = (...roles) => (req, res, next) => {
   if (!req.user || !roles.includes(req.user.role)) {
     return res

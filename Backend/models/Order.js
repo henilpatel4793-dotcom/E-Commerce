@@ -4,6 +4,7 @@ const orderItemSchema = new mongoose.Schema(
   {
     productId: { type: mongoose.Schema.Types.ObjectId, ref: "Product" },
     title: String,
+    brand: String,
     image: String,
     price: Number,
     qty: { type: Number, default: 1 },
@@ -13,10 +14,16 @@ const orderItemSchema = new mongoose.Schema(
 
 const orderSchema = new mongoose.Schema(
   {
-    userId: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
+    userId: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true, index: true },
     items: [orderItemSchema],
+    itemsSubtotal: { type: Number, default: 0 },
+    shippingFee: { type: Number, default: 0 },
+    discountAmount: { type: Number, default: 0 },
+    couponCode: { type: String, default: "" },
     totalAmount: { type: Number, required: true },
     shippingAddress: {
+      fullName: String,
+      label: String,
       line1: String,
       city: String,
       state: String,
@@ -29,19 +36,19 @@ const orderSchema = new mongoose.Schema(
         },
       },
     },
-    paymentMethod: { type: String, enum: ["COD", "ONLINE"], default: "COD" },
-    cardLast4: { type: String }, // masked — last 4 digits only, never full card number
+    paymentMethod: { type: String, enum: ["COD", "ONLINE", "UPI"], default: "COD" },
+    cardLast4: { type: String },
+    upiId: { type: String },
     paymentStatus: {
       type: String,
-      enum: ["pending", "paid", "failed"],
+      enum: ["pending", "paid", "failed", "refunded"],
       default: "pending",
     },
-    // Order lifecycle: placed -> confirmed (seller accepts) -> shipped -> out_for_delivery -> delivered
-    //                  (or rejected / cancelled)
     status: {
       type: String,
       enum: ["placed", "confirmed", "shipped", "out_for_delivery", "delivered", "rejected", "cancelled"],
       default: "placed",
+      index: true,
     },
     estimatedDelivery: { type: Date },
     timeline: [
@@ -52,15 +59,11 @@ const orderSchema = new mongoose.Schema(
         _id: false,
       },
     ],
-    // Cancellation metadata — set whenever status becomes "cancelled"
-    // (customer self-serve, or the AI assistant acting on their behalf).
     cancellation: {
       reason: { type: String, default: "" },
       cancelledBy: { type: String, enum: ["customer", "ai", "seller", "admin"], default: undefined },
       cancelledAt: { type: Date },
     },
-    // Return / refund request lifecycle for DELIVERED orders. Independent of
-    // `status` (which stays "delivered") so the delivery history is preserved.
     returnRequest: {
       status: {
         type: String,
@@ -75,5 +78,9 @@ const orderSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
+
+orderSchema.index({ userId: 1, createdAt: -1 });
+orderSchema.index({ status: 1, createdAt: -1 });
+orderSchema.index({ "items.productId": 1, createdAt: -1 });
 
 export default mongoose.model("Order", orderSchema);
