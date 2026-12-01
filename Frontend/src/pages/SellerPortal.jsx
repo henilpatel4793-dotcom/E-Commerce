@@ -1,12 +1,10 @@
-import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { useEffect, useState, useCallback } from "react";
 import {
   FaPlus,
   FaTrash,
   FaEdit,
   FaMagic,
   FaBoxOpen,
-  FaSpinner,
   FaCheck,
   FaTimes,
   FaShippingFast,
@@ -15,32 +13,46 @@ import {
   FaRupeeSign,
   FaExclamationTriangle,
   FaComments,
-  FaStar,
-  FaRegStar,
-  FaEnvelope,
-  FaIdBadge,
   FaSearch,
   FaUndo,
-  FaBolt,
-  FaPlayCircle,
-  FaStopCircle,
-  FaBoxes,
+  FaChevronLeft,
+  FaChevronRight,
 } from "react-icons/fa";
 import toast from "react-hot-toast";
 import client from "../api/client";
 import SellerLayout from "../components/SellerLayout";
+import ProductImage from "../components/ProductImage";
 import Loader from "../components/Loader";
 import { useAuth } from "../store/authStore";
 
 const inr = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
-const categories = ["Electronics", "Fashion", "Home", "Beauty", "Sports", "Books"];
-const empty = {
+
+const DEFAULT_CATEGORIES = [
+  "Mobiles",
+  "Laptops",
+  "Tablets",
+  "Audio",
+  "Wearables",
+  "Televisions",
+  "Home Appliances",
+  "Kitchen Appliances",
+  "Fashion Apparel",
+  "Footwear",
+  "Books",
+  "Gaming",
+  "Computer Accessories",
+  "Beauty & Personal Care",
+  "Furniture",
+  "Sports & Fitness",
+];
+
+const EMPTY_FORM = {
   title: "",
-  category: "Electronics",
+  category: "Mobiles",
   brand: "",
   price: "",
   mrp: "",
-  stockQuantity: "",
+  stockQuantity: "25",
   description: "",
   tags: "",
   imageUrl: "",
@@ -48,122 +60,113 @@ const empty = {
 
 const ACTIONS = {
   placed: [
-    { to: "confirmed", label: "Accept", icon: <FaCheck />, cls: "bg-green-500 hover:bg-green-600" },
-    { to: "rejected", label: "Reject", icon: <FaTimes />, cls: "bg-red-500 hover:bg-red-600" },
+    { to: "confirmed", label: "Accept Order", icon: <FaCheck />, cls: "bg-[#007600] hover:bg-green-800" },
+    { to: "rejected", label: "Reject", icon: <FaTimes />, cls: "bg-red-600 hover:bg-red-700" },
   ],
-  confirmed: [{ to: "shipped", label: "Dispatch", icon: <FaShippingFast />, cls: "bg-brand hover:bg-brand-dark" }],
-  shipped: [{ to: "out_for_delivery", label: "Out for Delivery", icon: <FaTruck />, cls: "bg-brand hover:bg-brand-dark" }],
-  out_for_delivery: [{ to: "delivered", label: "Mark Delivered", icon: <FaCheck />, cls: "bg-green-500 hover:bg-green-600" }],
+  confirmed: [
+    { to: "shipped", label: "Mark Shipped", icon: <FaShippingFast />, cls: "bg-brand hover:bg-subnav" },
+  ],
+  shipped: [
+    { to: "out_for_delivery", label: "Out for Delivery", icon: <FaTruck />, cls: "bg-brand hover:bg-subnav" },
+  ],
+  out_for_delivery: [
+    { to: "delivered", label: "Mark Delivered", icon: <FaCheck />, cls: "bg-[#007600] hover:bg-green-800" },
+  ],
 };
+
 const orderStatusLabel = {
-  placed: "New — needs action",
+  placed: "Action Required — New",
   confirmed: "Confirmed",
   shipped: "Shipped",
-  out_for_delivery: "Out for delivery",
+  out_for_delivery: "Out for Delivery",
   delivered: "Delivered",
   rejected: "Rejected",
   cancelled: "Cancelled",
-};
-
-const categoryLabel = {
-  product_suggestion: "Product Suggestion",
-  price_inquiry: "Price Inquiry",
-  cart_action: "Cart / Order Action",
-  order_status: "Order Status",
-  return_refund: "Return & Refund",
-  general: "General",
-};
-
-const urgencyStyle = {
-  low: "bg-slate-100 text-slate-600",
-  medium: "bg-amber-50 text-amber-600",
-  high: "bg-red-50 text-red-600",
 };
 
 export default function SellerPortal() {
   const { user } = useAuth();
   const isAdmin = user?.role === "admin";
   const [tab, setTab] = useState("overview");
+
+  // Server-paginated inventory state
   const [products, setProducts] = useState([]);
-  const [orders, setOrders] = useState([]);
-  const [queries, setQueries] = useState([]);
-  const [returnRequests, setReturnRequests] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  // Products tab — search + stock filter
+  const [prodPage, setProdPage] = useState(1);
+  const [prodTotalPages, setProdTotalPages] = useState(1);
+  const [prodTotal, setProdTotal] = useState(0);
+  const [prodStats, setProdStats] = useState({ total: 0, inStock: 0, lowStock: 0, outOfStock: 0 });
   const [productSearch, setProductSearch] = useState("");
-  const [stockFilter, setStockFilter] = useState("all"); // all | in_stock | out_of_stock
+  const [categoryFilter, setCategoryFilter] = useState("all");
+  const [stockFilter, setStockFilter] = useState("all");
+  const [allCategories, setAllCategories] = useState(DEFAULT_CATEGORIES);
 
-  // Automatic Orders simulation
-  const [autoSim, setAutoSim] = useState(false);
-  const [simTicks, setSimTicks] = useState(0);
+  // Orders, returns, queries
+  const [orders, setOrders] = useState([]);
+  const [orderFilter, setOrderFilter] = useState("all");
+  const [returnRequests, setReturnRequests] = useState([]);
+  const [queries, setQueries] = useState([]);
+  const [loading, setLoading] = useState(true);
   const [returnActionId, setReturnActionId] = useState(null);
 
-  // Add/Edit modal
+  // Add/Edit Product Modal
   const [modalOpen, setModalOpen] = useState(false);
   const [editingId, setEditingId] = useState(null);
-  const [form, setForm] = useState(empty);
+  const [form, setForm] = useState(EMPTY_FORM);
   const [saving, setSaving] = useState(false);
   const [genLoading, setGenLoading] = useState(false);
 
-  const loadAll = () =>
-    Promise.all([
-      client.get("/products/seller/mine"),
-      client.get("/orders/seller/incoming"),
-      client.get("/queries").catch(() => ({ data: { queries: [] } })),
-      client.get("/orders/admin/returns").catch(() => ({ data: { requests: [] } })),
-    ])
-      .then(([p, o, q, r]) => {
-        setProducts(p.data.products);
-        setOrders(o.data.orders);
-        setQueries(q.data.queries || []);
-        setReturnRequests(r.data.requests || []);
+  const loadProducts = useCallback(() => {
+    return client
+      .get("/products/seller/mine", {
+        params: {
+          page: prodPage,
+          limit: 20,
+          q: productSearch.trim() || undefined,
+          category: categoryFilter !== "all" ? categoryFilter : undefined,
+          stock: stockFilter !== "all" ? stockFilter : undefined,
+        },
       })
-      .finally(() => setLoading(false));
+      .then(({ data }) => {
+        setProducts(data.products || []);
+        setProdTotal(data.total || 0);
+        setProdTotalPages(data.totalPages || 1);
+        if (data.stats) setProdStats(data.stats);
+      });
+  }, [prodPage, productSearch, categoryFilter, stockFilter]);
 
-  useEffect(() => {
-    loadAll();
+  const loadOrdersAndSupport = useCallback(() => {
+    return Promise.all([
+      client.get("/orders/seller/incoming"),
+      client.get("/orders/admin/returns").catch(() => ({ data: { requests: [] } })),
+      client.get("/queries").catch(() => ({ data: { queries: [] } })),
+      client.get("/products/categories").catch(() => ({ data: { categories: [] } })),
+    ]).then(([o, r, q, c]) => {
+      setOrders(o.data.orders || []);
+      setReturnRequests(r.data.requests || []);
+      setQueries(q.data.queries || []);
+      if (c.data.categories?.length) {
+        setAllCategories([...new Set([...c.data.categories, ...DEFAULT_CATEGORIES])]);
+      }
+    });
   }, []);
 
-  // While "Automatic Orders" is enabled, trigger one simulated order/query
-  // every few seconds and refresh the dashboard so everything (Products,
-  // Orders, Customer Queries, Return & Refund Requests) updates live.
   useEffect(() => {
-    if (!autoSim) return;
-    const id = setInterval(() => {
-      client
-        .post("/simulation/step")
-        .then(() => {
-          setSimTicks((n) => n + 1);
-          loadAll();
-        })
-        .catch(() => {
-          /* best-effort — a failed tick shouldn't stop the simulation */
-        });
-    }, 4000);
-    return () => clearInterval(id);
-  }, [autoSim]);
+    Promise.all([loadProducts(), loadOrdersAndSupport()]).finally(() => setLoading(false));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
-  const resolveReturn = async (orderId, status) => {
-    setReturnActionId(orderId);
-    try {
-      await client.patch(`/orders/${orderId}/return-status`, { status });
-      toast.success(`Return request ${status}`);
-      loadAll();
-    } catch (err) {
-      toast.error(err.message);
-    } finally {
-      setReturnActionId(null);
-    }
-  };
+  useEffect(() => {
+    loadProducts().catch(() => {});
+  }, [loadProducts]);
 
-  const set = (k, v) => setForm((f) => ({ ...f, [k]: v }));
+  const setField = (k, v) => setForm((f) => ({ ...f, [k]: v }));
 
   const openAdd = () => {
     setEditingId(null);
-    setForm(empty);
+    setForm(EMPTY_FORM);
     setModalOpen(true);
   };
+
   const openEdit = (p) => {
     setEditingId(p._id);
     setForm({
@@ -190,8 +193,8 @@ export default function SellerPortal() {
         brand: form.brand,
         keywords: form.tags,
       });
-      set("description", data.description);
-      toast.success("AI description generated!");
+      setField("description", data.description);
+      toast.success("Description generated!");
     } catch (err) {
       toast.error(err.message);
     } finally {
@@ -199,36 +202,36 @@ export default function SellerPortal() {
     }
   };
 
-  const submit = async (e) => {
+  const submitProduct = async (e) => {
     e.preventDefault();
     setSaving(true);
     try {
-      const kw = form.title.trim().split(/\s+/).slice(0, 2).join(",") || "product";
-      const images = form.imageUrl
-        ? [form.imageUrl]
-        : [`https://loremflickr.com/600/600/${encodeURIComponent(kw)}?lock=1`];
       const payload = {
-        title: form.title,
-        category: form.category,
-        brand: form.brand,
+        title: form.title.trim(),
+        category: form.category.trim(),
+        brand: form.brand.trim(),
         price: Number(form.price),
         mrp: form.mrp ? Number(form.mrp) : undefined,
         stockQuantity: Number(form.stockQuantity || 0),
         description: form.description,
-        tags: form.tags ? form.tags.split(",").map((t) => t.trim()).filter(Boolean) : [],
-        images,
+        tags: form.tags
+          ? form.tags
+              .split(",")
+              .map((t) => t.trim())
+              .filter(Boolean)
+          : [],
+        ...(form.imageUrl.trim() ? { images: [form.imageUrl.trim()] } : {}),
       };
+
       if (editingId) {
         await client.put(`/products/${editingId}`, payload);
         toast.success("Product updated!");
       } else {
         await client.post("/products", payload);
-        toast.success("Product added!");
+        toast.success("Product added to catalog!");
       }
       setModalOpen(false);
-      setForm(empty);
-      setEditingId(null);
-      loadAll();
+      loadProducts();
     } catch (err) {
       toast.error(err.message);
     } finally {
@@ -236,12 +239,12 @@ export default function SellerPortal() {
     }
   };
 
-  const remove = async (id) => {
-    if (!confirm("Delete this product?")) return;
+  const deleteProduct = async (id) => {
+    if (!confirm("Delete this product permanently?")) return;
     try {
       await client.delete(`/products/${id}`);
-      setProducts((p) => p.filter((x) => x._id !== id));
-      toast.success("Deleted");
+      toast.success("Product deleted");
+      loadProducts();
     } catch (err) {
       toast.error(err.message);
     }
@@ -250,11 +253,24 @@ export default function SellerPortal() {
   const updateOrder = async (orderId, status) => {
     try {
       await client.patch(`/orders/${orderId}/status`, { status });
-      const o = await client.get("/orders/seller/incoming");
-      setOrders(o.data.orders);
-      toast.success(`Order ${status}`);
+      toast.success(`Order marked ${status.replace(/_/g, " ")}`);
+      loadOrdersAndSupport();
+      loadProducts();
     } catch (err) {
       toast.error(err.message);
+    }
+  };
+
+  const resolveReturn = async (orderId, status) => {
+    setReturnActionId(orderId);
+    try {
+      await client.patch(`/orders/${orderId}/return-status`, { status });
+      toast.success(`Return request ${status}`);
+      loadOrdersAndSupport();
+    } catch (err) {
+      toast.error(err.message);
+    } finally {
+      setReturnActionId(null);
     }
   };
 
@@ -262,69 +278,87 @@ export default function SellerPortal() {
     try {
       await client.patch(`/queries/${id}/resolve`);
       setQueries((prev) => prev.filter((q) => q._id !== id));
-      toast.success("Query marked as done");
+      toast.success("Support query resolved");
     } catch (err) {
       toast.error(err.message);
     }
   };
 
   const pendingOrders = orders.filter((o) => o.status === "placed").length;
-  const pendingOrdersList = orders.filter((o) => o.status === "placed");
   const revenue = orders
     .filter((o) => o.status !== "rejected" && o.status !== "cancelled")
     .reduce((s, o) => s + o.totalAmount, 0);
-  const outOfStock = products.filter((p) => p.stockQuantity <= 0).length;
   const pendingQueries = queries.filter((q) => q.status !== "closed").length;
   const pendingReturns = returnRequests.filter((r) => r.requestStatus === "requested").length;
 
+  const visibleOrders = orders.filter((o) =>
+    orderFilter === "all" ? true : o.status === orderFilter
+  );
+
   const OrderCard = ({ o }) => (
-    <div className="rounded-xl bg-white p-5 shadow-sm">
+    <div className="rounded-md border border-slate-200 bg-white p-4">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
         <div>
-          <p className="text-sm font-semibold text-slate-800">
+          <p className="text-sm font-bold text-slate-900">
             Order #{o._id.slice(-8).toUpperCase()}
           </p>
-          <p className="text-xs text-slate-400">
-            {o.userId?.name} · {new Date(o.createdAt).toLocaleDateString("en-IN")}
+          <p className="text-xs text-slate-500">
+            {o.userId?.name || "Customer"} ({o.userId?.email || "—"}) ·{" "}
+            {new Date(o.createdAt).toLocaleString("en-IN", {
+              day: "numeric",
+              month: "short",
+              hour: "2-digit",
+              minute: "2-digit",
+            })}
           </p>
         </div>
         <span
-          className={`rounded-full px-3 py-1 text-xs font-semibold ${
+          className={`rounded px-2.5 py-0.5 text-xs font-bold ${
             o.status === "placed"
-              ? "bg-amber-50 text-amber-600"
+              ? "bg-amber-50 text-amber-700"
               : o.status === "delivered"
-              ? "bg-green-50 text-green-600"
-              : o.status === "rejected"
-              ? "bg-red-50 text-red-600"
-              : "bg-brand/10 text-brand"
+              ? "bg-green-50 text-[#007600]"
+              : o.status === "rejected" || o.status === "cancelled"
+              ? "bg-red-50 text-red-700"
+              : "bg-blue-50 text-blue-700"
           }`}
         >
           {orderStatusLabel[o.status] || o.status}
         </span>
       </div>
+
       <div className="mt-3 space-y-2">
-        {o.items.map((i) => (
-          <div key={i.productId} className="flex items-center gap-3">
-            <img src={i.image} alt="" className="h-10 w-10 rounded-lg object-cover" />
-            <span className="flex-1 text-sm text-slate-600">
+        {o.items.map((i, idx) => (
+          <div key={idx} className="flex items-center gap-3">
+            <ProductImage
+              src={i.image}
+              alt={i.title}
+              className="h-10 w-10 rounded border border-slate-100 object-cover"
+            />
+            <span className="flex-1 text-xs font-medium text-slate-800">
               {i.title} × {i.qty}
             </span>
-            <span className="text-sm font-medium">{inr(i.price * i.qty)}</span>
+            <span className="text-xs font-bold text-slate-900">{inr(i.price * i.qty)}</span>
           </div>
         ))}
       </div>
-      <div className="mt-3 text-xs text-slate-500">
-        📍 {o.shippingAddress?.line1}, {o.shippingAddress?.city} — {o.shippingAddress?.pincode} · 📞{" "}
-        {o.shippingAddress?.phone}
+
+      <div className="mt-3 text-xs text-slate-600">
+        Ship to: <strong>{o.shippingAddress?.fullName}</strong>, {o.shippingAddress?.line1},{" "}
+        {o.shippingAddress?.city} — {o.shippingAddress?.pincode} · 📞 {o.shippingAddress?.phone}
       </div>
-      <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-3">
-        <span className="font-bold text-slate-900">{inr(o.totalAmount)} (COD)</span>
-        <div className="flex gap-2">
+
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3">
+        <span className="text-sm font-bold text-slate-900">
+          Total: {inr(o.totalAmount)} ({o.paymentMethod})
+        </span>
+        <div className="flex flex-wrap gap-2">
           {(ACTIONS[o.status] || []).map((a) => (
             <button
               key={a.to}
+              type="button"
               onClick={() => updateOrder(o._id, a.to)}
-              className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-white ${a.cls}`}
+              className={`flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-bold text-white ${a.cls}`}
             >
               {a.icon} {a.label}
             </button>
@@ -333,15 +367,6 @@ export default function SellerPortal() {
       </div>
     </div>
   );
-
-  const filteredProducts = products.filter((p) => {
-    const matchesSearch = p.title.toLowerCase().includes(productSearch.trim().toLowerCase());
-    const matchesStock =
-      stockFilter === "all" ||
-      (stockFilter === "in_stock" && p.stockQuantity > 0) ||
-      (stockFilter === "out_of_stock" && p.stockQuantity <= 0);
-    return matchesSearch && matchesStock;
-  });
 
   return (
     <SellerLayout
@@ -358,215 +383,305 @@ export default function SellerPortal() {
           {/* ===== OVERVIEW ===== */}
           {tab === "overview" && (
             <div>
-              <h1 className="font-display text-3xl font-medium text-brand">
-                {isAdmin ? "Admin Dashboard" : "Seller Dashboard"}
-              </h1>
-              <p className="text-sm text-slate-400">
-                {isAdmin ? "Platform-wide overview across every seller." : "Your store at a glance."}
-              </p>
-
-              {/* Automatic Orders simulation toggle */}
-              <div
-                className={`mt-6 flex flex-wrap items-center justify-between gap-3 rounded-3xl border border-brand/10 p-4 shadow-sm ${
-                  autoSim ? "bg-brand text-cream" : "bg-white"
-                }`}
-              >
-                <div className="flex items-center gap-3">
-                  <span
-                    className={`grid h-10 w-10 place-items-center rounded-lg ${
-                      autoSim ? "bg-white/20" : "bg-peach text-brand"
-                    }`}
-                  >
-                    <FaBolt />
-                  </span>
-                  <div>
-                    <p className={`font-semibold ${autoSim ? "text-white" : "text-slate-800"}`}>
-                      Automatic Orders {autoSim && <span className="ml-1 animate-pulse">● LIVE</span>}
-                    </p>
-                    <p className={`text-xs ${autoSim ? "text-white/80" : "text-slate-400"}`}>
-                      {autoSim
-                        ? `Simulating customer orders & queries every few seconds · ${simTicks} tick${
-                            simTicks === 1 ? "" : "s"
-                          } so far`
-                        : "Continuously generate simulated customer orders, queries & AI replies to preview the live dashboard."}
-                    </p>
-                  </div>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h1 className="text-2xl font-bold text-slate-900">
+                    {isAdmin ? "Marketplace Admin Console" : "Seller Central Overview"}
+                  </h1>
+                  <p className="text-xs text-slate-500">
+                    Manage catalog inventory, fulfill customer orders, and handle returns.
+                  </p>
                 </div>
                 <button
-                  onClick={() => setAutoSim((v) => !v)}
-                  className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold ${
-                    autoSim ? "bg-white text-brand hover:bg-white/90" : "bg-brand text-cream hover:bg-brand-dark"
-                  }`}
+                  type="button"
+                  onClick={openAdd}
+                  className="flex items-center gap-1.5 rounded-full bg-cta-yellow px-4 py-2 text-xs font-bold text-slate-900 hover:bg-cta-yellow-hover"
                 >
-                  {autoSim ? (
-                    <>
-                      <FaStopCircle /> Stop Simulation
-                    </>
-                  ) : (
-                    <>
-                      <FaPlayCircle /> Start Simulation
-                    </>
-                  )}
+                  <FaPlus size={10} /> Add a Product
                 </button>
               </div>
-              <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+
+              {/* KPI Grid */}
+              <div className="mt-5 grid grid-cols-2 gap-4 lg:grid-cols-4">
                 {[
                   {
-                    label: isAdmin ? "All Products" : "Products",
-                    value: products.length,
+                    label: "Active Catalog SKUs",
+                    value: prodStats.total.toLocaleString("en-IN"),
                     icon: <FaBoxOpen />,
-                    cls: "text-brand bg-brand/10",
+                    cls: "bg-blue-50 text-blue-700",
                   },
                   {
-                    label: isAdmin ? "All Orders" : "Total Orders",
-                    value: orders.length,
+                    label: "Total Orders",
+                    value: orders.length.toLocaleString("en-IN"),
                     icon: <FaClipboardList />,
-                    cls: "text-brand bg-brand/10",
+                    cls: "bg-indigo-50 text-indigo-700",
                   },
-                  { label: "Pending Orders", value: pendingOrders, icon: <FaExclamationTriangle />, cls: "text-amber-600 bg-amber-50" },
-                  { label: "Revenue", value: inr(revenue), icon: <FaRupeeSign />, cls: "text-green-600 bg-green-50" },
+                  {
+                    label: "Unshipped / New Orders",
+                    value: pendingOrders,
+                    icon: <FaExclamationTriangle />,
+                    cls: "bg-amber-50 text-amber-700",
+                  },
+                  {
+                    label: "Gross Sales",
+                    value: inr(revenue),
+                    icon: <FaRupeeSign />,
+                    cls: "bg-green-50 text-[#007600]",
+                  },
                 ].map((s) => (
-                  <div key={s.label} className="rounded-2xl border border-brand/10 bg-white p-4 shadow-sm">
-                    <span className={`grid h-10 w-10 place-items-center rounded-lg ${s.cls}`}>{s.icon}</span>
-                    <p className="mt-3 text-2xl font-extrabold text-slate-800">{s.value}</p>
-                    <p className="text-xs text-slate-400">{s.label}</p>
+                  <div
+                    key={s.label}
+                    className="rounded-md border border-slate-200 bg-white p-4 shadow-2xs"
+                  >
+                    <span className={`grid h-9 w-9 place-items-center rounded ${s.cls}`}>
+                      {s.icon}
+                    </span>
+                    <p className="mt-3 text-2xl font-extrabold text-slate-900">{s.value}</p>
+                    <p className="text-xs text-slate-500">{s.label}</p>
                   </div>
                 ))}
               </div>
 
-              {pendingQueries > 0 && (
-                <div className="mt-4 flex items-center gap-2 rounded-2xl bg-amber-50 p-4 text-sm text-amber-700">
-                  <FaComments /> {pendingQueries} customer quer{pendingQueries > 1 ? "ies" : "y"} awaiting feedback — see the Customer Queries tab.
-                </div>
-              )}
-
-              {outOfStock > 0 && (
-                <div className="mt-4 flex items-center gap-2 rounded-2xl bg-red-50 p-4 text-sm text-red-600">
-                  <FaExclamationTriangle /> {outOfStock} product(s) are out of stock — restock them in the Products tab.
-                </div>
-              )}
-
-              {/* Recent orders preview */}
-              <h2 className="mt-8 mb-3 font-display text-2xl font-medium text-brand">Recent Orders</h2>
-              {orders.length === 0 ? (
-                <p className="rounded-2xl border border-brand/10 bg-white p-6 text-center text-sm text-brand/60 shadow-sm">No orders yet.</p>
-              ) : (
-                <div className="space-y-2">
-                  {orders.slice(0, 5).map((o) => (
+              {/* Inventory Health Alerts */}
+              <div className="mt-4 space-y-2">
+                {prodStats.outOfStock > 0 && (
+                  <div className="flex items-center justify-between rounded-md border border-red-200 bg-red-50 px-4 py-3 text-xs text-red-700">
+                    <span className="flex items-center gap-2 font-semibold">
+                      <FaExclamationTriangle /> {prodStats.outOfStock} product(s) are out of stock.
+                    </span>
                     <button
-                      key={o._id}
-                      onClick={() => setTab("orders")}
-                      className="flex w-full items-center justify-between rounded-2xl border border-brand/10 bg-white p-3 text-left shadow-sm hover:shadow-md"
+                      type="button"
+                      onClick={() => {
+                        setStockFilter("out_of_stock");
+                        setTab("products");
+                      }}
+                      className="font-bold underline"
                     >
-                      <span className="text-sm font-medium text-slate-700">
-                        #{o._id.slice(-8).toUpperCase()} · {o.userId?.name || "Customer"}
-                      </span>
-                      <span className="flex items-center gap-3">
-                        <span className="text-sm font-bold text-slate-800">{inr(o.totalAmount)}</span>
-                        <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600">
-                          {orderStatusLabel[o.status]}
-                        </span>
-                      </span>
+                      Restock now
                     </button>
-                  ))}
+                  </div>
+                )}
+                {prodStats.lowStock > 0 && (
+                  <div className="flex items-center justify-between rounded-md border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-800">
+                    <span className="flex items-center gap-2 font-semibold">
+                      <FaExclamationTriangle /> {prodStats.lowStock} product(s) have low stock (&lt; 10 units).
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setStockFilter("low_stock");
+                        setTab("products");
+                      }}
+                      className="font-bold underline"
+                    >
+                      Review low stock
+                    </button>
+                  </div>
+                )}
+              </div>
+
+              {/* Recent Orders */}
+              <div className="mt-6">
+                <div className="mb-3 flex items-center justify-between">
+                  <h2 className="text-lg font-bold text-slate-900">Recent Customer Orders</h2>
+                  <button
+                    type="button"
+                    onClick={() => setTab("orders")}
+                    className="text-xs font-semibold text-link hover:underline"
+                  >
+                    Manage all orders
+                  </button>
                 </div>
-              )}
+                {orders.length === 0 ? (
+                  <div className="rounded-md border border-slate-200 bg-white py-12 text-center text-xs text-slate-500">
+                    No customer orders placed yet. Place an order from the storefront to see it here!
+                  </div>
+                ) : (
+                  <div className="space-y-3">
+                    {orders.slice(0, 5).map((o) => (
+                      <OrderCard key={o._id} o={o} />
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
           )}
 
-          {/* ===== PRODUCTS ===== */}
+          {/* ===== INVENTORY (SERVER-PAGINATED) ===== */}
           {tab === "products" && (
             <div>
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
-                  <h1 className="text-xl font-bold text-slate-800">Products</h1>
-                  <p className="text-sm text-slate-400">
-                    {filteredProducts.length} of {products.length} shown
+                  <h1 className="text-2xl font-bold text-slate-900">Manage Inventory</h1>
+                  <p className="text-xs text-slate-500">
+                    Showing {products.length} of {prodTotal.toLocaleString("en-IN")} matching SKUs
                   </p>
                 </div>
                 <button
+                  type="button"
                   onClick={openAdd}
-                  className="flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-cream hover:bg-brand-dark"
+                  className="flex items-center gap-1.5 rounded-full bg-cta-yellow px-4 py-2 text-xs font-bold text-slate-900 hover:bg-cta-yellow-hover"
                 >
-                  <FaPlus /> Add Product
+                  <FaPlus size={10} /> Add a Product
                 </button>
               </div>
 
-              <div className="mt-4 flex flex-wrap items-center gap-3">
-                <div className="relative flex-1 min-w-[220px]">
-                  <FaSearch className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+              {/* Filter Bar */}
+              <div className="mt-4 flex flex-wrap items-center gap-2.5 rounded-md border border-slate-200 bg-white p-3">
+                <div className="flex min-w-56 flex-1 items-center rounded border border-slate-300 px-3 py-1.5">
+                  <FaSearch className="text-slate-400" size={12} />
                   <input
                     value={productSearch}
-                    onChange={(e) => setProductSearch(e.target.value)}
-                    placeholder="Search products by name…"
-                    className="w-full rounded-full border border-brand/15 bg-white py-2.5 pl-9 pr-3 text-sm outline-none focus:border-brand"
+                    onChange={(e) => {
+                      setProductSearch(e.target.value);
+                      setProdPage(1);
+                    }}
+                    placeholder="Search SKU title or brand..."
+                    className="w-full px-2 text-xs outline-none"
                   />
                 </div>
-                <div className="flex gap-2">
-                  {[
-                    { key: "all", label: "All", icon: <FaBoxes /> },
-                    { key: "in_stock", label: "In Stock", icon: <FaCheck /> },
-                    { key: "out_of_stock", label: "Out of Stock", icon: <FaExclamationTriangle /> },
-                  ].map((f) => (
-                    <button
-                      key={f.key}
-                      onClick={() => setStockFilter(f.key)}
-                      className={`flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold ${
-                        stockFilter === f.key
-                          ? "bg-brand text-cream"
-                          : "bg-white text-slate-600 hover:bg-brand/5"
-                      }`}
-                    >
-                      {f.icon} {f.label}
-                    </button>
+
+                <select
+                  value={categoryFilter}
+                  onChange={(e) => {
+                    setCategoryFilter(e.target.value);
+                    setProdPage(1);
+                  }}
+                  className="rounded border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium"
+                >
+                  <option value="all">All Departments</option>
+                  {allCategories.map((c) => (
+                    <option key={c} value={c}>
+                      {c}
+                    </option>
                   ))}
-                </div>
+                </select>
+
+                <select
+                  value={stockFilter}
+                  onChange={(e) => {
+                    setStockFilter(e.target.value);
+                    setProdPage(1);
+                  }}
+                  className="rounded border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium"
+                >
+                  <option value="all">All Stock ({prodStats.total})</option>
+                  <option value="in_stock">In Stock ({prodStats.inStock})</option>
+                  <option value="low_stock">Low Stock &lt; 10 ({prodStats.lowStock})</option>
+                  <option value="out_of_stock">Out of Stock ({prodStats.outOfStock})</option>
+                </select>
               </div>
 
-              {products.length === 0 ? (
-                <div className="mt-6 rounded-xl bg-white p-10 text-center text-slate-400 shadow-sm">
-                  <FaBoxOpen className="mx-auto text-4xl" />
-                  <p className="mt-2 text-sm">No products yet. Add your first one!</p>
-                </div>
-              ) : filteredProducts.length === 0 ? (
-                <div className="mt-6 rounded-xl bg-white p-10 text-center text-slate-400 shadow-sm">
-                  <FaSearch className="mx-auto text-4xl" />
-                  <p className="mt-2 text-sm">No products match your search/filter.</p>
-                </div>
-              ) : (
-                <div className="mt-5 overflow-hidden rounded-2xl bg-white shadow-sm">
-                  {filteredProducts.map((p) => (
-                    <div
-                      key={p._id}
-                      className="flex items-center gap-4 border-b border-brand/10 p-3 last:border-0"
-                    >
-                      <img src={p.images?.[0]} alt="" className="h-14 w-14 rounded-lg object-cover" />
-                      <div className="min-w-0 flex-1">
-                        <p className="truncate font-semibold text-slate-800">{p.title}</p>
-                        <p className="text-sm text-slate-500">
-                          {inr(p.price)} · {p.category}
-                          {" · "}
-                          <span className={p.stockQuantity <= 0 ? "text-red-500" : "text-green-600"}>
-                            {p.stockQuantity <= 0 ? "Out of stock" : `${p.stockQuantity} in stock`}
+              {/* Inventory Table */}
+              <div className="mt-4 overflow-x-auto rounded-md border border-slate-200 bg-white">
+                <table className="w-full text-left text-xs">
+                  <thead className="border-b border-slate-200 bg-slate-50 text-[11px] uppercase text-slate-500">
+                    <tr>
+                      <th className="px-4 py-3">Product</th>
+                      <th className="px-4 py-3">Department</th>
+                      <th className="px-4 py-3">Price / M.R.P.</th>
+                      <th className="px-4 py-3">Available Stock</th>
+                      <th className="px-4 py-3 text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {products.map((p) => (
+                      <tr key={p._id} className="hover:bg-slate-50/70">
+                        <td className="px-4 py-2.5">
+                          <div className="flex items-center gap-3">
+                            <ProductImage
+                              src={p.images?.[0]}
+                              alt={p.title}
+                              category={p.category}
+                              className="h-10 w-10 shrink-0 rounded border border-slate-100 object-cover"
+                            />
+                            <div className="min-w-0">
+                              <p className="max-w-xs truncate font-semibold text-slate-900">
+                                {p.title}
+                              </p>
+                              <p className="text-[11px] text-slate-400">
+                                {p.brand || "Generic"} {p.sku ? `· SKU #${p.sku}` : ""}
+                              </p>
+                            </div>
+                          </div>
+                        </td>
+                        <td className="px-4 py-2.5 text-slate-600">{p.category}</td>
+                        <td className="px-4 py-2.5">
+                          <span className="font-bold text-slate-900">{inr(p.price)}</span>
+                          {p.mrp > p.price && (
+                            <span className="ml-1.5 text-[11px] text-slate-400 line-through">
+                              {inr(p.mrp)}
+                            </span>
+                          )}
+                        </td>
+                        <td className="px-4 py-2.5">
+                          <span
+                            className={`rounded px-2 py-0.5 font-bold ${
+                              p.stockQuantity <= 0
+                                ? "bg-red-50 text-red-700"
+                                : p.stockQuantity < 10
+                                ? "bg-amber-50 text-amber-700"
+                                : "bg-green-50 text-[#007600]"
+                            }`}
+                          >
+                            {p.stockQuantity} units
                           </span>
-                        </p>
-                      </div>
-                      <button
-                        onClick={() => openEdit(p)}
-                        className="grid h-9 w-9 place-items-center rounded-lg text-slate-500 hover:bg-slate-100"
-                        title="Edit"
-                      >
-                        <FaEdit />
-                      </button>
-                      <button
-                        onClick={() => remove(p._id)}
-                        className="grid h-9 w-9 place-items-center rounded-lg text-red-500 hover:bg-red-50"
-                        title="Delete"
-                      >
-                        <FaTrash />
-                      </button>
-                    </div>
-                  ))}
+                        </td>
+                        <td className="px-4 py-2.5 text-right">
+                          <div className="inline-flex gap-1.5">
+                            <button
+                              type="button"
+                              onClick={() => openEdit(p)}
+                              className="rounded border border-slate-300 px-2.5 py-1 font-semibold text-slate-700 hover:bg-slate-100"
+                            >
+                              <FaEdit className="inline" /> Edit
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => deleteProduct(p._id)}
+                              className="rounded border border-red-200 px-2.5 py-1 font-semibold text-red-600 hover:bg-red-50"
+                            >
+                              <FaTrash className="inline" />
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                    ))}
+                    {products.length === 0 && (
+                      <tr>
+                        <td colSpan={5} className="py-12 text-center text-slate-400">
+                          No products match your filter criteria.
+                        </td>
+                      </tr>
+                    )}
+                  </tbody>
+                </table>
+              </div>
+
+              {/* Pagination */}
+              {prodTotalPages > 1 && (
+                <div className="mt-4 flex items-center justify-between text-xs text-slate-600">
+                  <span>
+                    Page {prodPage} of {prodTotalPages}
+                  </span>
+                  <div className="flex gap-1.5">
+                    <button
+                      type="button"
+                      disabled={prodPage <= 1}
+                      onClick={() => setProdPage((p) => p - 1)}
+                      className="flex items-center gap-1 rounded border border-slate-300 bg-white px-3 py-1.5 font-semibold disabled:opacity-40"
+                    >
+                      <FaChevronLeft size={10} /> Prev
+                    </button>
+                    <button
+                      type="button"
+                      disabled={prodPage >= prodTotalPages}
+                      onClick={() => setProdPage((p) => p + 1)}
+                      className="flex items-center gap-1 rounded border border-slate-300 bg-white px-3 py-1.5 font-semibold disabled:opacity-40"
+                    >
+                      Next <FaChevronRight size={10} />
+                    </button>
+                  </div>
                 </div>
               )}
             </div>
@@ -575,37 +690,30 @@ export default function SellerPortal() {
           {/* ===== ORDERS ===== */}
           {tab === "orders" && (
             <div>
-              <h1 className="text-xl font-bold text-slate-800">Orders</h1>
-              <p className="text-sm text-slate-400">{orders.length} total · {pendingOrders} need action</p>
-
-              {/* ===== PENDING ORDERS — awaiting accept/reject ===== */}
-              <div className="mt-5">
-                <h2 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-amber-600">
-                  <FaExclamationTriangle /> Pending Orders ({pendingOrdersList.length})
-                </h2>
-                {pendingOrdersList.length === 0 ? (
-                  <div className="mt-2 rounded-xl bg-white p-6 text-center text-sm text-slate-400 shadow-sm">
-                    No pending orders — everything's been accepted or rejected.
-                  </div>
-                ) : (
-                  <div className="mt-2 space-y-4 rounded-xl border-2 border-amber-100 bg-amber-50/40 p-3">
-                    {pendingOrdersList.map((o) => (
-                      <OrderCard key={o._id} o={o} />
-                    ))}
-                  </div>
-                )}
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h1 className="text-2xl font-bold text-slate-900">Manage Orders ({orders.length})</h1>
+                <select
+                  value={orderFilter}
+                  onChange={(e) => setOrderFilter(e.target.value)}
+                  className="rounded border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium"
+                >
+                  <option value="all">All Statuses</option>
+                  <option value="placed">Action Required (Placed)</option>
+                  <option value="confirmed">Confirmed</option>
+                  <option value="shipped">Shipped</option>
+                  <option value="out_for_delivery">Out for Delivery</option>
+                  <option value="delivered">Delivered</option>
+                  <option value="cancelled">Cancelled</option>
+                </select>
               </div>
 
-              {/* ===== ALL ORDERS ===== */}
-              <h2 className="mt-8 text-sm font-bold uppercase tracking-wide text-slate-500">All Orders</h2>
-              {orders.length === 0 ? (
-                <div className="mt-2 rounded-xl bg-white p-10 text-center text-slate-400 shadow-sm">
-                  <FaClipboardList className="mx-auto text-4xl" />
-                  <p className="mt-2 text-sm">No orders yet.</p>
+              {visibleOrders.length === 0 ? (
+                <div className="mt-6 rounded-md border border-slate-200 bg-white py-16 text-center text-xs text-slate-500">
+                  No orders in this status.
                 </div>
               ) : (
-                <div className="mt-2 space-y-4">
-                  {orders.map((o) => (
+                <div className="mt-4 space-y-3">
+                  {visibleOrders.map((o) => (
                     <OrderCard key={o._id} o={o} />
                   ))}
                 </div>
@@ -613,101 +721,72 @@ export default function SellerPortal() {
             </div>
           )}
 
-          {/* ===== RETURN & REFUND REQUESTS ===== */}
+          {/* ===== RETURNS & REFUNDS ===== */}
           {tab === "returns" && (
             <div>
-              <h1 className="text-xl font-bold text-slate-800">Return & Refund Requests</h1>
-              <p className="text-sm text-slate-400">
-                {returnRequests.length} request{returnRequests.length !== 1 ? "s" : ""} · {pendingReturns} awaiting review
-              </p>
-
+              <h1 className="text-2xl font-bold text-slate-900">
+                Returns &amp; Cancellations ({returnRequests.length})
+              </h1>
               {returnRequests.length === 0 ? (
-                <div className="mt-6 rounded-xl bg-white p-10 text-center text-slate-400 shadow-sm">
-                  <FaUndo className="mx-auto text-4xl" />
-                  <p className="mt-2 text-sm">
-                    No cancellations or return/refund requests yet. They'll show up here automatically —
-                    whether a customer cancels/returns manually from My Orders, or via the AI assistant.
-                  </p>
+                <div className="mt-6 rounded-md border border-slate-200 bg-white py-16 text-center text-xs text-slate-500">
+                  <FaUndo className="mx-auto mb-2 text-2xl text-slate-300" />
+                  No return or cancellation requests yet.
                 </div>
               ) : (
-                <div className="mt-5 overflow-hidden rounded-2xl bg-white shadow-sm">
-                  <div className="grid grid-cols-12 gap-2 border-b border-slate-100 bg-slate-50 px-4 py-2.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                    <span className="col-span-2">Customer</span>
-                    <span className="col-span-2">Order ID</span>
-                    <span className="col-span-3">Product Details</span>
-                    <span className="col-span-1">Amount</span>
-                    <span className="col-span-2">Status</span>
-                    <span className="col-span-2">Action</span>
-                  </div>
+                <div className="mt-4 space-y-3">
                   {returnRequests.map((r) => (
                     <div
                       key={r._id}
-                      className="grid grid-cols-12 items-center gap-2 border-b border-slate-50 px-4 py-3 text-sm last:border-0"
+                      className="rounded-md border border-slate-200 bg-white p-4 text-xs"
                     >
-                      <div className="col-span-2 min-w-0">
-                        <p className="flex items-center gap-1 truncate font-semibold text-slate-700">
-                          <FaIdBadge className="shrink-0 text-brand" size={11} /> {r.customerId}
-                        </p>
-                        <p className="flex items-center gap-1 truncate text-xs text-slate-400">
-                          <FaEnvelope className="shrink-0" size={10} /> {r.customerEmail}
-                        </p>
-                      </div>
-                      <span className="col-span-2 truncate text-xs font-medium text-slate-600">
-                        #{r.orderId.toString().slice(-8).toUpperCase()}
-                      </span>
-                      <span className="col-span-3 truncate text-xs text-slate-600" title={r.productDetails}>
-                        {r.productDetails}
-                      </span>
-                      <span className="col-span-1 text-xs font-semibold text-slate-800">{inr(r.totalAmount)}</span>
-                      <div className="col-span-2">
-                        <span
-                          className={`inline-block rounded-full px-2.5 py-1 text-[11px] font-semibold capitalize ${
-                            r.requestStatus === "requested"
-                              ? "bg-amber-50 text-amber-600"
-                              : r.requestStatus === "approved"
-                              ? "bg-brand/10 text-brand"
-                              : r.requestStatus === "refunded"
-                              ? "bg-green-50 text-green-600"
-                              : r.requestStatus === "rejected"
-                              ? "bg-red-50 text-red-600"
-                              : "bg-slate-100 text-slate-600"
-                          }`}
-                        >
-                          {r.requestStatus} {r.type === "cancellation" ? "(cancel)" : "(return)"}
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                          <p className="text-sm font-bold text-slate-900">
+                            Order #{String(r.orderId).slice(-8).toUpperCase()} · {r.customerName}
+                          </p>
+                          <p className="text-slate-500">{r.productDetails}</p>
+                        </div>
+                        <span className="rounded bg-amber-50 px-2.5 py-1 font-bold uppercase text-amber-800">
+                          {r.requestStatus}
                         </span>
                       </div>
-                      <div className="col-span-2 flex gap-1.5">
-                        {r.type === "return_refund" && r.requestStatus === "requested" && (
-                          <>
+                      {r.reason && (
+                        <p className="mt-2 text-slate-600">Reason: {r.reason}</p>
+                      )}
+                      <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5">
+                        <span className="font-bold text-slate-900">{inr(r.totalAmount)}</span>
+                        <div className="flex gap-2">
+                          {r.requestStatus === "requested" && (
+                            <>
+                              <button
+                                type="button"
+                                disabled={returnActionId === r.orderId}
+                                onClick={() => resolveReturn(r.orderId, "approved")}
+                                className="rounded bg-[#007600] px-3 py-1 font-bold text-white hover:bg-green-800"
+                              >
+                                Approve Return
+                              </button>
+                              <button
+                                type="button"
+                                disabled={returnActionId === r.orderId}
+                                onClick={() => resolveReturn(r.orderId, "rejected")}
+                                className="rounded bg-red-600 px-3 py-1 font-bold text-white hover:bg-red-700"
+                              >
+                                Reject
+                              </button>
+                            </>
+                          )}
+                          {r.requestStatus === "approved" && (
                             <button
+                              type="button"
                               disabled={returnActionId === r.orderId}
-                              onClick={() => resolveReturn(r.orderId, "approved")}
-                              className="rounded-md bg-green-500 px-2 py-1 text-[11px] font-semibold text-white hover:bg-green-600 disabled:opacity-60"
+                              onClick={() => resolveReturn(r.orderId, "refunded")}
+                              className="rounded bg-brand px-3 py-1 font-bold text-white hover:bg-subnav"
                             >
-                              Approve
+                              Issue Refund
                             </button>
-                            <button
-                              disabled={returnActionId === r.orderId}
-                              onClick={() => resolveReturn(r.orderId, "rejected")}
-                              className="rounded-md bg-red-500 px-2 py-1 text-[11px] font-semibold text-white hover:bg-red-600 disabled:opacity-60"
-                            >
-                              Reject
-                            </button>
-                          </>
-                        )}
-                        {r.type === "return_refund" && r.requestStatus === "approved" && (
-                          <button
-                            disabled={returnActionId === r.orderId}
-                            onClick={() => resolveReturn(r.orderId, "refunded")}
-                            className="rounded-md bg-brand px-2 py-1 text-[11px] font-semibold text-white hover:bg-brand-dark disabled:opacity-60"
-                          >
-                            Mark Refunded
-                          </button>
-                        )}
-                        {(r.type === "cancellation" ||
-                          ["rejected", "refunded"].includes(r.requestStatus)) && (
-                          <span className="text-[11px] text-slate-400">No action needed</span>
-                        )}
+                          )}
+                        </div>
                       </div>
                     </div>
                   ))}
@@ -719,98 +798,38 @@ export default function SellerPortal() {
           {/* ===== CUSTOMER QUERIES ===== */}
           {tab === "queries" && (
             <div>
-              <h1 className="text-xl font-bold text-slate-800">Customer Queries</h1>
-              <p className="text-sm text-slate-400">
-                {queries.length} question{queries.length !== 1 ? "s" : ""} asked to SN Assistant · {pendingQueries} awaiting feedback
+              <h1 className="text-2xl font-bold text-slate-900">
+                Customer Support Inbox ({queries.length})
+              </h1>
+              <p className="text-xs text-slate-500">
+                Questions submitted by shoppers via ShopZone Assistant.
               </p>
-
               {queries.length === 0 ? (
-                <div className="mt-6 rounded-xl bg-white p-10 text-center text-slate-400 shadow-sm">
-                  <FaComments className="mx-auto text-4xl" />
-                  <p className="mt-2 text-sm">No customer queries yet. They'll show up here as customers chat with SN Assistant.</p>
+                <div className="mt-6 rounded-md border border-slate-200 bg-white py-16 text-center text-xs text-slate-500">
+                  <FaComments className="mx-auto mb-2 text-2xl text-slate-300" />
+                  No customer support queries pending.
                 </div>
               ) : (
-                <div className="mt-5 space-y-4">
+                <div className="mt-4 space-y-3">
                   {queries.map((q) => (
-                    <div key={q._id} className="rounded-xl bg-white p-5 shadow-sm">
-                      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
-                        <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500">
-                          <span className="flex items-center gap-1 font-semibold text-slate-700">
-                            <FaIdBadge className="text-brand" /> {q.customerId}
-                          </span>
-                          <span className="flex items-center gap-1">
-                            <FaEnvelope className="text-slate-400" /> {q.customerEmail}
-                          </span>
-                          <span className="text-slate-400">{new Date(q.createdAt).toLocaleString("en-IN")}</span>
-                        </div>
-                        <div className="flex items-center gap-2">
-                          <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-medium text-slate-600">
-                            {categoryLabel[q.category] || q.category}
-                          </span>
-                          <span
-                            className={`rounded-full px-2.5 py-1 text-[11px] font-semibold capitalize ${
-                              urgencyStyle[q.urgency] || urgencyStyle.low
-                            }`}
-                          >
-                            {q.urgency} urgency
-                          </span>
-                          {typeof q.priority === "number" && (
-                            <span
-                              className="rounded-full bg-slate-800 px-2.5 py-1 text-[11px] font-semibold text-white"
-                              title="Priority score — higher-value products and return/refund/cancellation requests rank higher"
-                            >
-                              Priority {q.priority}
-                            </span>
-                          )}
-                        </div>
+                    <div
+                      key={q._id}
+                      className="rounded-md border border-slate-200 bg-white p-4 text-xs"
+                    >
+                      <div className="flex items-center justify-between">
+                        <span className="font-bold text-slate-900">
+                          {q.customerName} ({q.customerEmail})
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => resolveQueryHandler(q._id)}
+                          className="rounded border border-slate-300 px-2.5 py-1 font-semibold hover:bg-slate-50"
+                        >
+                          Mark Resolved
+                        </button>
                       </div>
-
-                      <div className="mt-3 space-y-2">
-                        <p className="text-sm text-slate-800">
-                          <span className="font-semibold text-slate-500">Q: </span>
-                          {q.question}
-                        </p>
-                        <p className="whitespace-pre-wrap text-sm text-slate-600">
-                          <span className="font-semibold text-slate-500">AI: </span>
-                          {q.answer}
-                        </p>
-                      </div>
-
-                      <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-3">
-                        {q.feedback?.rating ? (
-                          <div className="flex items-center gap-2">
-                            <div className="flex text-amber-400">
-                              {[1, 2, 3, 4, 5].map((n) =>
-                                n <= q.feedback.rating ? (
-                                  <FaStar key={n} size={13} />
-                                ) : (
-                                  <FaRegStar key={n} size={13} />
-                                )
-                              )}
-                            </div>
-                            {q.feedback.comment && (
-                              <span className="text-xs italic text-slate-500">"{q.feedback.comment}"</span>
-                            )}
-                          </div>
-                        ) : (
-                          <span className="text-xs text-slate-400">No feedback yet</span>
-                        )}
-                        <div className="flex items-center gap-2">
-                          <span
-                            className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${
-                              q.status === "closed" ? "bg-green-50 text-green-600" : "bg-amber-50 text-amber-600"
-                            }`}
-                          >
-                            {q.status === "closed" ? "Feedback received" : "Awaiting feedback"}
-                          </span>
-                          <button
-                            onClick={() => resolveQueryHandler(q._id)}
-                            className="flex cursor-pointer items-center gap-1.5 rounded-lg bg-green-500 px-3 py-1.5 text-xs font-semibold text-white hover:bg-green-600"
-                          >
-                            <FaCheck /> Mark as Done
-                          </button>
-                        </div>
-                      </div>
+                      <p className="mt-2 font-medium text-slate-800">Q: {q.question}</p>
+                      <p className="mt-1 text-slate-600">A: {q.answer}</p>
                     </div>
                   ))}
                 </div>
@@ -820,132 +839,158 @@ export default function SellerPortal() {
         </>
       )}
 
-      {/* Add/Edit product modal */}
-      <AnimatePresence>
-        {modalOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4"
-            onClick={() => setModalOpen(false)}
-          >
-            <motion.form
-              initial={{ scale: 0.95, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.95, opacity: 0 }}
-              onClick={(e) => e.stopPropagation()}
-              onSubmit={submit}
-              className="max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-white p-6 shadow-xl"
-            >
-              <h2 className="mb-4 flex items-center gap-2 text-lg font-bold text-slate-800">
-                {editingId ? <FaEdit className="text-brand" /> : <FaPlus className="text-brand" />}
-                {editingId ? "Edit Product" : "Add New Product"}
-              </h2>
+      {/* Add / Edit Product Modal */}
+      {modalOpen && (
+        <div className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-4">
+          <div className="max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-lg bg-white p-5 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+              <h3 className="text-base font-bold text-slate-900">
+                {editingId ? "Edit Product Listing" : "Add New Product Listing"}
+              </h3>
+              <button
+                type="button"
+                onClick={() => setModalOpen(false)}
+                className="text-slate-500 hover:text-slate-800"
+              >
+                <FaTimes />
+              </button>
+            </div>
 
-              <div className="space-y-3">
+            <form onSubmit={submitProduct} className="mt-4 space-y-3 text-xs">
+              <div>
+                <label className="font-bold text-slate-700">Product Title *</label>
                 <input
                   required
-                  placeholder="Product title"
                   value={form.title}
-                  onChange={(e) => set("title", e.target.value)}
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
+                  onChange={(e) => setField("title", e.target.value)}
+                  placeholder="e.g. Sony WH-1000XM5 Wireless Headphones"
+                  className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
                 />
-                <div className="grid grid-cols-2 gap-3">
+              </div>
+
+              <div className="grid grid-cols-2 gap-3">
+                <div>
+                  <label className="font-bold text-slate-700">Department *</label>
                   <select
                     value={form.category}
-                    onChange={(e) => set("category", e.target.value)}
-                    className="rounded-lg border border-slate-200 px-3 py-2 text-sm"
+                    onChange={(e) => setField("category", e.target.value)}
+                    className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
                   >
-                    {categories.map((c) => (
-                      <option key={c}>{c}</option>
+                    {allCategories.map((c) => (
+                      <option key={c} value={c}>
+                        {c}
+                      </option>
                     ))}
                   </select>
+                </div>
+                <div>
+                  <label className="font-bold text-slate-700">Brand</label>
                   <input
-                    placeholder="Brand"
                     value={form.brand}
-                    onChange={(e) => set("brand", e.target.value)}
-                    className="rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
+                    onChange={(e) => setField("brand", e.target.value)}
+                    placeholder="e.g. Sony"
+                    className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
                   />
                 </div>
-                <div className="grid grid-cols-3 gap-3">
+              </div>
+
+              <div className="grid grid-cols-3 gap-3">
+                <div>
+                  <label className="font-bold text-slate-700">Selling Price (₹) *</label>
                   <input
                     required
                     type="number"
-                    placeholder="Price ₹"
+                    min="1"
                     value={form.price}
-                    onChange={(e) => set("price", e.target.value)}
-                    className="rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
-                  />
-                  <input
-                    type="number"
-                    placeholder="MRP ₹"
-                    value={form.mrp}
-                    onChange={(e) => set("mrp", e.target.value)}
-                    className="rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
-                  />
-                  <input
-                    type="number"
-                    placeholder="Stock"
-                    value={form.stockQuantity}
-                    onChange={(e) => set("stockQuantity", e.target.value)}
-                    className="rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
+                    onChange={(e) => setField("price", e.target.value)}
+                    className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
                   />
                 </div>
-                <input
-                  placeholder="Image URL (optional)"
-                  value={form.imageUrl}
-                  onChange={(e) => set("imageUrl", e.target.value)}
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
-                />
-                <input
-                  placeholder="Tags (comma separated)"
-                  value={form.tags}
-                  onChange={(e) => set("tags", e.target.value)}
-                  className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
-                />
                 <div>
-                  <div className="mb-1 flex items-center justify-between">
-                    <label className="text-sm font-medium text-slate-600">Description</label>
-                    <button
-                      type="button"
-                      onClick={generateDescription}
-                      disabled={genLoading}
-                      className="flex items-center gap-1 rounded-md bg-brand/10 px-2 py-1 text-xs font-semibold text-brand hover:bg-brand/20 disabled:opacity-60"
-                    >
-                      {genLoading ? <FaSpinner className="animate-spin" /> : <FaMagic />}
-                      {genLoading ? "Generating..." : "AI Generate"}
-                    </button>
-                  </div>
-                  <textarea
-                    rows={4}
-                    placeholder="Describe your product, or let AI write it..."
-                    value={form.description}
-                    onChange={(e) => set("description", e.target.value)}
-                    className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-brand"
+                  <label className="font-bold text-slate-700">M.R.P. (₹)</label>
+                  <input
+                    type="number"
+                    min="1"
+                    value={form.mrp}
+                    onChange={(e) => setField("mrp", e.target.value)}
+                    className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
+                  />
+                </div>
+                <div>
+                  <label className="font-bold text-slate-700">Stock Units *</label>
+                  <input
+                    required
+                    type="number"
+                    min="0"
+                    value={form.stockQuantity}
+                    onChange={(e) => setField("stockQuantity", e.target.value)}
+                    className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
                   />
                 </div>
               </div>
 
-              <div className="mt-4 flex gap-2">
-                <button
-                  disabled={saving}
-                  className="flex-1 rounded-lg bg-brand py-2.5 font-semibold text-white hover:bg-brand-dark disabled:opacity-60"
-                >
-                  {saving ? "Saving..." : editingId ? "Update Product" : "Add Product"}
-                </button>
+              <div>
+                <div className="flex items-center justify-between">
+                  <label className="font-bold text-slate-700">Description</label>
+                  <button
+                    type="button"
+                    disabled={genLoading}
+                    onClick={generateDescription}
+                    className="flex items-center gap-1 font-bold text-link hover:underline"
+                  >
+                    <FaMagic size={10} /> {genLoading ? "Generating..." : "Auto-Generate"}
+                  </button>
+                </div>
+                <textarea
+                  rows={3}
+                  value={form.description}
+                  onChange={(e) => setField("description", e.target.value)}
+                  placeholder="Key features, specs and warranty..."
+                  className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
+                />
+              </div>
+
+              <div className="grid grid-cols-2 gap-3">
+                <div>
+                  <label className="font-bold text-slate-700">Search Tags (comma-separated)</label>
+                  <input
+                    value={form.tags}
+                    onChange={(e) => setField("tags", e.target.value)}
+                    placeholder="wireless, bluetooth, anc"
+                    className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
+                  />
+                </div>
+                <div>
+                  <label className="font-bold text-slate-700">Image URL (optional)</label>
+                  <input
+                    value={form.imageUrl}
+                    onChange={(e) => setField("imageUrl", e.target.value)}
+                    placeholder="Auto-assigned if blank"
+                    className="mt-1 w-full rounded border border-slate-300 px-3 py-2 text-sm outline-none focus:border-accent"
+                  />
+                </div>
+              </div>
+
+              <div className="flex justify-end gap-2 pt-2">
                 <button
                   type="button"
                   onClick={() => setModalOpen(false)}
-                  className="rounded-lg border border-slate-200 px-4 py-2.5 font-medium text-slate-600 hover:bg-slate-50"
+                  className="rounded-full border border-slate-300 px-4 py-2 font-semibold"
                 >
                   Cancel
                 </button>
+                <button
+                  type="submit"
+                  disabled={saving}
+                  className="rounded-full bg-cta-yellow px-5 py-2 font-bold text-slate-900 hover:bg-cta-yellow-hover disabled:opacity-60"
+                >
+                  {saving ? "Saving..." : editingId ? "Save Changes" : "Publish Product"}
+                </button>
               </div>
-            </motion.form>
-          </motion.div>
-        )}
-      </AnimatePresence>
+            </form>
+          </div>
+        </div>
+      )}
     </SellerLayout>
   );
 }

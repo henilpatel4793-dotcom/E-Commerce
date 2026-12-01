@@ -5,17 +5,16 @@ import { protect } from "../middleware/auth.js";
 
 const router = Router();
 
-// Rate limit login: block brute force (Security doc — 5 attempts)
-const loginLimiter = rateLimit({
+const authLimiter = rateLimit({
   windowMs: 10 * 60 * 1000,
-  max: 5,
-  message: { message: "Too many login attempts. Try again in 10 minutes." },
+  max: 25,
+  message: { message: "Too many authentication attempts. Please try again in a few minutes." },
   standardHeaders: true,
   legacyHeaders: false,
 });
 
-router.post("/register", register);
-router.post("/login", loginLimiter, login);
+router.post("/register", authLimiter, register);
+router.post("/login", authLimiter, login);
 router.post("/logout", logout);
 router.get("/me", protect, getMe);
 

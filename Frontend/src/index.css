@@ -1,20 +1,24 @@
 @import "tailwindcss";
 
-/* ===== Design System — "Lunora" Editorial Theme ===== */
-/* Names kept identical to the previous "Nebula" token set so every screen
-   in the app (cart, checkout, seller portal, etc.) inherits the new palette
-   automatically without needing per-component edits. */
+/* ===== Amazon-Inspired Clean Marketplace Theme ===== */
 @theme {
-  --color-brand: #1c1712;        /* Warm ink black — primary / buttons / dark text */
-  --color-brand-dark: #0c0a08;   /* Deepest black — footer */
-  --color-accent: #a9825a;       /* Muted camel/bronze — stars, badges, highlights */
-  --color-cream: #efe7da;        /* Sand/cream — secondary surfaces, chips */
-  --color-peach: #e4d8c6;        /* Warm beige — decorative section backgrounds */
-  --color-slate-deep: #241f1a;   /* Warm near-black body text */
-  --color-bg-soft: #f7f3ec;      /* Warm off-white page background */
+  --color-brand: #131921;        /* Top dark navy header */
+  --color-brand-dark: #0f1111;   /* Primary ink text & deep dark */
+  --color-subnav: #232f3e;       /* Secondary department bar */
+  --color-accent: #ff9900;       /* Signature marketplace orange */
+  --color-cta-yellow: #ffd814;   /* Add to Cart yellow */
+  --color-cta-yellow-hover: #f7ca00;
+  --color-cta-orange: #ffa41c;   /* Buy Now orange */
+  --color-cta-orange-hover: #fa8900;
+  --color-deal: #cc0c39;         /* Deal badge crimson */
+  --color-link: #007185;         /* Action link teal */
+  --color-cream: #f0f2f2;        /* Subtle neutral chip surface */
+  --color-peach: #fef8ee;        /* Warm highlight surface */
+  --color-slate-deep: #0f1111;   /* Body text */
+  --color-bg-soft: #eaeded;      /* Neutral gray marketplace canvas */
 
-  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 @layer base {
@@ -26,10 +30,7 @@
     margin: 0;
     background-color: var(--color-bg-soft);
     color: var(--color-slate-deep);
-  }
-  h1, h2, h3 {
-    font-family: var(--font-display);
-    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
   }
   button,
   [role="button"],
@@ -37,8 +38,7 @@
   input[type="button"],
   input[type="submit"],
   input[type="reset"],
-  .clickable,
-  [data-clickable="true"] {
+  select {
     cursor: pointer;
   }
 }
@@ -47,11 +47,21 @@
   font-family: var(--font-display);
 }
 
-/* Hide scrollbar for horizontal carousels */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
 }

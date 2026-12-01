@@ -602,7 +602,7 @@ export const chat = async (req, res, next) => {
       }
     } else if (!reply) {
       reply =
-        "Hi! I'm SN Assistant 🤖 — I can suggest products, check prices, add items to your cart, track your orders, or explain returns & refunds. What do you need?";
+        "Hi! I'm ShopZone Assistant — I can help you find products, compare prices, add items to your cart, track orders, or handle cancellations & returns.";
     }
 
     // Ask for feedback after every genuinely-answered query (skip bare greetings).
@@ -619,7 +619,7 @@ export const chat = async (req, res, next) => {
     const priority = computePriority(urgency, relatedProductValue);
     try {
       const customerId = req.user?.customerId || (req.user ? req.user._id.toString() : "GUEST");
-      const customerEmail = req.user?.email || "guest@stylenest.com";
+      const customerEmail = req.user?.email || "guest@shopzone.com";
       const saved = await Query.create({
         userId: req.user?._id,
         customerId,
@@ -659,9 +659,24 @@ export const chat = async (req, res, next) => {
 // POST /api/ai/describe  { title, category, brand, keywords }  -> auto product description (seller)
 export const generateDescription = async (req, res, next) => {
   try {
-    if (!groqEnabled()) return res.status(503).json(NO_AI);
     const { title, category, brand, keywords } = req.body;
     if (!title) return res.status(400).json({ message: "Product title is required." });
+
+    if (!groqEnabled()) {
+      const brandLabel = brand ? ` from ${brand}` : "";
+      const kwText = keywords
+        ? ` Featuring ${String(keywords)
+            .split(",")
+            .map((k) => k.trim())
+            .filter(Boolean)
+            .slice(0, 4)
+            .join(", ")}.`
+        : "";
+      const fallback = `${title}${brandLabel} delivers reliable everyday performance in ${
+        category || "our store"
+      }.${kwText} Built with durable materials, quality-checked before dispatch, and backed by fast delivery and easy 7-day returns.`;
+      return res.json({ description: fallback });
+    }
 
     const reply = await chatComplete(
       [
@@ -685,16 +700,11 @@ export const generateDescription = async (req, res, next) => {
   }
 };
 
-// Re-exported for the "Automatic Orders" simulator (simulationController.js)
-// so simulated customer questions are answered with the exact same
-// grounded, rule-based logic as real chat messages.
+// Exported pure helpers covered by unit tests
 export {
   classifyCategory,
   classifyUrgency,
   computePriority,
-  findProductByText,
-  priceReply,
-  suggestionReply,
   extractCartAction,
   inferRequestedCategory,
   RETURN_POLICY,

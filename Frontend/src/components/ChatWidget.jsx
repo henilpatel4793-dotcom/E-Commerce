@@ -111,7 +111,7 @@ export default function ChatWidget() {
     {
       role: "assistant",
       content:
-        "Hi! I'm SN Assistant 🤖 I can suggest products, check prices, add items to your cart, place orders, track your order status, or explain returns & refunds. Just ask!",
+        "Hi! I'm ShopZone Assistant — I can help you find products, check prices, add items to your cart, track orders, or assist with cancellations & returns.",
     },
   ]);
   const [input, setInput] = useState("");
@@ -399,8 +399,8 @@ export default function ChatWidget() {
             <div className="flex items-center gap-2 bg-brand px-4 py-3 text-white">
               <FaRobot />
               <div>
-                <p className="text-sm font-semibold leading-tight">SN Assistant</p>
-                <p className="text-[11px] opacity-80">Shopping + support, all in one chat</p>
+                <p className="text-sm font-semibold leading-tight">ShopZone Assistant</p>
+                <p className="text-[11px] opacity-80">Customer Service &amp; Shopping Help</p>
               </div>
             </div>
 
@@ -596,7 +596,7 @@ export default function ChatWidget() {
               <input
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Ask or command SN Assistant…"
+                placeholder="Ask ShopZone Assistant…"
                 className="flex-1 rounded-lg bg-slate-100 px-3 py-2 text-sm outline-none focus:bg-slate-50"
               />
               <button

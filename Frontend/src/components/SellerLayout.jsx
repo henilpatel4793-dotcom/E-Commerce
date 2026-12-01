@@ -1,8 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
 import {
-  FaStore,
   FaThLarge,
   FaBoxOpen,
   FaClipboardList,
@@ -18,10 +16,10 @@ import client from "../api/client";
 
 const NAV = [
   { key: "overview", label: "Dashboard", icon: <FaThLarge /> },
-  { key: "products", label: "Products", icon: <FaBoxOpen /> },
+  { key: "products", label: "Inventory", icon: <FaBoxOpen /> },
   { key: "orders", label: "Orders", icon: <FaClipboardList /> },
-  { key: "returns", label: "Return & Refund Requests", icon: <FaUndo /> },
-  { key: "queries", label: "Customer Queries", icon: <FaComments /> },
+  { key: "returns", label: "Returns & Refunds", icon: <FaUndo /> },
+  { key: "queries", label: "Customer Support", icon: <FaComments /> },
 ];
 
 const timeAgo = (d) => {
@@ -32,7 +30,6 @@ const timeAgo = (d) => {
   return `${Math.floor(s / 86400)}d ago`;
 };
 
-// Shared editorial dashboard chrome that mirrors the storefront theme.
 export default function SellerLayout({
   active,
   onNav,
@@ -49,31 +46,22 @@ export default function SellerLayout({
   const [unread, setUnread] = useState(0);
   const [panelOpen, setPanelOpen] = useState(false);
   const bellRef = useRef(null);
-  const prevUnread = useRef(0);
 
-  const fetchNotifs = async (announce = false) => {
-    try {
-      const { data } = await client.get("/notifications");
-      setNotifs(data.notifications);
-      setUnread(data.unread);
-      if (announce && data.unread > prevUnread.current) {
-        toast.success("🔔 New order received!");
-      }
-      prevUnread.current = data.unread;
-    } catch {
-      /* ignore */
-    }
-  };
-
-  // Initial load + poll every 25s for new orders
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
+    const fetchNotifs = () => {
+      client
+        .get("/notifications")
+        .then(({ data }) => {
+          setNotifs(data.notifications || []);
+          setUnread(data.unread || 0);
+        })
+        .catch(() => {});
+    };
     fetchNotifs();
-    const id = setInterval(() => fetchNotifs(true), 25000);
+    const id = setInterval(fetchNotifs, 25000);
     return () => clearInterval(id);
   }, []);
 
-  // Close panel on outside click
   useEffect(() => {
     const h = (e) => {
       if (bellRef.current && !bellRef.current.contains(e.target)) setPanelOpen(false);
@@ -82,168 +70,145 @@ export default function SellerLayout({
     return () => document.removeEventListener("mousedown", h);
   }, []);
 
-  const openPanel = async () => {
+  const openPanel = () => {
     const next = !panelOpen;
     setPanelOpen(next);
     if (next && unread > 0) {
-      try {
-        await client.patch("/notifications/read");
-        setUnread(0);
-        prevUnread.current = 0;
-      } catch {
-        /* ignore */
-      }
+      setUnread(0);
+      client.patch("/notifications/read").catch(() => {});
     }
   };
 
   const handleLogout = async () => {
     await logout();
-    toast.success("Logged out");
+    toast.success("Signed out");
     navigate("/");
   };
 
-  const NavBtn = ({ item }) => (
-    <button
-      onClick={() => onNav(item.key)}
-      className={`flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition ${
-        active === item.key
-          ? "bg-brand text-white"
-          : "text-slate-300 hover:bg-white/10 hover:text-white"
-      }`}
-    >
-      <span className="text-base">{item.icon}</span>
-      <span className={active === item.key ? "text-white" : "text-black"}>{item.label}</span>
-      {item.key === "orders" && pendingOrders > 0 && (
-        <span className="ml-auto grid h-5 min-w-5 place-items-center rounded-full bg-red-500 px-1 text-xs text-white">
-          {pendingOrders}
-        </span>
-      )}
-      {item.key === "queries" && pendingQueries > 0 && (
-        <span className="ml-auto grid h-5 min-w-5 place-items-center rounded-full bg-amber-500 px-1 text-xs text-white">
-          {pendingQueries}
-        </span>
-      )}
-      {item.key === "returns" && pendingReturns > 0 && (
-        <span className="ml-auto grid h-5 min-w-5 place-items-center rounded-full bg-red-500 px-1 text-xs text-white">
-          {pendingReturns}
-        </span>
-      )}
-    </button>
-  );
+  const badgeFor = (key) => {
+    if (key === "orders" && pendingOrders > 0) return pendingOrders;
+    if (key === "returns" && pendingReturns > 0) return pendingReturns;
+    if (key === "queries" && pendingQueries > 0) return pendingQueries;
+    return 0;
+  };
 
   return (
     <div className="min-h-screen bg-bg-soft">
-      {/* Top bar */}
-      <header className="sticky top-0 z-30 flex items-center gap-4 border-b border-brand/10 bg-white/95 px-4 py-3 text-brand shadow-sm backdrop-blur">
-        <Link to="/seller" className="flex items-center gap-2 font-extrabold text-brand">
-          <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-cream">
-            <FaStore size={15} />
-          </span>
-          StyleNest <span className="text-accent">{isAdmin ? "Admin" : "Seller"}</span>
-        </Link>
+      {/* Top Seller Central Bar */}
+      <header className="sticky top-0 z-30 border-b border-white/10 bg-brand text-white">
+        <div className="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-3">
+          <div className="flex items-center gap-3">
+            <Link to="/" className="flex items-baseline">
+              <span className="text-xl font-extrabold text-white">
+                Shop<span className="text-accent">Zone</span>
+              </span>
+              <span className="ml-2 rounded bg-white/10 px-2 py-0.5 text-xs font-bold text-accent">
+                {isAdmin ? "Admin Console" : "Seller Central"}
+              </span>
+            </Link>
+          </div>
 
-        <div className="ml-auto flex items-center gap-3 text-sm">
-          {/* Notification bell */}
-          <div className="relative" ref={bellRef}>
-            <button
-              onClick={openPanel}
-              className="relative grid h-9 w-9 place-items-center rounded-lg bg-brand/10 text-brand hover:bg-brand/20"
-              aria-label="Notifications"
+          <div className="flex items-center gap-3">
+            <Link
+              to="/"
+              className="hidden items-center gap-1.5 rounded border border-white/20 px-3 py-1.5 text-xs font-semibold text-white hover:bg-white/10 sm:flex"
             >
-              <FaBell size={15} />
-              {unread > 0 && (
-                <span className="absolute -right-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full bg-red-500 px-1 text-xs font-bold">
-                  {unread}
-                </span>
-              )}
-            </button>
+              View Storefront <FaExternalLinkAlt size={10} />
+            </Link>
 
-            <AnimatePresence>
+            {/* Notifications */}
+            <div className="relative" ref={bellRef}>
+              <button
+                type="button"
+                onClick={openPanel}
+                className="relative grid h-9 w-9 place-items-center rounded border border-white/15 text-white hover:bg-white/10"
+              >
+                <FaBell size={15} />
+                {unread > 0 && (
+                  <span className="absolute -right-1 -top-1 grid h-4 min-w-4 place-items-center rounded-full bg-accent px-1 text-[10px] font-extrabold text-brand">
+                    {unread}
+                  </span>
+                )}
+              </button>
+
               {panelOpen && (
-                <motion.div
-                  initial={{ opacity: 0, y: -8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -8 }}
-                  className="absolute right-0 mt-2 w-80 max-w-[85vw] overflow-hidden rounded-xl border border-brand/10 bg-white text-slate-800 shadow-2xl"
-                >
-                  <div className="border-b border-slate-100 px-4 py-3 font-semibold">
-                    Notifications
+                <div className="absolute right-0 top-full z-50 mt-2 w-80 overflow-hidden rounded-lg border border-slate-200 bg-white text-slate-900 shadow-2xl">
+                  <div className="border-b border-slate-100 px-4 py-2.5 text-xs font-bold">
+                    Seller Notifications
                   </div>
-                  <div className="max-h-96 overflow-y-auto">
+                  <div className="max-h-80 divide-y divide-slate-100 overflow-y-auto">
                     {notifs.length === 0 ? (
-                      <p className="px-4 py-8 text-center text-sm text-slate-400">
-                        No notifications yet.
-                      </p>
+                      <p className="py-8 text-center text-xs text-slate-400">No notifications</p>
                     ) : (
-                      notifs.map((n) => (
+                      notifs.slice(0, 12).map((n) => (
                         <button
                           key={n._id}
+                          type="button"
                           onClick={() => {
-                            onNav("orders");
                             setPanelOpen(false);
+                            onNav("orders");
                           }}
-                          className={`flex w-full flex-col items-start gap-0.5 border-b border-slate-50 px-4 py-3 text-left hover:bg-slate-50 ${
-                            n.read ? "" : "bg-brand/5"
-                          }`}
+                          className="block w-full px-4 py-2.5 text-left hover:bg-slate-50"
                         >
-                          <span className="flex w-full items-center justify-between">
-                            <span className="text-sm font-semibold text-slate-800">{n.title}</span>
-                            <span className="text-[11px] text-slate-400">{timeAgo(n.createdAt)}</span>
-                          </span>
-                          <span className="text-xs text-slate-500">{n.message}</span>
+                          <div className="flex items-center justify-between gap-2">
+                            <p className="text-xs font-bold text-slate-800">{n.title}</p>
+                            <span className="text-[10px] text-slate-400">
+                              {timeAgo(n.createdAt)}
+                            </span>
+                          </div>
+                          <p className="mt-0.5 text-xs text-slate-500">{n.message}</p>
                         </button>
                       ))
                     )}
                   </div>
-                </motion.div>
+                </div>
               )}
-            </AnimatePresence>
-          </div>
+            </div>
 
-          <Link
-            to="/"
-            className="hidden items-center gap-1.5 rounded-lg border border-brand/15 px-3 py-1.5 text-brand/70 hover:bg-brand/5 sm:flex"
-          >
-            <FaExternalLinkAlt size={11} /> View Store
-          </Link>
-          <span className="hidden items-center gap-1.5 text-slate-300 sm:flex">
-            {user?.name}
-            <span
-              className={`rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide ${
-                isAdmin ? "bg-accent/15 text-accent" : "bg-brand/10 text-brand"
-              }`}
+            <button
+              type="button"
+              onClick={handleLogout}
+              className="flex items-center gap-1.5 rounded border border-white/15 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:bg-red-500/20 hover:text-white"
             >
-              {isAdmin ? "Admin" : "Seller"}
-            </span>
-          </span>
-          <button
-            onClick={handleLogout}
-            className="flex items-center gap-1.5 rounded-lg bg-brand px-3 py-1.5 text-cream hover:bg-brand-dark"
-          >
-            <FaSignOutAlt size={12} /> Logout
-          </button>
+              <FaSignOutAlt /> Sign Out
+            </button>
+          </div>
         </div>
       </header>
 
-      <div className="mx-auto flex max-w-7xl gap-6 px-4 py-6 lg:px-6">
-        {/* Sidebar (desktop) */}
-        <aside className="hidden w-60 shrink-0 md:block">
-          <div className="sticky top-20 space-y-1 rounded-3xl border border-brand/10 bg-white p-3 shadow-sm">
-            {NAV.map((item) => (
-              <NavBtn key={item.key} item={item} />
-            ))}
-          </div>
+      <div className="mx-auto grid max-w-[1440px] gap-5 px-3 py-5 sm:px-4 md:grid-cols-12">
+        {/* Sidebar */}
+        <aside className="md:col-span-3 lg:col-span-2">
+          <nav className="flex gap-1.5 overflow-x-auto rounded-md border border-slate-200 bg-white p-2 md:flex-col">
+            {NAV.map((item) => {
+              const b = badgeFor(item.key);
+              const isAct = active === item.key;
+              return (
+                <button
+                  key={item.key}
+                  type="button"
+                  onClick={() => onNav(item.key)}
+                  className={`flex shrink-0 items-center gap-2.5 rounded px-3 py-2 text-xs font-semibold transition ${
+                    isAct
+                      ? "bg-brand text-white"
+                      : "text-slate-700 hover:bg-slate-100"
+                  }`}
+                >
+                  <span>{item.icon}</span>
+                  <span>{item.label}</span>
+                  {b > 0 && (
+                    <span className="ml-auto rounded-full bg-accent px-1.5 py-0.5 text-[10px] font-extrabold text-brand">
+                      {b}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </nav>
         </aside>
 
-        {/* Main */}
-        <main className="min-w-0 flex-1">
-          <div className="mb-4 flex gap-2 overflow-x-auto rounded-2xl border border-brand/10 bg-white p-2 shadow-sm md:hidden">
-            {NAV.map((item) => (
-              <NavBtn key={item.key} item={item} />
-            ))}
-          </div>
-          {children}
-        </main>
+        {/* Main Content */}
+        <section className="md:col-span-9 lg:col-span-10">{children}</section>
       </div>
     </div>
   );

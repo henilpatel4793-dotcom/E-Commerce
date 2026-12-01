@@ -1,152 +1,117 @@
 import { useState, useEffect, useCallback } from "react";
 import { Link } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
-import { FaArrowRight, FaPlay, FaTruck, FaUndoAlt, FaLock } from "react-icons/fa";
-import client from "../api/client";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
-// Editorial split hero — text left, full-bleed image right, numbered slide index.
-const baseBanners = [
+const SLIDES = [
   {
-    eyebrow: "New Collection",
-    title: "Elevate Your Everyday Style",
-    subtitle: "Discover timeless pieces crafted for comfort, designed for elegance, made for you.",
-    cta: "Shop Now",
-    category: "Fashion",
-    to: "/category/Fashion",
+    badge: "GREAT ELECTRONICS SALE",
+    title: "Starting ₹9,999 | Latest Smartphones & Laptops",
+    subtitle: "No-cost EMI options, FREE doorstep delivery & assured 7-day replacement.",
+    cta: "Shop Mobiles & Laptops",
+    to: "/category/Mobiles",
+    bg: "from-[#131921] via-[#1f2f46] to-[#232f3e]",
+    img: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1000&q=80",
   },
   {
-    eyebrow: "Trending Now",
-    title: "Effortless Looks, Made Easy",
-    subtitle: "Curated edits that take you from desk to dinner without a second thought.",
-    cta: "Shop Now",
-    category: "Electronics",
-    to: "/category/Electronics",
+    badge: "BLOCKBUSTER DEALS",
+    title: "Up to 40% Off | Headphones, Smartwatches & Audio",
+    subtitle: "Top brands including Sony, Bose, Apple, Samsung & JBL at unbeatable prices.",
+    cta: "Explore Audio Deals",
+    to: "/category/Audio",
+    bg: "from-[#1b2838] via-[#243b55] to-[#141e30]",
+    img: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80",
   },
   {
-    eyebrow: "New Arrivals",
-    title: "Fresh Styles Just Landed",
-    subtitle: "The season's most-wanted pieces, ready to wear and ready to love.",
-    cta: "Shop Now",
-    category: "Home",
-    to: "/category/Home",
+    badge: "HOME & KITCHEN UPGRADE",
+    title: "Under ₹2,999 | Smart Home & Kitchen Essentials",
+    subtitle: "Use code WELCOME10 for an extra 10% instant discount at checkout.",
+    cta: "Shop Home & Kitchen",
+    to: "/category/Kitchen%20Appliances",
+    bg: "from-[#1f2937] via-[#334155] to-[#0f172a]",
+    img: "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80",
+  },
+  {
+    badge: "FASHION & FOOTWEAR",
+    title: "Minimum 25% Off | Sneakers, Apparel & Watches",
+    subtitle: "Fresh styles across top footwear, bags, ethnic & everyday fashion brands.",
+    cta: "Explore Fashion",
+    to: "/category/Footwear",
+    bg: "from-[#27272a] via-[#3f3f46] to-[#18181b]",
+    img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
   },
 ];
 
 export default function BannerCarousel() {
-  const [index, setIndex] = useState(0);
-  const [banners, setBanners] = useState(baseBanners);
+  const [idx, setIdx] = useState(0);
 
-  useEffect(() => {
-    client
-      .get("/products", { params: { limit: 48, sort: "rating" } })
-      .then(({ data }) => {
-        const withImg = baseBanners.map((b) => {
-          const p = data.products.find((x) => x.category === b.category && x.images?.[0]);
-          return { ...b, img: p?.images?.[0] };
-        });
-        setBanners(withImg);
-      })
-      .catch(() => {});
-  }, []);
-
-  const paginate = useCallback((d) => {
-    setIndex((i) => (i + d + baseBanners.length) % baseBanners.length);
+  const step = useCallback((d) => {
+    setIdx((prev) => (prev + d + SLIDES.length) % SLIDES.length);
   }, []);
 
   useEffect(() => {
-    const id = setInterval(() => paginate(1), 5000);
+    const id = setInterval(() => step(1), 5500);
     return () => clearInterval(id);
-  }, [paginate]);
+  }, [step]);
 
-  const b = banners[index];
+  const s = SLIDES[idx];
 
   return (
-    <section className="bg-bg-soft">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 items-stretch gap-0 md:grid-cols-2">
-        {/* Text column */}
-        <div className="flex flex-col justify-center px-6 py-14 sm:px-10 lg:px-16">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -12 }}
-              transition={{ duration: 0.4 }}
-            >
-              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-accent">
-                {b.eyebrow}
-              </p>
-              <h1 className="font-display mt-3 text-4xl font-medium leading-[1.08] text-brand sm:text-5xl lg:text-6xl">
-                {b.title}
-              </h1>
-              <p className="mt-5 max-w-md text-sm leading-relaxed text-brand/60 sm:text-base">
-                {b.subtitle}
-              </p>
-              <div className="mt-8 flex items-center gap-6">
-                <Link
-                  to={b.to}
-                  className="inline-flex items-center gap-2 rounded-full bg-brand px-7 py-3.5 text-sm font-medium text-cream transition hover:bg-brand-dark"
-                >
-                  Shop Now <FaArrowRight size={12} />
-                </Link>
-                <button className="flex items-center gap-3 text-sm font-medium text-brand">
-                  <span className="grid h-9 w-9 place-items-center rounded-full border border-brand/30">
-                    <FaPlay size={10} />
-                  </span>
-                  Watch Lookbook
-                </button>
-              </div>
-            </motion.div>
-          </AnimatePresence>
-
-          {/* Trust row */}
-          <div className="mt-14 flex flex-wrap gap-8 border-t border-brand/10 pt-6">
-            {[
-              { icon: <FaTruck />, t: "Free Shipping", s: "On orders over ₹999" },
-              { icon: <FaUndoAlt />, t: "Easy Returns", s: "30-day returns" },
-              { icon: <FaLock />, t: "Secure Payment", s: "100% protected" },
-            ].map((f) => (
-              <div key={f.t} className="flex items-center gap-2.5">
-                <span className="text-brand/50">{f.icon}</span>
-                <div className="leading-tight">
-                  <p className="text-xs font-semibold text-brand">{f.t}</p>
-                  <p className="text-[11px] text-brand/45">{f.s}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Image column */}
-        <div className="relative h-72 overflow-hidden sm:h-96 md:h-auto md:min-h-[520px]">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, scale: 1.04 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 0.6 }}
-              className="absolute inset-0 bg-peach"
-            >
-              {b.img && (
-                <img src={b.img} alt={b.title} className="h-full w-full object-cover" />
-              )}
-            </motion.div>
-          </AnimatePresence>
-
-          {/* Numbered slide index */}
-          <div className="absolute right-5 top-1/2 hidden -translate-y-1/2 flex-col items-center gap-3 text-xs font-medium text-cream/80 md:flex">
-            {banners.map((_, i) => (
-              <button
-                key={i}
-                onClick={() => setIndex(i)}
-                className={`transition ${i === index ? "text-cream" : "text-cream/50 hover:text-cream/80"}`}
+    <section className="relative mx-auto max-w-[1440px] overflow-hidden">
+      <div className={`relative bg-linear-to-r ${s.bg} text-white transition-colors duration-500`}>
+        <div className="grid min-h-[280px] items-center gap-6 px-8 py-8 sm:min-h-[340px] sm:px-14 md:grid-cols-12 md:pb-24">
+          <div className="z-10 md:col-span-7">
+            <span className="inline-block rounded bg-accent px-2.5 py-0.5 text-[11px] font-extrabold tracking-wider text-brand">
+              {s.badge}
+            </span>
+            <h1 className="mt-3 text-2xl font-extrabold leading-tight sm:text-4xl">
+              {s.title}
+            </h1>
+            <p className="mt-2.5 max-w-xl text-sm text-slate-200 sm:text-base">{s.subtitle}</p>
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <Link
+                to={s.to}
+                className="rounded-full bg-cta-yellow px-6 py-2.5 text-sm font-bold text-slate-900 shadow-sm hover:bg-cta-yellow-hover"
               >
-                {String(i + 1).padStart(2, "0")}
-              </button>
-            ))}
+                {s.cta}
+              </Link>
+              <Link
+                to="/products?sort=discount&minDiscount=20"
+                className="rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/20"
+              >
+                View All Deals
+              </Link>
+            </div>
+          </div>
+
+          <div className="hidden justify-end md:col-span-5 md:flex">
+            <img
+              src={s.img}
+              alt={s.title}
+              className="h-56 w-full max-w-md rounded-xl object-cover shadow-2xl ring-1 ring-white/15"
+            />
           </div>
         </div>
+
+        {/* Left / Right arrows */}
+        <button
+          type="button"
+          onClick={() => step(-1)}
+          aria-label="Previous banner"
+          className="absolute left-2 top-1/2 z-20 grid h-12 w-9 -translate-y-1/2 place-items-center rounded border border-transparent text-white/80 hover:border-white hover:bg-black/20 hover:text-white"
+        >
+          <FaChevronLeft size={18} />
+        </button>
+        <button
+          type="button"
+          onClick={() => step(1)}
+          aria-label="Next banner"
+          className="absolute right-2 top-1/2 z-20 grid h-12 w-9 -translate-y-1/2 place-items-center rounded border border-transparent text-white/80 hover:border-white hover:bg-black/20 hover:text-white"
+        >
+          <FaChevronRight size={18} />
+        </button>
+
+        {/* Bottom fade into light-gray canvas */}
+        <div className="pointer-events-none hidden h-16 bg-linear-to-b from-transparent to-bg-soft md:block" />
       </div>
     </section>
   );
